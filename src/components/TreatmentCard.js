@@ -16,7 +16,7 @@ export default function TreatmentCard({ t, r, index }) {
     nuru: "/images/03.jpg",
     tantric: "/images/04.jpg",
     lingam: "/images/05.jpg",
-    couples: "/images/hero_2.png",
+    couples: "/images/11.jpg",
     fourhand: "/images/06.jpg"
   };
 

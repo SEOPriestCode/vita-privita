@@ -21,7 +21,7 @@ export default function TreatmentPage({ params }) {
 
   // Map treatment IDs to appropriate images (randomly assigned from numbered jpg files)
   const treatmentImages = {
-    yoni: "/images/02.jpg",
+    yoni: "/images/hero2.jpg",
     nuru: "/images/03.jpg",
     tantric: "/images/04.jpg",
     lingam: "/images/05.jpg",

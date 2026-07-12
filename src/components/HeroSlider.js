@@ -23,7 +23,7 @@ const slides = [
     subtitle: "Awaken your senses completely",
   },
   {
-    image: "/images/hero_2.png",
+    image: "/images/hero2.jpg",
     title: "Ultimate Relaxation",
     subtitle: "Experience pure bliss",
   }
