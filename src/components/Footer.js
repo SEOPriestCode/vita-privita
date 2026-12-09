@@ -29,7 +29,7 @@ export default function Footer() {
           </p>
           <div className="flex gap-3 mt-6">
             <a 
-              href="#" 
+              href="https://www.instagram.com/massagelondonnigeria/" 
               aria-label="Instagram"
               className="w-9 h-9 border border-border-purple flex items-center justify-center text-muted no-underline transition-all duration-300 hover:border-[#E1306C] hover:text-[#E1306C] rounded-full hover:scale-105"
             >
