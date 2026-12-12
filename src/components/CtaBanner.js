@@ -15,11 +15,11 @@ export default function CtaBanner() {
           src="/images/08.jpg"
           alt="Background"
           fill
-          className="object-cover opacity-30"
+          className="object-cover opacity-50"
           onContextMenu={(e) => e.preventDefault()}
           draggable={false}
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-deep/70 via-deep/60 to-deep/70" />
+        <div className="absolute inset-0 bg-gradient-to-b from-deep/70 via-deep/60 to-deep/70 img-overlay-b" />
       </div>
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_50%,rgba(168,85,247,0.07)_0%,transparent_65%)] z-10" />
       <h2 className="font-serif text-[clamp(2rem,4vw,3.5rem)] font-light text-white mb-4 relative z-20">

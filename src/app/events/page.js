@@ -14,8 +14,8 @@ export default function EventsPage() {
     <div className="page-fade">
       <section className="h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
-           <img src="/images/hero_2.png" alt="Events" className="w-full h-full object-cover opacity-20" />
-           <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent" />
+           <img src="/images/hero_2.png" alt="Events" className="w-full h-full object-cover opacity-45" />
+           <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent img-overlay" />
         </div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_60%,rgba(168,85,247,0.08)_0%,transparent_60%)]" />
         <ScrollReveal direction="down">
@@ -45,7 +45,7 @@ export default function EventsPage() {
               className="group glass-card-purple p-6 rounded-3xl transition-all duration-500 hover:-translate-y-2"
             >
               <div className="relative aspect-[16/9] overflow-hidden rounded-2xl mb-6">
-                <img src={e.image} alt={e.title} className="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-all duration-700 group-hover:scale-105" onContextMenu={(e) => e.preventDefault()} draggable={false} />
+                <img src={e.image} alt={e.title} className="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-all duration-700 group-hover:scale-105" onContextMenu={(e) => e.preventDefault()} draggable={false} />
                 <div className="absolute top-4 right-4 bg-purple text-black text-[0.6rem] tracking-[0.2em] uppercase px-4 py-2 rounded-full font-medium z-10">
                   {e.date}
                 </div>

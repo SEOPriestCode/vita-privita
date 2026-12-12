@@ -14,8 +14,8 @@ export default function GalleryPage() {
     <div className="page-fade">
       <section className="h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
-           <img src="/images/hero_1.png" alt="Gallery" className="w-full h-full object-cover opacity-20" />
-           <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent" />
+           <img src="/images/hero_1.png" alt="Gallery" className="w-full h-full object-cover opacity-45" />
+           <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent img-overlay" />
         </div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_60%,rgba(168,85,247,0.08)_0%,transparent_60%)]" />
         <ScrollReveal direction="down">
@@ -46,8 +46,8 @@ export default function GalleryPage() {
             >
               <div className="relative group overflow-hidden rounded-3xl glass-card-purple p-3 transition-all duration-500 hover:shadow-[0_20px_50px_rgba(168,85,247,0.2)]">
                 <div className="absolute inset-0 bg-white/[0.02] pointer-events-none" />
-                <img src={img.url} alt={img.title} className="w-full h-auto rounded-[1.25rem] opacity-70 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
+                <img src={img.url} alt={img.title} className="w-full h-auto rounded-[1.25rem] opacity-90 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent img-overlay-hover opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-8">
                   <span className="font-serif text-lg text-white translate-y-4 group-hover:translate-y-0 transition-transform duration-500">{img.title}</span>
                 </div>
                 <div className="absolute inset-5 border border-white/10 rounded-2xl pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500" />

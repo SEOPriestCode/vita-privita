@@ -2,18 +2,22 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { REGIONS } from "@/data/constants";
 import { useRegion } from "@/context/RegionContext";
 
 export default function Footer() {
   const { region } = useRegion();
   const r = REGIONS[region];
+  const pathname = usePathname();
+  const base = pathname?.startsWith("/uk") ? "/uk" : "";
+  const p = (path) => (base ? `${base}${path}` : path);
 
   return (
     <footer className="bg-black pt-16 px-6 md:px-12 pb-8 border-t border-border-purple">
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12 max-w-[1200px] mx-auto">
         <div className="lg:col-span-2">
-          <Link href="/" className="group flex items-center gap-3.5 mb-6 no-underline cursor-pointer">
+          <Link href={p("/")} className="group flex items-center gap-3.5 mb-6 no-underline cursor-pointer">
             <div className="relative flex items-center justify-center w-11 h-11 rounded-full bg-white/5 border border-purple-light/20 shadow-[0_0_15px_rgba(168,85,247,0.1)] transition-all duration-500 group-hover:scale-105 group-hover:border-purple group-hover:shadow-[0_0_20px_rgba(168,85,247,0.25)]">
               <Image src="/vwhite.png" alt="Vita Privita Logo" width={32} height={32} className="h-7 w-auto object-contain transition-transform duration-700 group-hover:rotate-[360deg]" />
             </div>
@@ -63,12 +67,13 @@ export default function Footer() {
         <div>
           <h4 className="text-[0.65rem] tracking-[0.2em] uppercase text-purple mb-6">Explore</h4>
           <ul className="list-none flex flex-col gap-3 p-0 m-0">
-            <li><Link href="/" className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Home</Link></li>
-            <li><Link href="/about" className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Our Story</Link></li>
-            <li><Link href="/therapists" className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Therapists</Link></li>
-            <li><Link href="/gallery" className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Gallery</Link></li>
-            <li><Link href="/events" className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Events</Link></li>
-            <li><Link href="/contact" className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Contact</Link></li>
+            <li><Link href={p("/")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Home</Link></li>
+            <li><Link href={p("/about")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Our Story</Link></li>
+            <li><Link href={p("/therapists")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Therapists</Link></li>
+            <li><Link href={p("/gallery")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Gallery</Link></li>
+            <li><Link href={p("/events")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Events</Link></li>
+            <li><Link href={p("/blog")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Blog</Link></li>
+            <li><Link href={p("/contact")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Contact</Link></li>
           </ul>
         </div>
 
@@ -104,8 +109,8 @@ export default function Footer() {
       <div className="border-t border-border-purple pt-8 flex justify-between items-center flex-wrap gap-4 max-w-[1200px] mx-auto">
         <p className="text-[0.7rem] text-muted m-0">© {new Date().getFullYear()} Vita Privita. All rights reserved.</p>
         <div className="flex gap-6">
-          <Link href="/privacy" className="text-[0.7rem] text-muted no-underline transition-colors hover:text-purple">Privacy Policy</Link>
-          <Link href="/terms" className="text-[0.7rem] text-muted no-underline transition-colors hover:text-purple">Terms of Service</Link>
+          <Link href={p("/privacy")} className="text-[0.7rem] text-muted no-underline transition-colors hover:text-purple">Privacy Policy</Link>
+          <Link href={p("/terms")} className="text-[0.7rem] text-muted no-underline transition-colors hover:text-purple">Terms of Service</Link>
         </div>
       </div>
     </footer>

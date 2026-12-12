@@ -45,8 +45,8 @@ export default function TermsPage() {
       {/* HERO HEADER */}
       <section className="h-[45vh] min-h-[350px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
-          <img src="/images/hero_1.png" alt="Terms of Service" className="w-full h-full object-cover opacity-15" />
-          <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent" />
+          <img src="/images/hero_1.png" alt="Terms of Service" className="w-full h-full object-cover opacity-35" />
+          <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent img-overlay" />
         </div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_60%,rgba(168,85,247,0.06)_0%,transparent_60%)]" />
         <div className="max-w-[1200px] mx-auto w-full relative z-10">

@@ -7,9 +7,189 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ChatWidget from "@/components/ChatWidget";
 import "./globals.css";
 
+const siteUrl = "https://vitaprivita.com";
+
 export const metadata = {
-  title: "Vita Privita | The Art of Sensual Pleasure",
-  description: "Exclusive Outcall Massage - Professional, Discreet, Confidential.",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "Vita Privita | Luxury Outcall Massage in Lagos & Ikeja | December Specials",
+    template: "%s | Vita Privita"
+  },
+  description: "Premium outcall massage services in Lagos, Ikeja, and across Nigeria. Professional, discreet, confidential. Yoni, Nuru, Tantric, Lingam, Couples & Four-Hand massages. Book your December session today.",
+  keywords: [
+    "massage",
+    "massage in Lagos",
+    "massage in Ikeja",
+    "massage in Nigeria",
+    "massage Lekki",
+    "massage Victoria Island",
+    "massage VI",
+    "massage Ikoyi",
+    "massage Ikeja",
+    "massage Ajah",
+    "massage Maryland",
+    "massage Festac",
+    "massage GRA",
+    "massage Lagos Island",
+    "outcall massage Lagos",
+    "home massage Lagos",
+    "hotel massage Lagos",
+    "December massage",
+    "December specials",
+    "Detty December",
+    "Detty December Lagos",
+    "December in Lagos",
+    "Lagos December events",
+    "New Year Lagos",
+    "NYE Lagos",
+    "Christmas in Lagos",
+    "outcall massage",
+    "home massage",
+    "hotel massage",
+    "luxury massage",
+    "discreet massage",
+    "confidential massage",
+    "Yoni massage",
+    "Nuru massage",
+    "Tantric massage",
+    "Lingam massage",
+    "Couples massage",
+    "Four-hand massage",
+    "sensual massage",
+    "erotic massage",
+    "bodywork",
+    "therapeutic massage",
+    "relaxation massage",
+    "Vita Privita",
+    "Lagos massage",
+    "Ikeja massage",
+    "Victoria Island massage",
+    "Lekki massage",
+    "Ajah massage",
+    "Yaba massage",
+    "Surulere massage"
+  ],
+  authors: [{ name: "Vita Privita" }],
+  creator: "Vita Privita",
+  publisher: "Vita Privita",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  openGraph: {
+    title: "Vita Privita | Luxury Outcall Massage in Lagos & Ikeja",
+    description: "Premium outcall massage services in Lagos, Ikeja, and across Nigeria. Professional, discreet, confidential. Book your December session today.",
+    url: siteUrl,
+    siteName: "Vita Privita",
+    images: [
+      {
+        url: "/images/hero_1.png",
+        width: 1200,
+        height: 630,
+        alt: "Vita Privita - Luxury Outcall Massage",
+      },
+    ],
+    locale: "en_NG",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Vita Privita | Luxury Outcall Massage in Lagos & Ikeja",
+    description: "Premium outcall massage services in Lagos, Ikeja, and across Nigeria. Professional, discreet, confidential.",
+    images: ["/images/hero_1.png"],
+  },
+  alternates: {
+    canonical: siteUrl,
+  },
+  category: "Health & Beauty",
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": siteUrl,
+  "name": "Vita Privita",
+  "description": "Premium outcall massage services offering Yoni, Nuru, Tantric, Lingam, Couples, and Four-Hand massages in Lagos, Ikeja, and across Nigeria. Professional, discreet, and confidential.",
+  "url": siteUrl,
+  "telephone": "+2348027275937",
+  "email": "vitaprivitanigeria@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lagos",
+    "addressRegion": "Lagos State",
+    "addressCountry": "NG"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "6.5244",
+    "longitude": "3.3792"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+      "opens": "10:00",
+      "closes": "22:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Friday", "Saturday"],
+      "opens": "10:00",
+      "closes": "00:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "12:00",
+      "closes": "20:00"
+    }
+  ],
+  "priceRange": "₦₦₦",
+  "serviceType": [
+    "Yoni Massage",
+    "Nuru Massage",
+    "Tantric Massage",
+    "Lingam Massage",
+    "Couples Massage",
+    "Four-Hand Massage",
+    "Outcall Massage",
+    "Home Massage",
+    "Hotel Massage"
+  ],
+  "areaServed": [
+    { "@type": "City", "name": "Lagos" },
+    { "@type": "City", "name": "Ikeja" },
+    { "@type": "City", "name": "Victoria Island" },
+    { "@type": "City", "name": "Ikoyi" },
+    { "@type": "City", "name": "Lekki" },
+    { "@type": "City", "name": "Ajah" },
+    { "@type": "City", "name": "Sangotedo" },
+    { "@type": "City", "name": "Victoria Garden City" },
+    { "@type": "City", "name": "Banana Island" },
+    { "@type": "City", "name": "Maryland" },
+    { "@type": "City", "name": "Festac" },
+    { "@type": "City", "name": "Yaba" },
+    { "@type": "City", "name": "Surulere" },
+    { "@type": "City", "name": "Ikorodu" },
+    { "@type": "City", "name": "Epe" }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/vitaprivita",
+    "https://www.facebook.com/vitaprivita",
+    "https://twitter.com/vitaprivita"
+  ]
 };
 
 export default function RootLayout({ children }) {
@@ -36,6 +216,10 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="antialiased font-light text-white bg-black">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <ThemeProvider>
           <RegionProvider>
             <RegionSelector />

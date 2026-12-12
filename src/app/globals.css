@@ -155,3 +155,51 @@
     transform: rotateY(180deg);
   }
 }
+
+/* Light-mode image visibility & overlay tuning */
+:root {
+  --ov-top: rgba(21, 10, 36, 0.95);
+  --ov-mid: rgba(21, 10, 36, 0.4);
+  --ov-bot: rgba(21, 10, 36, 0.7);
+  --ov-bot-mid: rgba(21, 10, 36, 0.6);
+}
+:root.light {
+  --ov-top: rgba(255, 255, 255, 0.55);
+  --ov-mid: rgba(255, 255, 255, 0.1);
+  --ov-bot: rgba(255, 255, 255, 0.45);
+  --ov-bot-mid: rgba(255, 255, 255, 0.25);
+}
+
+.img-overlay {
+  background: linear-gradient(to top, var(--ov-top) 0%, var(--ov-mid) 55%, transparent 100%);
+}
+.img-overlay-b {
+  background: linear-gradient(to bottom, var(--ov-bot) 0%, var(--ov-bot-mid) 50%, var(--ov-bot) 100%);
+}
+.img-overlay-hover {
+  background: linear-gradient(to top, var(--ov-top) 0%, transparent 70%);
+}
+
+.hero-dim { background: rgba(0, 0, 0, 0.5); }
+.hero-fade { background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, transparent 45%, rgba(0,0,0,0.85) 100%); }
+:root.light .hero-dim { background: rgba(255, 255, 255, 0.15); }
+:root.light .hero-fade { background: linear-gradient(to bottom, rgba(255,255,255,0.25) 0%, rgba(255,255,255,0.03) 45%, rgba(255,255,255,0.4) 100%); }
+
+:root.light .opacity-35,
+:root.light .opacity-45,
+:root.light .opacity-50,
+:root.light .opacity-60,
+:root.light .opacity-70,
+:root.light .opacity-80,
+:root.light .opacity-90,
+:root.light .opacity-100 { opacity: 1; }
+
+/* Treatment card front: text sits on the photo, force readable white in light mode */
+.treatment-card-front .img-overlay {
+  background: linear-gradient(to top, rgba(10, 5, 20, 0.88) 0%, rgba(10, 5, 20, 0.4) 55%, transparent 100%);
+}
+:root.light .treatment-card-front,
+:root.light .treatment-card-front * {
+  color: #ffffff;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55), 0 0 14px rgba(0, 0, 0, 0.35);
+}

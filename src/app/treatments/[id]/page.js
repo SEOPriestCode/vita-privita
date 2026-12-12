@@ -1,7 +1,8 @@
 "use client";
 
-import { use, useEffect, useState } from "react";
-import { useRouter } from "next/navigation";
+import { use, useEffect } from "react";
+import Link from "next/link";
+import { useRouter, usePathname } from "next/navigation";
 import { useRegion } from "@/context/RegionContext";
 import { REGIONS } from "@/data/constants";
 import CtaBanner from "@/components/CtaBanner";
@@ -14,10 +15,22 @@ export default function TreatmentPage({ params }) {
   const resolvedParams = use(params);
   const treatmentId = resolvedParams.id;
   const router = useRouter();
+  const pathname = usePathname();
   const { region, TREATMENTS } = useRegion();
   const r = REGIONS[region];
 
-  const [t, setT] = useState(null);
+  const t = TREATMENTS.find((tr) => tr.id === treatmentId);
+
+  const blogSlugs = {
+    yoni: "yoni-massage-guide",
+    nuru: "nuru-massage-experience",
+    tantric: "tantric-massage-benefits",
+    lingam: "lingam-massage-guide",
+    couples: "couples-massage-experience",
+    fourhand: "four-hand-massage-london",
+  };
+  const blogSlug = blogSlugs[t?.id];
+  const blogBase = pathname?.startsWith("/uk") ? "/uk/blog" : "/blog";
 
   // Map treatment IDs to appropriate images (randomly assigned from numbered jpg files)
   const treatmentImages = {
@@ -30,13 +43,8 @@ export default function TreatmentPage({ params }) {
   };
 
   useEffect(() => {
-    const found = TREATMENTS.find(tr => tr.id === treatmentId);
-    if (found) {
-      setT(found);
-    } else {
-      router.push("/");
-    }
-  }, [treatmentId, router, TREATMENTS]);
+    if (!t) router.push("/");
+  }, [t, router]);
 
   if (!t) return null;
 
@@ -44,8 +52,8 @@ export default function TreatmentPage({ params }) {
     <div className="page-fade">
       <section className="h-[40vh] sm:h-[50vh] min-h-[350px] sm:min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-8 sm:pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
-          <Image src={treatmentImages[t.id] || "/images/hero_1.png"} alt={t.name} fill className="object-cover opacity-20" onContextMenu={(e) => e.preventDefault()} draggable={false} />
-          <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent" />
+          <Image src={treatmentImages[t.id] || "/images/hero_1.png"} alt={t.name} fill className="object-cover opacity-45" onContextMenu={(e) => e.preventDefault()} draggable={false} />
+          <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent img-overlay" />
         </div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_60%,rgba(168,85,247,0.08)_0%,transparent_60%)]" />
         <ScrollReveal direction="down">
@@ -106,7 +114,7 @@ export default function TreatmentPage({ params }) {
           <ScrollReveal direction="left">
             <div className="relative">
               <div className="w-full aspect-[3/4] sm:aspect-[4/5] flex items-center justify-center font-serif text-[3rem] sm:text-[4rem] text-purple-dim italic relative overflow-hidden glass-card-purple rounded-3xl p-3">
-                <Image src={treatmentImages[t.id] || "/images/hero_2.png"} alt={t.name} fill className="object-cover opacity-30 rounded-2xl" onContextMenu={(e) => e.preventDefault()} draggable={false} />
+                <Image src={treatmentImages[t.id] || "/images/hero_2.png"} alt={t.name} fill className="object-cover opacity-60 rounded-2xl" onContextMenu={(e) => e.preventDefault()} draggable={false} />
                 <div className="absolute inset-4 sm:inset-6 border border-white/10 pointer-events-none rounded-xl" />
                 <span className="relative z-10">{t.emoji}</span>
               </div>
@@ -114,6 +122,31 @@ export default function TreatmentPage({ params }) {
           </ScrollReveal>
         </div>
       </section>
+
+      {blogSlug && (
+        <section className="py-16 px-6 md:px-12 max-w-[1200px] mx-auto">
+          <ScrollReveal>
+            <div className="bg-card border border-border-purple rounded-2xl p-8 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+              <div>
+                <div className="section-label">From the Blog</div>
+                <h2 className="font-serif text-2xl sm:text-3xl text-white mb-2">
+                  Learn more about {t.name}
+                </h2>
+                <p className="text-[0.85rem] text-muted max-w-[520px]">
+                  Read our complete guide to this treatment — what to expect,
+                  benefits, and how to get the most from your session.
+                </p>
+              </div>
+              <Link
+                href={`${blogBase}/${blogSlug}`}
+                className="shrink-0 font-sans text-[0.7rem] tracking-[0.2em] uppercase bg-purple text-black px-8 py-3.5 no-underline rounded-full hover:bg-purple-light transition-colors"
+              >
+                Read the Guide →
+              </Link>
+            </div>
+          </ScrollReveal>
+        </section>
+      )}
 
       <CtaBanner />
     </div>

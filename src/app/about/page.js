@@ -15,8 +15,8 @@ export default function AboutPage() {
       {/* HEADER */}
       <section className="h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
-           <img src="/images/hero_2.png" alt="About" className="w-full h-full object-cover opacity-20" />
-           <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent" />
+           <img src="/images/hero_2.png" alt="About" className="w-full h-full object-cover opacity-45" />
+           <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent img-overlay" />
         </div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_60%,rgba(168,85,247,0.08)_0%,transparent_60%)]" />
         <ScrollReveal direction="down">
@@ -49,7 +49,7 @@ export default function AboutPage() {
           <ScrollReveal direction="left">
             <div className="relative">
                <div className="w-full aspect-[3/4] overflow-hidden relative rounded-3xl glass-card-purple p-2">
-                  <img src="/images/about.png" alt="Our Story" className="w-full h-full object-cover rounded-[1.25rem] opacity-80" />
+                  <img src="/images/about.png" alt="Our Story" className="w-full h-full object-cover rounded-[1.25rem] opacity-100" />
                   <div className="absolute inset-5 border border-white/10 rounded-[1rem] pointer-events-none" />
                 </div>
             </div>

@@ -52,7 +52,7 @@ export default function HeroSlider() {
           transition={{ duration: 1.5, ease: "easeOut" }}
           className="absolute inset-0 z-0"
         >
-          <div className="absolute inset-0 bg-black/50 z-10" />
+          <div className="absolute inset-0 hero-dim z-10" />
           <img
             src={slides[current].image}
             alt="Hero Background"
@@ -63,7 +63,7 @@ export default function HeroSlider() {
         </motion.div>
       </AnimatePresence>
 
-      <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black z-10" />
+      <div className="absolute inset-0 hero-fade z-10" />
       
       <div className="relative z-20 text-center max-w-[900px] px-6 md:px-8">
         <motion.span 

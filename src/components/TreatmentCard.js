@@ -50,17 +50,17 @@ export default function TreatmentCard({ t, r, index }) {
       >
         {/* FRONT */}
         <div className="absolute inset-0 backface-hidden w-full h-full">
-          <Link href={`/treatments/${t.id}`} className="block h-full bg-surface relative overflow-hidden transition-all duration-400 hover:bg-card no-underline border border-border-purple rounded-3xl">
+          <Link href={`/treatments/${t.id}`} className="treatment-card-front block h-full bg-surface relative overflow-hidden transition-all duration-400 hover:bg-card no-underline border border-border-purple rounded-3xl">
             <div className="absolute inset-0">
               <Image
                 src={treatmentImages[t.id] || "/images/hero_1.png"}
                 alt={t.name}
                 fill
-                className="object-cover opacity-40"
+                className="object-cover opacity-70"
                 onContextMenu={(e) => e.preventDefault()}
                 draggable={false}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/50 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/50 to-transparent img-overlay" />
             </div>
             <div className="relative z-10 p-6 sm:p-10 h-full flex flex-col">
               <div className="font-serif text-[2.5rem] sm:text-[3.5rem] font-light text-border-purple leading-none mb-4">{t.num}</div>

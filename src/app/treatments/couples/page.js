@@ -6,11 +6,15 @@ import CtaBanner from "@/components/CtaBanner";
 import ScrollReveal from "@/components/ScrollReveal";
 import { motion } from "framer-motion";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import Image from "next/image";
 
 export default function CouplesPage() {
   const { region, TREATMENTS } = useRegion();
   const r = REGIONS[region];
+  const pathname = usePathname();
+  const base = pathname?.startsWith("/uk") ? "/uk" : "";
+  const p = (path) => (base ? `${base}${path}` : path);
 
   // Filter for the four main treatments that can be done as couples
   const couplesTreatments = TREATMENTS.filter(t =>
@@ -29,8 +33,8 @@ export default function CouplesPage() {
     <div className="page-fade">
       <section className="h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
-          <Image src="/images/hero_1.png" alt="Couples Treatments" fill className="object-cover opacity-20" />
-          <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent" />
+          <Image src="/images/hero_1.png" alt="Couples Treatments" fill className="object-cover opacity-45" />
+          <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent img-overlay" />
         </div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_60%,rgba(168,85,247,0.08)_0%,transparent_60%)]" />
         <ScrollReveal direction="down">
@@ -52,7 +56,7 @@ export default function CouplesPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {couplesTreatments.map((t, idx) => (
             <ScrollReveal key={t.id} direction={idx % 2 === 0 ? "right" : "left"}>
-              <Link href={`/treatments/${t.id}`} className="block group">
+              <Link href={p(`/treatments/${t.id}`)} className="block group">
                 <div className="glass-card-purple rounded-3xl p-6 md:p-8 h-full transition-all duration-300 hover:border-purple/50">
                   <div className="flex items-start justify-between mb-6">
                     <div className="font-serif text-[3rem] text-purple-dim italic">{t.emoji}</div>
@@ -112,6 +116,27 @@ export default function CouplesPage() {
             >
               Book Couples Treatment
             </a>
+          </div>
+        </ScrollReveal>
+
+        <ScrollReveal className="mt-16">
+          <div className="bg-card border border-border-purple rounded-2xl p-8 sm:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div>
+              <div className="section-label">From the Blog</div>
+              <h3 className="font-serif text-2xl sm:text-3xl text-white mb-2">
+                The Complete Couples Massage Guide
+              </h3>
+              <p className="text-[0.85rem] text-muted max-w-[520px]">
+                Learn how a Couples Massage deepens intimacy, what to expect,
+                and why it is the most booked shared experience.
+              </p>
+            </div>
+            <Link
+              href={p("/blog/couples-massage-experience")}
+              className="shrink-0 font-sans text-[0.7rem] tracking-[0.2em] uppercase bg-purple text-black px-8 py-3.5 no-underline rounded-full hover:bg-purple-light transition-colors"
+            >
+              Read the Guide →
+            </Link>
           </div>
         </ScrollReveal>
       </section>
