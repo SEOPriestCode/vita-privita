@@ -9,12 +9,12 @@ export const metadata = {
     "discreet massage service",
     "sensual wellness Lagos",
   ],
-  alternates: { canonical: "https://vitaprivita.com/about" },
+  alternates: { canonical: "https://vitaprivita.com.ng/about" },
   openGraph: {
     title: "About Us | Vita Privita",
     description:
       "Lagos' premium outcall massage service. Discreet, professional, confidential.",
-    url: "https://vitaprivita.com/about",
+    url: "https://vitaprivita.com.ng/about",
     type: "website",
   },
 };

@@ -9,11 +9,11 @@ export const metadata = {
     "exclusive wellness events",
     "Vita Privita events",
   ],
-  alternates: { canonical: "https://vitaprivita.com/events" },
+  alternates: { canonical: "https://vitaprivita.com.ng/events" },
   openGraph: {
     title: "Exclusive Events | Vita Privita",
     description: "Private events and workshops by Vita Privita in Lagos and Nigeria.",
-    url: "https://vitaprivita.com/events",
+    url: "https://vitaprivita.com.ng/events",
     type: "website",
   },
 };

@@ -1,5 +1,5 @@
-import Link from "next/link";
 import Image from "next/image";
+import RegionAwareLink from "@/components/RegionAwareLink";
 import { BLOG_POSTS } from "@/data/blog";
 import ScrollReveal from "@/components/ScrollReveal";
 import CtaBanner from "@/components/CtaBanner";
@@ -33,7 +33,7 @@ export default function BlogPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {BLOG_POSTS.map((post, idx) => (
             <ScrollReveal key={post.slug} delay={idx * 0.08}>
-              <Link
+              <RegionAwareLink
                 href={`/blog/${post.slug}`}
                 className="group block bg-card border border-border-purple rounded-2xl overflow-hidden no-underline transition-all duration-300 hover:border-purple hover:shadow-[0_0_30px_rgba(168,85,247,0.15)]"
               >
@@ -65,7 +65,7 @@ export default function BlogPage() {
                     Read More →
                   </span>
                 </div>
-              </Link>
+              </RegionAwareLink>
             </ScrollReveal>
           ))}
         </div>

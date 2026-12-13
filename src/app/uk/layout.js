@@ -21,18 +21,18 @@ export const metadata = {
     "Kensington massage",
     "Notting Hill massage",
   ],
-  alternates: { canonical: "https://vitaprivita.com/uk" },
+  alternates: { canonical: "https://vitaprivita.co.uk/uk" },
   openGraph: {
     title: "Vita Privita UK | Luxury Outcall Massage in London",
     description:
       "Premium outcall massage services in London and across the UK. Discreet, professional, confidential.",
-    url: "https://vitaprivita.com/uk",
+    url: "https://vitaprivita.co.uk/uk",
     siteName: "Vita Privita",
     type: "website",
   },
 };
 
-const siteUrl = "https://vitaprivita.com";
+const siteUrl = "https://vitaprivita.co.uk";
 
 const ukBusinessSchema = {
   "@context": "https://schema.org",

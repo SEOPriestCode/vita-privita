@@ -537,6 +537,400 @@ export const BLOG_POSTS = [
       },
     ],
   },
+  {
+    slug: "massage-ajah-maryland-guide",
+    title: "Massage in Ajah & Maryland: The Complete Outcall Guide",
+    excerpt:
+      "Ajah and Maryland are two of Lagos' fastest-growing districts — and two of the most searched for massage services. Here is everything you need to know about booking a discreet outcall massage in Ajah, Maryland, and the Lekki corridor.",
+    date: "2026-12-08",
+    readTime: "5 min read",
+    category: "Areas",
+    image: "/images/03.jpg",
+    keywords:
+      "massage Ajah, massage Maryland Lagos, outcall massage Ajah, home massage Maryland, massage Lekki Phase 1, massage Ajah Phase 1, massage Ajah Phase 2, massage Sangotedo, massage Lagos West, Ajah massage service, Maryland massage Lagos, massage near me Ajah",
+    content: [
+      {
+        p: [
+          "Ajah and Maryland have transformed Lagos's western corridor into one of the city's most dynamic residential districts. From Ajah Phase 1's quiet estates to Maryland's busy commercial spine and Sangotedo's coastal stretch, thousands of residents and visitors search for 'massage Ajah' and 'massage Maryland' every month.",
+          "Vita Privita provides premium outcall massage across the entire Lekki–Ajah–Maryland corridor. Our therapists travel to your home, hotel, or office — fully discreet, fully professional, and available seven days a week.",
+        ],
+      },
+      {
+        h2: "Why Ajah & Maryland Residents Choose Outcall Massage",
+        list: [
+          "No travel time — your therapist comes to you, whether you are in Ajah Phase 1, Maryland Estate, or Sangotedo",
+          "Complete privacy — no reception desks, no waiting rooms, no chance of being seen",
+          "Flexible timing — early morning, late evening, and same-day bookings available",
+          "Hotel-friendly — perfect for guests staying at the many hotels and serviced apartments along the Lekki–Ajah axis",
+        ],
+      },
+      {
+        h2: "Popular Treatments in the Ajah & Maryland Area",
+        p: [
+          "Our most requested treatments in this area are the Nuru Massage for full-body sensory relaxation, the Tantric Massage for deep energetic release, and the Couples Massage — especially popular among expats and young professionals living along the corridor.",
+          "During Detty December, hotel massage bookings in Maryland and Lekki hotels surge as visitors arrive for the season. We recommend booking at least 48 hours ahead during December.",
+        ],
+      },
+      {
+        h2: "Service Areas We Cover",
+        p: [
+          "Beyond Ajah and Maryland, our therapists serve Lekki Phase 1, Lekki Phase 2, Ikate, Sangotedo, Chevron Drive, Elegushi, and all of Lagos Island and the mainland. If you are anywhere in Lagos, we can reach you.",
+          "Every booking includes a pre-session consultation by WhatsApp to confirm your location, preferred time, and treatment. Payment is secure and discreet.",
+        ],
+      },
+      {
+        h2: "Book Your Ajah or Maryland Massage",
+        p: [
+          "Searching for a massage near you in Ajah or Maryland? Message us on WhatsApp and we will have a therapist at your door within hours. Discretion is guaranteed from the first message to the last.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "massage-ikeja-gra-guide",
+    title: "Massage in Ikeja: GRA, Allen, Opebi & Computer Village Guide",
+    excerpt:
+      "Ikeja is Lagos' business capital — and one of the highest-demand areas for outcall massage. From GRA estates to Allen Avenue offices and Opebi hotels, here is your complete guide to massage in Ikeja.",
+    date: "2026-12-09",
+    readTime: "5 min read",
+    category: "Areas",
+    image: "/images/05.jpg",
+    keywords:
+      "massage Ikeja, massage GRA Lagos, massage Allen Avenue, massage Opebi, massage Computer Village, outcall massage Ikeja, home massage Ikeja, hotel massage Ikeja, massage Ikeja GRA, Ikeja massage service, massage near me Ikeja, Ikeja massage Lagos",
+    content: [
+      {
+        p: [
+          "Ikeja is where Lagos works — government offices, multinational headquarters, banks, and the city's busiest commercial corridors. After long hours in Allen Avenue towers or meetings around Opebi, an outcall massage in Ikeja is the fastest way to decompress without leaving your home or hotel.",
+          "Vita Privita's Ikeja coverage includes GRA estates, Allen Avenue, Opebi, Computer Village, Palmgrove, and every surrounding neighbourhood. Same-day bookings are available seven days a week.",
+        ],
+      },
+      {
+        h2: "Massage for Ikeja's Professionals",
+        p: [
+          "Our Ikeja clients are predominantly business professionals, executives, and civil servants who book late-evening sessions after work. The most popular treatments are the Tantric Massage for stress release and the Four-Hand Massage for clients who want the deepest possible relaxation in a shorter session.",
+          "For couples living in GRA or visiting family in Ikeja during the holidays, the Couples Massage is our most booked treatment in this area — especially in December when families reunite.",
+        ],
+      },
+      {
+        h2: "Hotel Massage in Ikeja",
+        p: [
+          "Ikeja has one of Lagos' highest concentrations of business hotels — Federal Palace, Eko Hotel suites, and dozens of serviced apartments around Opebi and Allen. Hotel massage is extremely popular here, and our therapists are experienced in discreet hotel-room sessions with professional arrival and departure.",
+          "If you are staying at a hotel in Ikeja for business or a family visit, you can book a session as late as 10 PM most nights.",
+        ],
+      },
+      {
+        h2: "Coverage Across Ikeja",
+        list: [
+          "Ikeja GRA and Government Residential Area estates",
+          "Allen Avenue and the central business district",
+          "Opebi, Palmgrove, and the airport corridor",
+          "Computer Village and surrounding markets",
+          "Ikeja along the Lagos–Ibadan expressway corridor",
+        ],
+      },
+      {
+        h2: "Book Your Ikeja Massage",
+        p: [
+          "Whether you are in a GRA apartment, an Allen Avenue office, or an Opebi hotel room, we bring the full Vita Privita experience to you. Message us on WhatsApp for same-day availability.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "hotel-massage-lagos-guide",
+    title: "Hotel Massage in Lagos: What to Expect in Your Room",
+    excerpt:
+      "Hotel massage is the most discreet way to enjoy a sensual treatment in Lagos — no travel, no waiting, complete privacy. Here is exactly how an outcall hotel massage works and what to expect.",
+    date: "2026-12-10",
+    readTime: "5 min read",
+    category: "Guides",
+    image: "/images/06.jpg",
+    keywords:
+      "hotel massage Lagos, hotel massage Victoria Island, hotel massage Lekki, hotel massage Ikeja, outcall massage hotel Lagos, in-room massage Lagos, hotel massage December, massage hotel room Lagos, discreet hotel massage, Lagos hotel massage service",
+    content: [
+      {
+        p: [
+          "During Detty December, hotel massage becomes Lagos's most requested booking type. Visitors arrive for concerts, weddings, and holidays — and after a night out at a VI club or a beach party in Lekki, the last thing they want is a long drive home. An in-room hotel massage solves that completely.",
+          "Vita Privita provides hotel massage across every major hotel district in Lagos — Victoria Island, Ikoyi, Lekki, Ikeja, and the mainland. Your therapist arrives at your room, delivers the full treatment, and departs discreetly.",
+        ],
+      },
+      {
+        h2: "How Hotel Massage Works",
+        list: [
+          "Book via WhatsApp — tell us your hotel name, room number, and preferred time",
+          "Your therapist arrives at the hotel lobby and is escorted to your room by you",
+          "The full treatment takes place in your room — bed, bathroom, or suite space",
+          "All oils, linens, and equipment are brought by the therapist — nothing needed from you",
+          "Complete discretion — no registration at the front desk, no questions asked",
+        ],
+      },
+      {
+        h2: "Which Hotels We Serve",
+        p: [
+          "We regularly serve Eko Hotel and Suites, InterContinental Lagos, Wheatbaker, Eko Suites, Federal Palace, and dozens of boutique hotels and serviced apartments across VI, Ikoyi, Lekki, Ikeja, and Maryland. If your hotel has guest room service, we can almost certainly reach you.",
+          "Apartment-style hotels and Airbnbs are equally welcome — many of our December clients book in-room sessions at their Lekki or VI short-let apartments.",
+        ],
+      },
+      {
+        h2: "Why Hotel Massage Peaks in December",
+        p: [
+          "Detty December brings thousands of visitors to Lagos hotels — many of whom have never had a professional sensual massage before. Hotel massage removes every barrier: no travel, no preparation, no awkwardness. You simply open the door and the experience begins.",
+          "December hotel massage slots fill fast — we recommend booking at least 48–72 hours ahead, especially for weekend evenings.",
+        ],
+      },
+      {
+        h2: "Book Your Hotel Massage",
+        p: [
+          "Send us your hotel name and preferred time on WhatsApp — we will confirm availability within minutes. Discretion is guaranteed at every step.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "massage-after-detty-december",
+    title: "Post-Detty December Recovery: How Massage Rebuilds Your Body",
+    excerpt:
+      "You partied through December — concerts, beach days, late nights, and endless Lagos traffic. Now your body needs recovery. Here is how a professional massage session can reset your system after the most intense month of the year.",
+    date: "2026-12-11",
+    readTime: "5 min read",
+    category: "Wellness",
+    image: "/images/07.jpg",
+    keywords:
+      "massage after Detty December, Detty December recovery, Lagos December recovery, post-party massage Lagos, January massage Lagos, recovery massage Nigeria, massage after travel Lagos, Detty December hangover recovery, New Year massage Lagos, January wellness Lagos",
+    content: [
+      {
+        p: [
+          "Detty December ends — but your body remembers everything. Weeks of late nights, heat, alcohol, travel, and overstimulation leave even the most resilient Lagos resident running on empty. January is when Lagos slows down, and it is the perfect time to invest in recovery.",
+          "A professional massage is not just indulgence — it is physiological reset. Here is what happens inside your body during and after a session, and why January is the best month to book.",
+        ],
+      },
+      {
+        h2: "What December Does to Your Body",
+        list: [
+          "Sleep debt — weeks of 3–4 AM bedtimes disrupt your circadian rhythm",
+          "Dehydration — Lagos heat plus alcohol and travel depletes your system",
+          "Inflammation — late nights, rich food, and stress hormones raise inflammation markers",
+          "Muscle tension — hours in traffic, dancing, and carrying luggage lock tension in your body",
+          "Nervous system overload — constant stimulation keeps your cortisol elevated",
+        ],
+      },
+      {
+        h2: "How Massage Reverses the Damage",
+        p: [
+          "A 90-minute massage session triggers your parasympathetic nervous system — the 'rest and digest' state your body has been denied for weeks. Cortisol drops, muscle tension releases, and blood flow increases to every tissue.",
+          "The Tantric Massage is particularly effective for post-December recovery because it combines deep physical release with breathwork and energetic grounding — addressing both the physical exhaustion and the mental overstimulation of the season.",
+        ],
+      },
+      {
+        h2: "The January Reset Plan",
+        p: [
+          "We recommend a three-session January reset: one deep tissue or Tantric Massage in early January to release accumulated tension, one Couples Massage mid-month to reconnect with your partner after the holiday chaos, and one Nuru or Yoni Massage at month's end to celebrate your renewed state.",
+          "January is also our quietest month — you will get the most flexible scheduling and the most attentive service of the entire year.",
+        ],
+      },
+      {
+        h2: "Book Your January Recovery",
+        p: [
+          "Your body survived Detty December — now help it recover. Book your January massage session and start the year restored, centred, and ready for anything Lagos throws at you.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "massage-festac-amuwon-guide",
+    title: "Massage in Festac & Amuwo-Odofin: Lagos Mainland Guide",
+    excerpt:
+      "Festac Town and Amuwo-Odofin are two of Lagos' most populated mainland districts — and growing fast in demand for premium outcall massage. Here is your complete guide.",
+    date: "2026-12-12",
+    readTime: "4 min read",
+    category: "Areas",
+    image: "/images/09.jpg",
+    keywords:
+      "massage Festac, massage Amuwo-Odofin, massage Festac Town, outcall massage Festac, home massage Amuwo-Odofin, massage Lagos mainland, massage Satellite Town, massage Abule Egba, massage Agege, massage Lagos West mainland",
+    content: [
+      {
+        p: [
+          "Festac Town and Amuwo-Odofin house millions of Lagos residents across Satellite Town, Lagos Festac, Abule Egba, and the surrounding mainland districts. As these areas grow, so does demand for premium, discreet massage services — and Vita Privita now covers the entire corridor.",
+          "Our therapists travel to every corner of Festac and Amuwo-Odofin — from the quiet streets of Satellite Town to the busy commercial strips of Abule Egba and Agege.",
+        ],
+      },
+      {
+        h2: "Why Mainland Lagos Chooses Outcall",
+        p: [
+          "For Festac and Amuwo-Odofin residents, outcall massage is not a luxury — it is a necessity. The mainland's traffic can turn a 30-minute trip into two hours, and the last thing you want after a long day is another journey. Our therapists come to you.",
+          "We also serve the many hotels and guest houses in the area — particularly popular during December when families visit and out-of-town guests need discreet, convenient services.",
+        ],
+      },
+      {
+        h2: "Coverage Areas",
+        list: [
+          "Festac Town — Satellite Town, Lagos Festac, Amuwo-Odofin main",
+          "Abule Egba and Agege corridor",
+          "Ijesha, Ojota, and the Lagos–Ibadan expressway belt",
+          "Surulere, Yaba, and the central mainland",
+          "All of Lagos Island and the Lekki–VI axis",
+        ],
+      },
+      {
+        h2: "Popular Treatments in This Area",
+        p: [
+          "The Tantric Massage and Nuru Massage are our most requested treatments in Festac and Amuwo-Odofin — both offer deep relaxation and sensory release in a single session. For couples, the Four-Hand Massage provides a shared experience that many of our mainland clients book for anniversaries and special occasions.",
+        ],
+      },
+      {
+        h2: "Book Your Mainland Massage",
+        p: [
+          "No matter where you are in Lagos — Festac, Amuwo-Odofin, Ikeja, or the Island — we can reach you. Message us on WhatsApp for same-day availability and discreet booking.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "massage-mayfair-london",
+    title: "Massage in Mayfair: London's Most Exclusive Postcode",
+    excerpt:
+      "Mayfair is London's most prestigious address — and one of the most searched areas for luxury outcall massage. From Claridge's to private members' clubs, here is your guide to massage in Mayfair.",
+    date: "2026-12-13",
+    readTime: "5 min read",
+    category: "Areas",
+    image: "/images/10.jpg",
+    keywords:
+      "massage Mayfair, outcall massage Mayfair, luxury massage Mayfair, massage London W1, Mayfair massage service, discreet massage Mayfair, hotel massage Mayfair, Claridge's massage, Ritz London massage, Mayfair sensual massage, London Mayfair massage",
+    content: [
+      {
+        p: [
+          "Mayfair is where London comes to be seen — Savile Row tailoring, Claridge's and The Ritz hotels, private members' clubs on Grosvenor Square, and some of the world's most expensive property on the planet. It is also one of the most searched areas for luxury outcall massage in the UK.",
+          "Vita Privita UK provides discreet, premium massage services across Mayfair and the surrounding W1 postcode — from hotel suites to private residences to members' clubs.",
+        ],
+      },
+      {
+        h2: "Why Mayfair Clients Choose Outcall",
+        list: [
+          "Absolute privacy — no travel through Mayfair's busy streets, no risk of being seen",
+          "Hotel discretion — our therapists are experienced with Claridge's, The Ritz, and every five-star property in the area",
+          "Flexible timing — early morning before meetings, late evening after events, or any time in between",
+          "Premium service — every Mayfair booking is treated as a VIP experience from booking to departure",
+        ],
+      },
+      {
+        h2: "Popular Treatments in Mayfair",
+        p: [
+          "Our Mayfair clients most frequently book the Tantric Massage for deep stress release after demanding schedules, the Nuru Massage for a full sensory escape, and the Couples Massage for clients entertaining partners or spouses in the capital.",
+          "For clients staying at Claridge's, The Ritz, or The Connaught, we offer seamless in-room service with pre-arranged discreet access.",
+        ],
+      },
+      {
+        h2: "Coverage Across Mayfair & W1",
+        p: [
+          "Beyond Mayfair proper, we serve the entire W1 postcode — Marylebone, Fitzrovia, Soho, and the edges of Covent Garden. Our London coverage extends to Chelsea, Kensington, Notting Hill, Knightsbridge, and every central London neighbourhood.",
+        ],
+      },
+      {
+        h2: "Book Your Mayfair Massage",
+        p: [
+          "Mayfair demands discretion — and so do we. Message us on WhatsApp to arrange your session, and a professional therapist will arrive at your door, hotel, or club at your convenience.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "massage-chelsea-kensington",
+    title: "Massage in Chelsea & Kensington: West London's Premier Guide",
+    excerpt:
+      "Chelsea and Kensington are London's most affluent residential boroughs — and a top destination for luxury outcall massage. From Sloane Square to Kensington High Street, here is your complete guide.",
+    date: "2026-12-14",
+    readTime: "5 min read",
+    category: "Areas",
+    image: "/images/11.jpg",
+    keywords:
+      "massage Chelsea, massage Kensington, outcall massage Chelsea, luxury massage Kensington, massage Sloane Square, massage Knightsbridge, massage West London, discreet massage Chelsea, hotel massage Kensington, Chelsea massage service, Kensington massage London",
+    content: [
+      {
+        p: [
+          "Chelsea and Kensington represent the pinnacle of West London living — Royal Hospital Road's designer boutiques, Sloane Square's private members' clubs, Kensington Palace gardens, and some of the most beautiful residential streets in the capital.",
+          "For residents and visitors in this area, finding a discreet, professional massage service can be challenging. Vita Privita UK serves every street in Chelsea and Kensington with complete confidentiality.",
+        ],
+      },
+      {
+        h2: "Serving Chelsea & Kensington's Discerning Clients",
+        p: [
+          "Our Chelsea and Kensington clients are executives, creatives, diplomats, and long-term residents who value privacy above all else. Every booking is handled with the utmost discretion — from the initial WhatsApp message to the therapist's departure.",
+          "We regularly serve the area's luxury hotels — The Milestone, The Gore, The Pelham, and boutique properties along King's Road — as well as private residences throughout the borough.",
+        ],
+      },
+      {
+        h2: "Most Popular Treatments in West London",
+        list: [
+          "Tantric Massage — the most requested treatment for deep stress release and energetic renewal",
+          "Nuru Massage — full-body sensory experience using warm gel and sliding techniques",
+          "Couples Massage — popular for partners seeking a shared intimate experience",
+          "Four-Hand Massage — two therapists, one unforgettable session of deep relaxation",
+        ],
+      },
+      {
+        h2: "Coverage Beyond Chelsea & Kensington",
+        p: [
+          "Our West London coverage extends to Knightsbridge, Earl's Court, Fulham, Putney, and Richmond. We also serve all of Central London — Mayfair, Soho, Covent Garden, Fitzrovia, and the City — plus North London areas like Camden, Islington, and Hampstead.",
+        ],
+      },
+      {
+        h2: "Book Your Chelsea or Kensington Massage",
+        p: [
+          "Whether you are in a Sloane Square apartment, a King's Road hotel, or a private Chelsea residence, we bring the full Vita Privita experience to your door. Message us on WhatsApp for same-day availability.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "massage-notting-hill-london",
+    title: "Massage in Notting Hill & North London: Complete Guide",
+    excerpt:
+      "Notting Hill, Camden, Islington, and Hampstead — North London is one of the most vibrant parts of the capital. Here is your guide to finding a discreet, professional massage service in your area.",
+    date: "2026-12-15",
+    readTime: "4 min read",
+    category: "Areas",
+    image: "/images/08.jpg",
+    keywords:
+      "massage Notting Hill, massage Camden, massage Islington, massage Hampstead, outcall massage North London, massage Portobello Road, massage King's Cross, massage Stoke Newington, discreet massage North London, North London massage service",
+    content: [
+      {
+        p: [
+          "North London is one of the most culturally vibrant parts of the capital — Notting Hill's Portobello Road, Camden's markets and music venues, Islington's restaurant scene, and Hampstead's village atmosphere. It is also home to thousands of professionals who want a discreet, convenient massage service close to home.",
+          "Vita Privita UK covers every North London neighbourhood — from Notting Hill Gate to Hampstead Heath, Camden Town to Stoke Newington.",
+        ],
+      },
+      {
+        h2: "Why North London Loves Outcall Massage",
+        p: [
+          "North London's transport links are excellent — but after a long day on the tube or in the office, the last thing you want is another journey. Outcall massage brings the experience to your door, whether you are in a Notting Hill flat, a Camden studio, or a Hampstead family home.",
+          "Our North London clients particularly appreciate the flexibility — early morning sessions before work, lunch-hour appointments, or late-evening bookings after social events in the area.",
+        ],
+      },
+      {
+        h2: "Coverage Across North London",
+        list: [
+          "Notting Hill, Portobello Road, and Holland Park",
+          "Camden Town, Kentish Town, and Chalk Farm",
+          "Islington, Angel, and Highbury",
+          "Hampstead, Highgate, and Muswell Hill",
+          "Stoke Newington, Dalston, and Hackney",
+          "King's Cross, Euston, and the inner suburbs",
+        ],
+      },
+      {
+        h2: "Popular Treatments for North London Clients",
+        p: [
+          "The Tantric Massage is our most popular treatment in North London — its combination of deep physical release and breathwork makes it ideal for the high-pressure, high-stimulation lifestyle of the capital. The Nuru Massage is a close second, particularly for clients seeking a purely sensory experience.",
+        ],
+      },
+      {
+        h2: "Book Your North London Massage",
+        p: [
+          "From Notting Hill to Hampstead, we cover it all. Message us on WhatsApp for same-day availability — your therapist will arrive at your door within hours, fully discreet and professional.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug) {

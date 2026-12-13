@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import RegionAwareLink from "@/components/RegionAwareLink";
 import { useRegion } from "@/context/RegionContext";
 import { REGIONS } from "@/data/constants";
 import OutcallStrip from "@/components/OutcallStrip";
@@ -55,7 +55,7 @@ export default function HomePage() {
                 </div>
                 
                 <div className="mt-10">
-                  <Link href="/about" className="btn-outline">Our Story →</Link>
+                  <RegionAwareLink href="/about" className="btn-outline">Our Story →</RegionAwareLink>
                 </div>
               </div>
             </ScrollReveal>

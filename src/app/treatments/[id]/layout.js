@@ -1,6 +1,6 @@
 import { TREATMENTS, REGIONS } from "@/data/constants";
 
-const siteUrl = "https://vitaprivita.com";
+const siteUrl = "https://vitaprivita.com.ng";
 
 function buildServiceSchema(t) {
   const r = REGIONS.NG;
@@ -65,7 +65,7 @@ export async function generateMetadata({ params }) {
       title,
       description,
       type: "website",
-      url: `https://vitaprivita.com/treatments/${id}`,
+      url: `https://vitaprivita.com.ng/treatments/${id}`,
     },
     twitter: {
       card: "summary_large_image",

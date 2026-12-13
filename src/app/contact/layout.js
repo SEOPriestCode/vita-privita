@@ -16,12 +16,12 @@ export const metadata = {
     "December massage booking Lagos",
     "Detty December massage booking",
   ],
-  alternates: { canonical: "https://vitaprivita.com/contact" },
+  alternates: { canonical: "https://vitaprivita.com.ng/contact" },
   openGraph: {
     title: "Contact Us | Vita Privita",
     description:
       "Book your discreet outcall massage in Lagos and across Nigeria via WhatsApp.",
-    url: "https://vitaprivita.com/contact",
+    url: "https://vitaprivita.com.ng/contact",
     type: "website",
   },
 };

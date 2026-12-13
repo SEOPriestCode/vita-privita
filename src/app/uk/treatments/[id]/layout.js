@@ -1,6 +1,6 @@
 import { TREATMENTS, REGIONS } from "@/data/constants";
 
-const siteUrl = "https://vitaprivita.com";
+const siteUrl = "https://vitaprivita.co.uk";
 
 function buildServiceSchema(t) {
   const r = REGIONS.UK;

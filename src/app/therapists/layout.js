@@ -8,11 +8,11 @@ export const metadata = {
     "discreet massage therapists Nigeria",
     "Vita Privita therapists",
   ],
-  alternates: { canonical: "https://vitaprivita.com/therapists" },
+  alternates: { canonical: "https://vitaprivita.com.ng/therapists" },
   openGraph: {
     title: "Our Therapists | Vita Privita",
     description: "Professional, discreet and highly trained massage therapists.",
-    url: "https://vitaprivita.com/therapists",
+    url: "https://vitaprivita.com.ng/therapists",
     type: "website",
   },
 };

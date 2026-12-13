@@ -7,7 +7,7 @@ export const metadata = {
     "sensual massage UK",
     "Vita Privita UK gallery",
   ],
-  alternates: { canonical: "https://vitaprivita.com/uk/gallery" },
+  alternates: { canonical: "https://vitaprivita.co.uk/uk/gallery" },
 };
 
 export { default } from "../../gallery/page";

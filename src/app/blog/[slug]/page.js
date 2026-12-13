@@ -1,11 +1,11 @@
-import Link from "next/link";
 import Image from "next/image";
+import RegionAwareLink from "@/components/RegionAwareLink";
 import { notFound } from "next/navigation";
 import { BLOG_POSTS, getPostBySlug } from "@/data/blog";
 import ScrollReveal from "@/components/ScrollReveal";
 import CtaBanner from "@/components/CtaBanner";
 
-const siteUrl = "https://vitaprivita.com";
+const siteUrl = "https://vitaprivita.com.ng";
 
 export function generateStaticParams() {
   return BLOG_POSTS.map((post) => ({ slug: post.slug }));
@@ -86,9 +86,9 @@ export default async function BlogPostPage({ params }) {
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_60%,rgba(168,85,247,0.08)_0%,transparent_60%)]" />
           <ScrollReveal direction="down">
             <div className="flex items-center gap-3 text-[0.65rem] tracking-[0.2em] uppercase text-muted mb-4 relative z-10">
-              <Link href="/blog" className="text-purple hover:text-white transition-colors">
+              <RegionAwareLink href="/blog" className="text-purple hover:text-white transition-colors">
                 Blog
-              </Link>
+              </RegionAwareLink>
               <span className="text-purple-dim">/</span>
               <span>{post.category}</span>
               <span className="text-purple-dim">•</span>
@@ -147,12 +147,12 @@ export default async function BlogPostPage({ params }) {
                 <p className="text-[0.8rem] text-muted mb-4">
                   Ready to experience this treatment?
                 </p>
-                <Link
+                <RegionAwareLink
                   href={`/treatments/${post.treatmentId}`}
                   className="inline-block font-sans text-[0.7rem] tracking-[0.2em] uppercase bg-purple text-black px-8 py-3.5 no-underline rounded-full hover:bg-purple-light transition-colors"
                 >
                   Book {post.treatmentId.charAt(0).toUpperCase() + post.treatmentId.slice(1)} Massage
-                </Link>
+                </RegionAwareLink>
               </div>
             </ScrollReveal>
           )}

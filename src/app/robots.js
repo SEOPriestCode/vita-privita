@@ -1,6 +1,12 @@
-const siteUrl = "https://vitaprivita.com";
+import { headers } from "next/headers";
 
-export default function robots() {
+export const dynamic = "force-dynamic";
+
+export default async function robots() {
+  const h = await headers();
+  const host = h.get("host") || "vitaprivita.com.ng";
+  const siteUrl = `https://${host}`;
+
   return {
     rules: [
       {

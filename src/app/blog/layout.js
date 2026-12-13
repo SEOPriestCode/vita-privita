@@ -13,12 +13,12 @@ export const metadata = {
     "sensual wellness blog",
     "outcall massage tips",
   ],
-  alternates: { canonical: "https://vitaprivita.com/blog" },
+  alternates: { canonical: "https://vitaprivita.com.ng/blog" },
   openGraph: {
     title: "Vita Privita Blog | Wellness & Treatment Guides",
     description:
       "Expert guides on sensual massage treatments and Detty December wellness for Lagos and London.",
-    url: "https://vitaprivita.com/blog",
+    url: "https://vitaprivita.com.ng/blog",
     siteName: "Vita Privita",
     type: "website",
   },

@@ -9,11 +9,11 @@ export const metadata = {
     "couples treatment Ikeja",
     "romantic massage Lagos",
   ],
-  alternates: { canonical: "https://vitaprivita.com/treatments/couples" },
+  alternates: { canonical: "https://vitaprivita.com.ng/treatments/couples" },
   openGraph: {
     title: "Couples Treatments | Vita Privita",
     description: "Shared sensual journeys for two — discreet couples treatments in Lagos.",
-    url: "https://vitaprivita.com/treatments/couples",
+    url: "https://vitaprivita.com.ng/treatments/couples",
     type: "website",
   },
 };

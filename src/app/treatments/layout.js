@@ -22,12 +22,12 @@ export const metadata = {
     "December massage Lagos",
     "Detty December massage",
   ],
-  alternates: { canonical: "https://vitaprivita.com/treatments" },
+  alternates: { canonical: "https://vitaprivita.com.ng/treatments" },
   openGraph: {
     title: "Our Treatments | Vita Privita",
     description:
       "Yoni, Nuru, Tantric, Lingam, Couples and Four-Hand massages in Lagos and Nigeria.",
-    url: "https://vitaprivita.com/treatments",
+    url: "https://vitaprivita.com.ng/treatments",
     type: "website",
   },
 };

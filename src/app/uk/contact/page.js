@@ -9,7 +9,7 @@ export const metadata = {
     "WhatsApp massage London",
     "Vita Privita UK contact",
   ],
-  alternates: { canonical: "https://vitaprivita.com/uk/contact" },
+  alternates: { canonical: "https://vitaprivita.co.uk/uk/contact" },
 };
 
 export { default } from "../../contact/page";

@@ -13,7 +13,7 @@ export const metadata = {
     "sensual wellness blog",
     "outcall massage London",
   ],
-  alternates: { canonical: "https://vitaprivita.com/uk/blog" },
+  alternates: { canonical: "https://vitaprivita.co.uk/uk/blog" },
 };
 
 export default function UKBlogLayout({ children }) {

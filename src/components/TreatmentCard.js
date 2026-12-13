@@ -3,12 +3,15 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, usePathname } from "next/navigation";
 import Image from "next/image";
 
 export default function TreatmentCard({ t, r, index }) {
   const [isFlipped, setIsFlipped] = useState(false);
   const router = useRouter();
+  const pathname = usePathname();
+  const base = pathname?.startsWith("/uk") ? "/uk" : "";
+  const treatmentHref = `${base}/treatments/${t.id}`;
 
   // Map treatment IDs to appropriate images (randomly assigned from numbered jpg files)
   const treatmentImages = {
@@ -40,7 +43,7 @@ export default function TreatmentCard({ t, r, index }) {
       className="perspective-1000 h-[350px] sm:h-[400px] w-full cursor-pointer"
       onMouseEnter={() => setIsFlipped(true)}
       onMouseLeave={() => setIsFlipped(false)}
-      onClick={() => router.push(`/treatments/${t.id}`)}
+      onClick={() => router.push(treatmentHref)}
     >
       <motion.div
         className="relative w-full h-full preserve-3d"
@@ -50,7 +53,7 @@ export default function TreatmentCard({ t, r, index }) {
       >
         {/* FRONT */}
         <div className="absolute inset-0 backface-hidden w-full h-full">
-          <Link href={`/treatments/${t.id}`} className="treatment-card-front block h-full bg-surface relative overflow-hidden transition-all duration-400 hover:bg-card no-underline border border-border-purple rounded-3xl">
+          <Link href={treatmentHref} className="treatment-card-front block h-full bg-surface relative overflow-hidden transition-all duration-400 hover:bg-card no-underline border border-border-purple rounded-3xl">
             <div className="absolute inset-0">
               <Image
                 src={treatmentImages[t.id] || "/images/hero_1.png"}
@@ -78,7 +81,7 @@ export default function TreatmentCard({ t, r, index }) {
 
         {/* BACK */}
         <div className="absolute inset-0 backface-hidden w-full h-full rotate-y-180">
-          <Link href={`/treatments/${t.id}`} className="block h-full bg-card p-6 sm:p-10 relative overflow-hidden no-underline border border-purple/30 rounded-3xl glass-card-purple">
+          <Link href={treatmentHref} className="block h-full bg-card p-6 sm:p-10 relative overflow-hidden no-underline border border-purple/30 rounded-3xl glass-card-purple">
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_50%,rgba(168,85,247,0.1)_0%,transparent_70%)]" />
             <div className="relative z-10 h-full flex flex-col">
               <div className="text-[2rem] sm:text-[2.5rem] mb-4">{t.emoji}</div>

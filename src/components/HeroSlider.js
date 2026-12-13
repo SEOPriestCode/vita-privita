@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useRegion } from "@/context/RegionContext";
 import { REGIONS } from "@/data/constants";
 
@@ -33,6 +34,8 @@ export default function HeroSlider() {
   const [current, setCurrent] = useState(0);
   const { region } = useRegion();
   const r = REGIONS[region];
+  const pathname = usePathname();
+  const base = pathname?.startsWith("/uk") ? "/uk" : "";
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -105,7 +108,7 @@ export default function HeroSlider() {
           <a href={`https://api.whatsapp.com/send/?phone=${r.whatsapp}`} target="_blank" rel="noreferrer" className="btn-primary">
             Book Your Session
           </a>
-          <Link href="/about" className="btn-outline">
+          <Link href={`${base}/about`} className="btn-outline">
             Discover More
           </Link>
         </motion.div>

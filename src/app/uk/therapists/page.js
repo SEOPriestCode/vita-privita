@@ -7,7 +7,7 @@ export const metadata = {
     "trained sensual therapists UK",
     "discreet massage therapists London",
   ],
-  alternates: { canonical: "https://vitaprivita.com/uk/therapists" },
+  alternates: { canonical: "https://vitaprivita.co.uk/uk/therapists" },
 };
 
 export { default } from "../../therapists/page";

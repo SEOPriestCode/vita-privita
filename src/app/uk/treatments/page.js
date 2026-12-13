@@ -11,7 +11,7 @@ export const metadata = {
     "Four-hand massage UK",
     "outcall massage treatments London",
   ],
-  alternates: { canonical: "https://vitaprivita.com/uk/treatments" },
+  alternates: { canonical: "https://vitaprivita.co.uk/uk/treatments" },
 };
 
 export { default } from "../../treatments/page";

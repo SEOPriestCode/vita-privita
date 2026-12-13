@@ -8,11 +8,11 @@ export const metadata = {
     "Vita Privita gallery",
     "luxury massage visuals",
   ],
-  alternates: { canonical: "https://vitaprivita.com/gallery" },
+  alternates: { canonical: "https://vitaprivita.com.ng/gallery" },
   openGraph: {
     title: "Gallery | Vita Privita",
     description: "A visual showcase of Vita Privita's luxury massage experiences.",
-    url: "https://vitaprivita.com/gallery",
+    url: "https://vitaprivita.com.ng/gallery",
     type: "website",
   },
 };

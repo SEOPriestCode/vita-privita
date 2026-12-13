@@ -8,7 +8,7 @@ export const metadata = {
     "tantra workshop London",
     "exclusive wellness events London",
   ],
-  alternates: { canonical: "https://vitaprivita.com/uk/events" },
+  alternates: { canonical: "https://vitaprivita.co.uk/uk/events" },
 };
 
 export { default } from "../../events/page";

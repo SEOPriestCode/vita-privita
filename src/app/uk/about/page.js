@@ -8,7 +8,7 @@ export const metadata = {
     "outcall massage UK",
     "discreet massage London",
   ],
-  alternates: { canonical: "https://vitaprivita.com/uk/about" },
+  alternates: { canonical: "https://vitaprivita.co.uk/uk/about" },
 };
 
 export { default } from "../../about/page";

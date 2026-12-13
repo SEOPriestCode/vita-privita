@@ -8,7 +8,7 @@ export const metadata = {
     "shared sensual experience London",
     "romantic massage London",
   ],
-  alternates: { canonical: "https://vitaprivita.com/uk/treatments/couples" },
+  alternates: { canonical: "https://vitaprivita.co.uk/uk/treatments/couples" },
 };
 
 export { default } from "../../../treatments/couples/page";

@@ -7,7 +7,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ChatWidget from "@/components/ChatWidget";
 import "./globals.css";
 
-const siteUrl = "https://vitaprivita.com";
+const siteUrl = "https://vitaprivita.com.ng";
 
 export const metadata = {
   metadataBase: new URL(siteUrl),
