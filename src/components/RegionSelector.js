@@ -3,27 +3,21 @@
 import { useState, useEffect } from "react";
 import { useRegion } from "@/context/RegionContext";
 import { REGIONS } from "@/data/constants";
-import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 
 export default function RegionSelector() {
   const { changeRegion } = useRegion();
   const [show, setShow] = useState(false);
 
-  const pathname = usePathname();
-
   useEffect(() => {
-    // Show on every mount (refresh)
-    const timer = setTimeout(() => setShow(true), 800);
+    // Show once per domain on first visit (localStorage is domain-scoped)
+    if (localStorage.getItem("vp_region_seen")) return;
+    const timer = setTimeout(() => {
+      setShow(true);
+      localStorage.setItem("vp_region_seen", "1");
+    }, 800);
     return () => clearTimeout(timer);
   }, []);
-
-  useEffect(() => {
-    // Also show when navigating back to home
-    if (pathname === "/") {
-      setShow(true);
-    }
-  }, [pathname]);
 
   const handleSelect = (r) => {
     changeRegion(r);
