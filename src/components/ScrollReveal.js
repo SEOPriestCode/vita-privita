@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 
-export default function ScrollReveal({ children, delay = 0, direction = "up" }) {
+export default function ScrollReveal({ children, delay = 0, direction = "up", className = "" }) {
   const variants = {
     hidden: { 
       opacity: 0, 
@@ -23,6 +23,7 @@ export default function ScrollReveal({ children, delay = 0, direction = "up" }) 
 
   return (
     <motion.div
+      className={className}
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-100px" }}

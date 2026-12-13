@@ -32,10 +32,10 @@ export default function BlogPage() {
       <section className="py-24 px-6 md:px-12 max-w-[1200px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {BLOG_POSTS.map((post, idx) => (
-            <ScrollReveal key={post.slug} delay={idx * 0.08}>
+            <ScrollReveal key={post.slug} delay={idx * 0.08} className="h-full">
               <RegionAwareLink
                 href={`/blog/${post.slug}`}
-                className="group block bg-card border border-border-purple rounded-2xl overflow-hidden no-underline transition-all duration-300 hover:border-purple hover:shadow-[0_0_30px_rgba(168,85,247,0.15)]"
+                className="group flex h-full flex-col bg-card border border-border-purple rounded-2xl overflow-hidden no-underline transition-all duration-300 hover:border-purple hover:shadow-[0_0_30px_rgba(168,85,247,0.15)]"
               >
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <Image
@@ -49,7 +49,7 @@ export default function BlogPage() {
                     {post.category}
                   </span>
                 </div>
-                <div className="p-6">
+                <div className="flex flex-1 flex-col p-6">
                   <div className="flex items-center gap-3 text-[0.65rem] text-muted tracking-[0.15em] uppercase mb-3">
                     <span>{post.date}</span>
                     <span className="text-purple-dim">•</span>
@@ -61,7 +61,7 @@ export default function BlogPage() {
                   <p className="text-[0.8rem] text-muted leading-relaxed line-clamp-3">
                     {post.excerpt}
                   </p>
-                  <span className="inline-block mt-4 text-[0.65rem] tracking-[0.2em] uppercase text-purple group-hover:text-white transition-colors">
+                  <span className="inline-block mt-auto pt-4 text-[0.65rem] tracking-[0.2em] uppercase text-purple group-hover:text-white transition-colors">
                     Read More →
                   </span>
                 </div>
