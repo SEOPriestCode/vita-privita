@@ -3,7 +3,6 @@ import { ThemeProvider } from "@/context/ThemeContext";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import RegionSelector from "@/components/RegionSelector";
-import Breadcrumbs from "@/components/Breadcrumbs";
 import ChatWidget from "@/components/ChatWidget";
 import "./globals.css";
 
@@ -204,7 +203,15 @@ export default function RootLayout({ children }) {
               (function() {
                 try {
                   var saved = localStorage.getItem('vp_theme');
-                  if (saved === 'light') {
+                  var t;
+                  if (saved === 'light' || saved === 'dark') {
+                    t = saved;
+                  } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+                    t = 'light';
+                  } else {
+                    t = window.location.pathname.indexOf('/uk') === 0 ? 'light' : 'dark';
+                  }
+                  if (t === 'light') {
                     document.documentElement.classList.add('light');
                   } else {
                     document.documentElement.classList.remove('light');
@@ -225,7 +232,6 @@ export default function RootLayout({ children }) {
             <RegionSelector />
             <Nav />
             <div className="pt-[72px]">
-              <Breadcrumbs />
               <main className="min-h-screen">
                 {children}
               </main>
