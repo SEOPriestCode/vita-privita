@@ -9,7 +9,7 @@ import { useRegion } from "@/context/RegionContext";
 import { useTheme } from "@/context/ThemeContext";
 
 export default function Nav() {
-  const { region, changeRegion, TREATMENTS } = useRegion();
+  const { region, previewPrefix, changeRegion, TREATMENTS } = useRegion();
   const { theme, toggleTheme } = useTheme();
   const r = REGIONS[region];
   const opp = region === "NG" ? "UK" : "NG";
@@ -17,10 +17,9 @@ export default function Nav() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const closeTimer = useRef(null);
-  const pathname = usePathname();
-  const isUK = pathname?.startsWith("/uk");
-  const base = isUK ? "/uk" : "";
-  const p = (path) => (base ? `${base}${path}` : path);
+  const pathname = usePathname() || "/";
+  const p = (path) =>
+    previewPrefix ? `${previewPrefix}${path === "/" ? "" : path}` : path;
   const cur = (path) => pathname === p(path);
 
   useEffect(() => {
@@ -67,15 +66,27 @@ export default function Nav() {
             </Link>
           </li>
           <li className="relative" onMouseEnter={openDrop} onMouseLeave={closeDrop}>
-            <span className={`font-sans text-[0.7rem] font-normal tracking-[0.2em] uppercase cursor-pointer transition-colors duration-300 relative pb-0.5 ${pathname.startsWith(p("/treatments")) ? "text-purple" : "text-muted"}`}>
+            <Link
+              href={p("/treatments")}
+              className={`font-sans text-[0.7rem] font-normal tracking-[0.2em] uppercase no-underline cursor-pointer transition-colors duration-300 relative pb-0.5 ${pathname.startsWith(p("/treatments")) ? "text-purple" : "text-muted hover:text-purple"}`}
+            >
               Treatments ▾
-            </span>
-            <div className={`absolute top-[calc(100%+0.5rem)] left-1/2 -translate-x-1/2 bg-card border border-border-purple min-w-[200px] z-[200] transition-all duration-200 rounded-xl overflow-hidden ${dropOpen ? "opacity-100 pointer-events-auto translate-y-0" : "opacity-0 pointer-events-none -translate-y-1.5"}`}>
+              {pathname.startsWith(p("/treatments")) && (
+                <span className="absolute bottom-[-2px] left-0 right-0 h-px bg-purple" />
+              )}
+            </Link>
+            <div className={`absolute top-[calc(100%+0.5rem)] left-1/2 -translate-x-1/2 bg-card border border-border-purple min-w-[220px] z-[200] transition-all duration-200 rounded-xl overflow-hidden ${dropOpen ? "opacity-100 pointer-events-auto translate-y-0" : "opacity-0 pointer-events-none -translate-y-1.5"}`}>
+              <Link href={p("/treatments")} onClick={() => setDropOpen(false)} className="block px-5 py-3 text-[0.65rem] tracking-[0.2em] uppercase text-purple no-underline cursor-pointer border-b border-border-purple hover:bg-purple-dim/20 transition-all">
+                All Treatments
+              </Link>
               {TREATMENTS.map(t => (
                 <Link key={t.id} href={p(`/treatments/${t.id}`)} onClick={() => setDropOpen(false)} className="block px-5 py-3 text-[0.65rem] tracking-[0.2em] uppercase text-muted no-underline cursor-pointer border-b border-border-purple last:border-b-0 hover:text-purple hover:bg-purple-dim/20 transition-all">
                   {t.name}
                 </Link>
               ))}
+              <Link href={p("/treatments/couples")} onClick={() => setDropOpen(false)} className="block px-5 py-3 text-[0.65rem] tracking-[0.2em] uppercase text-muted no-underline cursor-pointer border-t border-border-purple hover:text-purple hover:bg-purple-dim/20 transition-all">
+                Couples Experiences
+              </Link>
             </div>
           </li>
           <li>
@@ -146,11 +157,15 @@ export default function Nav() {
         <div className="md:hidden fixed top-[72px] left-0 right-0 bottom-0 bg-black z-[99] flex flex-col px-6 py-8 gap-4 overflow-y-auto">
           <Link href={p("/")} onClick={() => setMobileOpen(false)} className="text-xl font-serif text-white no-underline py-3 border-b border-border-purple">Home</Link>
           <Link href={p("/about")} onClick={() => setMobileOpen(false)} className="text-xl font-serif text-white no-underline py-3 border-b border-border-purple">About</Link>
+          <Link href={p("/treatments")} onClick={() => setMobileOpen(false)} className="text-xl font-serif text-white no-underline py-3 border-b border-border-purple">Treatments</Link>
           {TREATMENTS.map(t => (
             <Link key={t.id} href={p(`/treatments/${t.id}`)} onClick={() => setMobileOpen(false)} className="pl-4 text-[0.95rem] font-serif text-white/80 no-underline py-2 border-b border-border-purple">
               — {t.name}
             </Link>
           ))}
+          <Link href={p("/treatments/couples")} onClick={() => setMobileOpen(false)} className="pl-4 text-[0.95rem] font-serif text-white/80 no-underline py-2 border-b border-border-purple">
+            — Couples Experiences
+          </Link>
           <Link href={p("/therapists")} onClick={() => setMobileOpen(false)} className="text-xl font-serif text-white no-underline py-3 border-b border-border-purple">Therapists</Link>
           <Link href={p("/gallery")} onClick={() => setMobileOpen(false)} className="text-xl font-serif text-white no-underline py-3 border-b border-border-purple">Gallery</Link>
           <Link href={p("/events")} onClick={() => setMobileOpen(false)} className="text-xl font-serif text-white no-underline py-3 border-b border-border-purple">Events</Link>

@@ -2,10 +2,10 @@ import Image from "next/image";
 import RegionAwareLink from "@/components/RegionAwareLink";
 import { notFound } from "next/navigation";
 import { BLOG_POSTS, getPostBySlug } from "@/data/blog";
+import { getServerRegion, SITE_URLS } from "@/lib/region";
+import { buildPageMetadata, buildBreadcrumbSchema } from "@/lib/seo";
 import ScrollReveal from "@/components/ScrollReveal";
 import CtaBanner from "@/components/CtaBanner";
-
-const siteUrl = "https://vitaprivita.com.ng";
 
 export function generateStaticParams() {
   return BLOG_POSTS.map((post) => ({ slug: post.slug }));
@@ -16,31 +16,30 @@ export async function generateMetadata({ params }) {
   const post = getPostBySlug(slug);
 
   if (!post) {
-    return { title: "Post Not Found" };
+    return {
+      title: "Post Not Found",
+      robots: { index: false, follow: false },
+    };
   }
 
-  const title = `${post.title} | Vita Privita Blog`;
-  const description = post.excerpt.slice(0, 155);
+  const region = await getServerRegion();
+  const allowedRegions = post.regions || ["NG", "UK"];
+  const canonicalRegion = allowedRegions.includes(region)
+    ? region
+    : allowedRegions[0];
 
-  return {
-    title,
-    description,
+  return buildPageMetadata({
+    region,
+    path: `/blog/${slug}`,
+    title: post.title,
+    description: post.excerpt.slice(0, 155),
     keywords: post.keywords,
-    alternates: { canonical: `${siteUrl}/blog/${slug}` },
-    openGraph: {
-      title,
-      description,
-      type: "article",
-      url: `${siteUrl}/blog/${slug}`,
-      publishedTime: post.date,
-      images: [{ url: `${siteUrl}${post.image}` }],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-    },
-  };
+    image: post.image,
+    type: "article",
+    publishedTime: post.date,
+    alternatesRegions: allowedRegions,
+    canonicalRegion,
+  });
 }
 
 export default async function BlogPostPage({ params }) {
@@ -49,25 +48,44 @@ export default async function BlogPostPage({ params }) {
 
   if (!post) notFound();
 
+  const region = await getServerRegion();
+  const allowedRegions = post.regions || ["NG", "UK"];
+  const targetRegion = allowedRegions.includes(region)
+    ? region
+    : allowedRegions[0];
+  const siteUrl = SITE_URLS[targetRegion];
+
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": post.title,
-    "description": post.excerpt,
-    "image": `${siteUrl}${post.image}`,
-    "datePublished": post.date,
-    "author": {
+    headline: post.title,
+    description: post.excerpt,
+    image: `${siteUrl}${post.image}`,
+    datePublished: post.date,
+    dateModified: post.date,
+    author: {
       "@type": "Organization",
-      "name": "Vita Privita",
-      "url": siteUrl,
+      "@id": `${siteUrl}/#business`,
+      name: targetRegion === "UK" ? "Vita Privita UK" : "Vita Privita",
+      url: siteUrl,
     },
-    "publisher": {
+    publisher: {
       "@type": "Organization",
-      "name": "Vita Privita",
-      "url": siteUrl,
+      "@id": `${siteUrl}/#business`,
+      name: targetRegion === "UK" ? "Vita Privita UK" : "Vita Privita",
+      url: siteUrl,
     },
-    "mainEntityOfPage": `${siteUrl}/blog/${slug}`,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": `${siteUrl}/blog/${slug}`,
+    },
   };
+
+  const breadcrumbSchema = buildBreadcrumbSchema(region, [
+    { name: "Home", path: "/" },
+    { name: "Blog", path: "/blog" },
+    { name: post.title, path: `/blog/${slug}` },
+  ]);
 
   return (
     <div className="page-fade">
@@ -86,7 +104,10 @@ export default async function BlogPostPage({ params }) {
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_60%,rgba(168,85,247,0.08)_0%,transparent_60%)]" />
           <ScrollReveal direction="down">
             <div className="flex items-center gap-3 text-[0.65rem] tracking-[0.2em] uppercase text-muted mb-4 relative z-10">
-              <RegionAwareLink href="/blog" className="text-purple hover:text-white transition-colors">
+              <RegionAwareLink
+                href="/blog"
+                className="text-purple hover:text-white transition-colors"
+              >
                 Blog
               </RegionAwareLink>
               <span className="text-purple-dim">/</span>
@@ -151,7 +172,10 @@ export default async function BlogPostPage({ params }) {
                   href={`/treatments/${post.treatmentId}`}
                   className="inline-block font-sans text-[0.7rem] tracking-[0.2em] uppercase bg-purple text-black px-8 py-3.5 no-underline rounded-full hover:bg-purple-light transition-colors"
                 >
-                  Book {post.treatmentId.charAt(0).toUpperCase() + post.treatmentId.slice(1)} Massage
+                  Book{" "}
+                  {post.treatmentId.charAt(0).toUpperCase() +
+                    post.treatmentId.slice(1)}{" "}
+                  Massage
                 </RegionAwareLink>
               </div>
             </ScrollReveal>
@@ -161,7 +185,15 @@ export default async function BlogPostPage({ params }) {
 
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(articleSchema).replace(/</g, "\\u003c"),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c"),
+        }}
       />
 
       <CtaBanner />

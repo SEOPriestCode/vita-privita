@@ -2,16 +2,14 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname } from "next/navigation";
 import { REGIONS } from "@/data/constants";
 import { useRegion } from "@/context/RegionContext";
 
 export default function Footer() {
-  const { region } = useRegion();
+  const { region, previewPrefix } = useRegion();
   const r = REGIONS[region];
-  const pathname = usePathname();
-  const base = pathname?.startsWith("/uk") ? "/uk" : "";
-  const p = (path) => (base ? `${base}${path}` : path);
+  const p = (path) =>
+    previewPrefix ? `${previewPrefix}${path === "/" ? "" : path}` : path;
 
   return (
     <footer className="bg-black pt-16 px-6 md:px-12 pb-8 border-t border-border-purple">
@@ -34,6 +32,8 @@ export default function Footer() {
           <div className="flex gap-3 mt-6">
             <a 
               href="https://www.instagram.com/massagelondonnigeria/" 
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Instagram"
               className="w-9 h-9 border border-border-purple flex items-center justify-center text-muted no-underline transition-all duration-300 hover:border-[#E1306C] hover:text-[#E1306C] rounded-full hover:scale-105"
             >
@@ -43,6 +43,8 @@ export default function Footer() {
             </a>
             <a 
               href="https://x.com/vitaprivitadc" 
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Twitter X"
               className="w-9 h-9 border border-border-purple flex items-center justify-center text-muted no-underline transition-all duration-300 hover:border-[#1DA1F2] hover:text-[#1DA1F2] rounded-full hover:scale-105"
             >
@@ -65,10 +67,12 @@ export default function Footer() {
         </div>
 
         <div>
-          <h4 className="text-[0.65rem] tracking-[0.2em] uppercase text-purple mb-6">Explore</h4>
+          <h3 className="text-[0.65rem] tracking-[0.2em] uppercase text-purple mb-6">Explore</h3>
           <ul className="list-none flex flex-col gap-3 p-0 m-0">
             <li><Link href={p("/")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Home</Link></li>
             <li><Link href={p("/about")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Our Story</Link></li>
+            <li><Link href={p("/treatments")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Treatments</Link></li>
+            <li><Link href={p("/treatments/couples")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Couples</Link></li>
             <li><Link href={p("/therapists")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Therapists</Link></li>
             <li><Link href={p("/gallery")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Gallery</Link></li>
             <li><Link href={p("/events")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Events</Link></li>
@@ -78,7 +82,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h4 className="text-[0.65rem] tracking-[0.2em] uppercase text-purple mb-6">Contact</h4>
+          <h3 className="text-[0.65rem] tracking-[0.2em] uppercase text-purple mb-6">Contact</h3>
           <ul className="list-none flex flex-col gap-3 p-0 m-0">
             <li><a href={`tel:${r.phone.replace(/\s+/g,'')}`} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">{r.phone}</a></li>
             <li><a href={`https://api.whatsapp.com/send/?phone=${r.whatsapp}`} target="_blank" rel="noreferrer" className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">WhatsApp</a></li>
@@ -88,7 +92,7 @@ export default function Footer() {
         </div>
 
         <div>
-          <h4 className="text-[0.65rem] tracking-[0.2em] uppercase text-purple mb-6">Hours</h4>
+          <h3 className="text-[0.65rem] tracking-[0.2em] uppercase text-purple mb-6">Hours</h3>
           <div className="flex flex-col gap-2">
             <div className="text-[0.75rem] text-muted py-1 flex justify-between gap-4">
               <span className="text-white">Mon - Thu</span>

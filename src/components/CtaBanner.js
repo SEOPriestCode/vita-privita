@@ -13,7 +13,7 @@ export default function CtaBanner() {
       <div className="absolute inset-0 z-0">
         <Image
           src="/images/08.jpg"
-          alt="Background"
+          alt={`Book a discreet outcall massage in ${r.location}`}
           fill
           className="object-cover opacity-50"
           onContextMenu={(e) => e.preventDefault()}

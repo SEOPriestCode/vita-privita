@@ -1,28 +1,17 @@
-import { headers } from "next/headers";
+import { getServerRegion, SITE_URLS } from "@/lib/region";
 
 export const dynamic = "force-dynamic";
 
 export default async function robots() {
-  const h = await headers();
-  const host = h.get("host") || "vitaprivita.com.ng";
-  const siteUrl = `https://${host}`;
+  const region = await getServerRegion();
+  const siteUrl = SITE_URLS[region];
 
   return {
     rules: [
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/_next/", "/admin/"],
-      },
-      {
-        userAgent: "Googlebot",
-        allow: "/",
-        disallow: ["/api/", "/_next/", "/admin/"],
-      },
-      {
-        userAgent: "Bingbot",
-        allow: "/",
-        disallow: ["/api/", "/_next/", "/admin/"],
+        disallow: ["/api/", "/admin/"],
       },
     ],
     sitemap: `${siteUrl}/sitemap.xml`,

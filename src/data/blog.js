@@ -1,6 +1,7 @@
 export const BLOG_POSTS = [
   {
     slug: "yoni-massage-guide",
+    regions: ["NG", "UK"],
     title: "Yoni Massage: A Complete Guide to Sacred Feminine Healing",
     excerpt:
       "Discover what a Yoni massage is, how it differs from conventional treatments, and why it has become one of the most sought-after sensual wellness experiences in Lagos and London.",
@@ -53,6 +54,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "nuru-massage-experience",
+    regions: ["NG", "UK"],
     title: "Nuru Massage: The Ultimate Sensory Escape Explained",
     excerpt:
       "Nuru massage combines warm gel, full-body sliding contact, and deep relaxation into one unforgettable experience. Here is everything you need to know before booking.",
@@ -105,6 +107,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "tantric-massage-benefits",
+    regions: ["NG", "UK"],
     title: "Tantric Massage: Reconnecting Mind, Body, and Spirit",
     excerpt:
       "Tantric massage is not about performance — it is about presence. Learn how this ancient practice reduces anxiety, deepens intimacy, and transforms your relationship with pleasure.",
@@ -157,6 +160,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "lingam-massage-guide",
+    regions: ["NG", "UK"],
     title: "Lingam Massage for Men: Sacred Masculine Healing",
     excerpt:
       "Lingam massage honours the masculine body with the same reverence Yoni massage gives the feminine. A guide to this powerful, often misunderstood treatment.",
@@ -209,6 +213,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "couples-massage-experience",
+    regions: ["NG", "UK"],
     title: "Couples Massage: Deepening Intimacy, One Session at a Time",
     excerpt:
       "A Couples Massage is not just two people in the same room — it is a shared journey of touch, trust, and reconnection. Here is what to expect.",
@@ -261,6 +266,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "four-hand-massage-london",
+    regions: ["NG", "UK"],
     title: "Four-Hand Massage: Twice the Hands, Twice the Bliss",
     excerpt:
       "Two therapists, four hands, one unforgettable experience. Discover why the Four-Hand massage is the ultimate luxury treatment for those who want to be completely spoiled.",
@@ -313,6 +319,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "detty-december-massage-lagos",
+    regions: ["NG"],
     title: "Detty December in Lagos: Why It's Peak Massage Season",
     excerpt:
       "Detty December is Lagos's most vibrant season — parties, travel, and endless energy. But it is also the perfect time to invest in your body and mind. Here's why massage bookings surge every December.",
@@ -364,6 +371,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "detty-december-london-guide",
+    regions: ["UK"],
     title: "Detty December London: Holiday Wellness & Sensual Escapes",
     excerpt:
       "London's December is all twinkling lights, Christmas markets, and endless parties. But the city that never sleeps also needs rest. Discover why massage bookings surge every festive season.",
@@ -415,6 +423,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "massage-lekki-vi-ikoyi-ikeja-guide",
+    regions: ["NG"],
     title: "Massage in Lagos: The Complete Lekki, VI, Ikoyi & Ikeja Guide",
     excerpt:
       "Searching for massage in Lekki, Victoria Island, Ikoyi, or Ikeja? This area-by-area guide covers every Lagos neighbourhood we serve, what to expect, and how outcall massage works in each location.",
@@ -480,6 +489,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "detty-december-lagos-events-guide",
+    regions: ["NG"],
     title: "Detty December Lagos 2026: Events, Parties & Where to Unwind",
     excerpt:
       "Detty December is Lagos's biggest season — concerts, parties, festivals, and endless energy. Here is your complete guide to the December events, where to stay, and how to recover between festivities.",
@@ -539,20 +549,21 @@ export const BLOG_POSTS = [
   },
   {
     slug: "massage-ajah-maryland-guide",
+    regions: ["NG"],
     title: "Massage in Ajah & Maryland: The Complete Outcall Guide",
     excerpt:
-      "Ajah and Maryland are two of Lagos' fastest-growing districts — and two of the most searched for massage services. Here is everything you need to know about booking a discreet outcall massage in Ajah, Maryland, and the Lekki corridor.",
+      "Ajah and Maryland are two of Lagos' fastest-growing districts — and two of the most searched for outcall massage services. Here is everything you need to know about booking a discreet Detty December massage in Ajah, Lekki, and Maryland.",
     date: "2026-12-08",
     readTime: "5 min read",
     category: "Areas",
     image: "/images/03.jpg",
     keywords:
-      "massage Ajah, massage Maryland Lagos, outcall massage Ajah, home massage Maryland, massage Lekki Phase 1, massage Ajah Phase 1, massage Ajah Phase 2, massage Sangotedo, massage Lagos West, Ajah massage service, Maryland massage Lagos, massage near me Ajah",
+      "massage Ajah, massage Maryland Lagos, outcall massage Ajah, home massage Maryland, massage Lekki Phase 1, massage Ajah Phase 1, massage Ajah Phase 2, massage Sangotedo, Detty December Ajah, Ajah massage service, Maryland massage Lagos, massage near me Ajah",
     content: [
       {
         p: [
-          "Ajah and Maryland have transformed Lagos's western corridor into one of the city's most dynamic residential districts. From Ajah Phase 1's quiet estates to Maryland's busy commercial spine and Sangotedo's coastal stretch, thousands of residents and visitors search for 'massage Ajah' and 'massage Maryland' every month.",
-          "Vita Privita provides premium outcall massage across the entire Lekki–Ajah–Maryland corridor. Our therapists travel to your home, hotel, or office — fully discreet, fully professional, and available seven days a week.",
+          "Ajah along the Lekki–Epe corridor and Maryland on the Ikeja mainland axis are two of Lagos's most active residential and hospitality hubs. From quiet gated estates in Ajah, Abraham Adesanya, and Sangotedo to serviced apartments around Maryland and Mende, thousands of residents and Detty December visitors search for 'massage Ajah' and 'massage Maryland' every month.",
+          "Vita Privita provides premium outcall massage across the entire Lekki–Ajah corridor as well as Maryland and Ikeja. Our therapists travel directly to your home, short-let, or hotel — fully discreet, fully professional, and available seven days a week.",
         ],
       },
       {
@@ -588,6 +599,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "massage-ikeja-gra-guide",
+    regions: ["NG"],
     title: "Massage in Ikeja: GRA, Allen, Opebi & Computer Village Guide",
     excerpt:
       "Ikeja is Lagos' business capital — and one of the highest-demand areas for outcall massage. From GRA estates to Allen Avenue offices and Opebi hotels, here is your complete guide to massage in Ikeja.",
@@ -638,6 +650,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "hotel-massage-lagos-guide",
+    regions: ["NG"],
     title: "Hotel Massage in Lagos: What to Expect in Your Room",
     excerpt:
       "Hotel massage is the most discreet way to enjoy a sensual treatment in Lagos — no travel, no waiting, complete privacy. Here is exactly how an outcall hotel massage works and what to expect.",
@@ -688,6 +701,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "massage-after-detty-december",
+    regions: ["NG"],
     title: "Post-Detty December Recovery: How Massage Rebuilds Your Body",
     excerpt:
       "You partied through December — concerts, beach days, late nights, and endless Lagos traffic. Now your body needs recovery. Here is how a professional massage session can reset your system after the most intense month of the year.",
@@ -738,6 +752,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "massage-festac-amuwon-guide",
+    regions: ["NG"],
     title: "Massage in Festac & Amuwo-Odofin: Lagos Mainland Guide",
     excerpt:
       "Festac Town and Amuwo-Odofin are two of Lagos' most populated mainland districts — and growing fast in demand for premium outcall massage. Here is your complete guide.",
@@ -787,6 +802,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "massage-mayfair-london",
+    regions: ["UK"],
     title: "Massage in Mayfair: London's Most Exclusive Postcode",
     excerpt:
       "Mayfair is London's most prestigious address — and one of the most searched areas for luxury outcall massage. From Claridge's to private members' clubs, here is your guide to massage in Mayfair.",
@@ -835,6 +851,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "massage-chelsea-kensington",
+    regions: ["UK"],
     title: "Massage in Chelsea & Kensington: West London's Premier Guide",
     excerpt:
       "Chelsea and Kensington are London's most affluent residential boroughs — and a top destination for luxury outcall massage. From Sloane Square to Kensington High Street, here is your complete guide.",
@@ -883,6 +900,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "massage-notting-hill-london",
+    regions: ["UK"],
     title: "Massage in Notting Hill & North London: Complete Guide",
     excerpt:
       "Notting Hill, Camden, Islington, and Hampstead — North London is one of the most vibrant parts of the capital. Here is your guide to finding a discreet, professional massage service in your area.",
@@ -931,8 +949,198 @@ export const BLOG_POSTS = [
       },
     ],
   },
+  {
+    slug: "detty-december-outcall-lekki-vi-ikoyi-ajah-ikeja-magodo",
+    regions: ["NG"],
+    title: "Detty December Massage in Lagos: Lekki, VI, Ikoyi, Ajah, Ikeja & Magodo",
+    excerpt:
+      "Celebrating Detty December in Lagos? Book a discreet outcall massage straight to your home, hotel, or short-let in Lekki, Victoria Island (VI), Ikoyi, Ajah, Ikeja, or Magodo.",
+    date: "2026-12-16",
+    readTime: "7 min read",
+    category: "Detty December",
+    image: "/images/hero_1.png",
+    treatmentId: "nuru",
+    keywords:
+      "Detty December massage Lagos, Detty December outcall massage, massage Lekki Detty December, massage Victoria Island VI, massage Ikoyi, massage Ajah, massage Ikeja, massage Magodo, shortlet massage Lekki, hotel massage VI Lagos, December massage Lagos 2026",
+    content: [
+      {
+        p: [
+          "Detty December in Lagos moves fast — concerts at Eko Hotel, beach clubs in Lekki and Ajah, late nights on Victoria Island, private dinners in Ikoyi, and family gatherings in Ikeja and Magodo. Between Lagos traffic and back-to-back festivities, travelling across town to a spa makes no sense.",
+          "With Vita Privita, your therapist comes directly to your residence, serviced apartment, Airbnb short-let, or hotel room. You stay where you are, skip the gridlock, and enjoy a completely private, unhurried session on your schedule.",
+        ],
+      },
+      {
+        h2: "Island Detty December Coverage: Lekki, VI, Ikoyi & Ajah",
+        list: [
+          "Victoria Island (VI) — Eko Hotel, Landmark corridor, Adeola Odeku, Akin Adesola, and boutique suites",
+          "Ikoyi & Banana Island — Old Ikoyi, Bourdillon, Glover Road, and private luxury residences",
+          "Lekki Phase 1 & Ikate — Admiralty Way, short-let apartments, waterfront villas, and Chevron",
+          "Ajah & Sangotedo — VGC, Abraham Adesanya, Badore, and private estates along the Lekki–Epe corridor",
+        ],
+      },
+      {
+        h2: "Mainland Detty December Coverage: Ikeja & Magodo",
+        list: [
+          "Ikeja GRA, Allen Avenue & Opebi — executive hotels, private flats, and corporate stays",
+          "Magodo Phase 1 (Isheri) & Magodo Phase 2 (Shangisha) — quiet gated estates with discreet residential outcall",
+          "Omole Phase 1 & 2, Ojodu & Maryland — fast dispatch for mainland residents and visiting guests",
+        ],
+      },
+      {
+        h2: "Top Treatments Booked During Detty December",
+        p: [
+          "After flights, nights out, and endless December plans, clients most frequently request our Nuru Massage for warm full-body sensory release, Tantric Massage for deep nervous-system decompression, Couples Massage for partners celebrating together, and Four-Hand Massage for total sensory immersion.",
+          "Late-evening sessions are available all through December and into the New Year — ideal right after concerts, beach parties, or long travel days.",
+        ],
+      },
+      {
+        h2: "How to Lock In Your December Slot",
+        p: [
+          "December evenings in Lekki, VI, Ikoyi, Ajah, Ikeja, and Magodo book out days ahead. Send your neighbourhood, preferred treatment, and time window on WhatsApp to reserve your session with complete discretion.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "massage-magodo-ikeja-mainland-guide",
+    regions: ["NG"],
+    title: "Outcall Massage in Magodo Phase 1 & 2, Omole & Ikeja: Complete Guide",
+    excerpt:
+      "Looking for a discreet outcall massage in Magodo Phase 1, Magodo Phase 2 (Shangisha), Omole, or Ikeja? Discover how Vita Privita brings luxury bodywork straight to your estate or hotel.",
+    date: "2026-12-16",
+    readTime: "5 min read",
+    category: "Areas",
+    image: "/images/04.jpg",
+    treatmentId: "tantric",
+    keywords:
+      "massage Magodo, massage Magodo Phase 1, massage Magodo Phase 2, outcall massage Magodo Shangisha, massage Omole, massage Ojodu Berger, massage Ikeja, Detty December Magodo, home massage Magodo Lagos, discreet massage mainland Lagos",
+    content: [
+      {
+        p: [
+          "Magodo Phase 1 and Magodo Phase 2 (Shangisha) are among Lagos Mainland's most peaceful, gated residential neighbourhoods — prized for privacy, security, and quick access to Ikeja, Alausa, and the Lagos–Ibadan Expressway. Residents and visiting Detty December guests in Magodo value discretion above everything else, which is why outcall massage is the preferred choice.",
+          "Instead of crossing Third Mainland Bridge to Victoria Island or sitting in Ikeja traffic, Vita Privita dispatches a vetted, professional therapist directly to your Magodo home, short-let, or nearby hotel.",
+        ],
+      },
+      {
+        h2: "Magodo & Mainland Neighbourhoods We Cover",
+        list: [
+          "Magodo Phase 2 (Shangisha) — all residential zones, serviced apartments, and guest houses",
+          "Magodo Phase 1 (Isheri) — private estates and quiet residential streets",
+          "Omole Phase 1, Omole Phase 2 & Ojodu Berger — seamless evening and weekend outcall",
+          "Ikeja GRA, Alausa, Opebi, Allen Avenue & Maryland — 10–20 minutes from Magodo",
+        ],
+      },
+      {
+        h2: "Why Magodo Clients Prefer Private Outcall",
+        p: [
+          "Estate living in Magodo offers quiet serenity that pairs naturally with an in-home Tantric, Nuru, Yoni, Lingam, or Couples Massage. Our therapists bring fresh linens and warm aromatic oils, arrive discreetly with zero branding, and coordinate gate access smoothly via WhatsApp.",
+          "Whether you are unwinding after work in Alausa, hosting a private weekend stay, or recovering between Detty December events on the Island, you get five-star luxury without leaving your gate.",
+        ],
+      },
+      {
+        h2: "Book Your Magodo or Ikeja Session",
+        p: [
+          "Available seven days a week with extended festive hours throughout December. Message us on WhatsApp with your estate zone (Phase 1, Phase 2, Omole, or Ikeja), preferred treatment, and time to confirm same-day or advance availability.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "hotel-massage-london-mayfair-knightsbridge-guide",
+    regions: ["UK"],
+    title: "Hotel & Outcall Massage in London: Mayfair, Knightsbridge, Belgravia & Marylebone",
+    excerpt:
+      "Staying in Central or West London? Discover how five-star in-room hotel massage works across Mayfair, Knightsbridge, Belgravia, and Marylebone — private, punctual, and available late into the evening.",
+    date: "2026-12-16",
+    readTime: "6 min read",
+    category: "Guides",
+    image: "/images/hero_2.png",
+    treatmentId: "fourhand",
+    keywords:
+      "hotel massage London, in-room massage Mayfair, outcall massage Knightsbridge, massage Belgravia, massage Marylebone, five star hotel massage London, mobile massage Central London, late night outcall massage W1, discreet massage SW1, luxury hotel massage UK",
+    content: [
+      {
+        p: [
+          "When you are staying in Mayfair, Knightsbridge, Belgravia, or Marylebone, stepping out into London traffic or cold evening air for a spa appointment defeats the purpose of unwinding. A private outcall hotel massage brings the entire sensory ritual straight to your suite.",
+          "Vita Privita UK specialises in discreet in-room hotel visits across W1, SW1, and Central London — delivering Nuru, Tantric, Yoni, Lingam, Couples, and Four-Hand massages with absolute punctuality and confidentiality.",
+        ],
+      },
+      {
+        h2: "Central & Prime West London Districts We Serve",
+        list: [
+          "Mayfair (W1) — Mount Street, Park Lane, Berkeley Square, Grosvenor Square, and Bond Street hotels",
+          "Knightsbridge & Belgravia (SW1X / SW7) — Sloane Street, Hyde Park Corner, and private mews residences",
+          "Marylebone & Fitzrovia (W1U / W1T) — boutique townhouse hotels, Chiltern Street, and serviced suites",
+          "Soho, St James's & Covent Garden — theatre-district suites and private members' stays",
+        ],
+      },
+      {
+        h2: "What to Expect from an In-Room London Hotel Massage",
+        p: [
+          "Your therapist arrives quietly in smart, understated attire with warm aromatic oils and fresh linens — no reception check-in hassle and zero visible branding. Sessions run 60 to 120 minutes, tailored around your pace whether you are recovering from a transatlantic flight into Heathrow or winding down after festive dinners in the West End.",
+          "Both solo sessions and synchronised Couples or Four-Hand treatments can be arranged directly in your suite.",
+        ],
+      },
+      {
+        h2: "Book Your Central London Hotel Session",
+        p: [
+          "Message us on WhatsApp with your hotel or postcode, preferred treatment, and time window. Same-day and late-evening bookings up to midnight on Fridays and Saturdays are available across W1 and SW1.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "massage-canary-wharf-city-shoreditch-london",
+    regions: ["UK"],
+    title: "Outcall Massage in Canary Wharf, City of London & Shoreditch: Executive Guide",
+    excerpt:
+      "Working long hours in Canary Wharf or the City, or staying in Shoreditch? Book a discreet mobile outcall massage straight to your E14 apartment, EC2 suite, or East London hotel.",
+    date: "2026-12-16",
+    readTime: "5 min read",
+    category: "Areas",
+    image: "/images/08.jpg",
+    treatmentId: "tantric",
+    keywords:
+      "massage Canary Wharf, outcall massage City of London, massage Shoreditch, mobile massage E14, hotel massage East London, executive stress relief massage London, outcall massage EC2, late night massage Canary Wharf, Christmas massage London, NYE massage London",
+    content: [
+      {
+        p: [
+          "Canary Wharf (E14), the City of London, and Shoreditch run on relentless pace — market closes, late-night client dinners, festive office parties, and frequent international travel. When the workday or festive evening finally ends, travelling across town to Mayfair or Soho is the last thing you want.",
+          "Vita Privita UK dispatches vetted therapists directly to luxury apartments, serviced residences, and five-star hotels across Canary Wharf, the Square Mile, Liverpool Street, and Shoreditch.",
+        ],
+      },
+      {
+        h2: "East & City London Coverage",
+        list: [
+          "Canary Wharf & Isle of Dogs (E14) — Pan Peninsula, South Quay, Wood Wharf, and waterfront residences",
+          "City of London (EC2 / EC3 / EC4) — Bishopsgate, Bank, Moorgate, and Tower Hill hotels",
+          "Shoreditch, Clerkenwell & Old Street (E1 / EC1) — boutique hotels and loft apartments",
+          "London Bridge & South Bank (SE1) — riverside suites and five-star hotel rooms",
+        ],
+      },
+      {
+        h2: "Best Treatments for High-Pressure Schedules & Festive Recovery",
+        p: [
+          "Executives in E14 and the City most frequently book our Tantric Massage to quiet an overactive nervous system, Nuru Massage for full-body tension release, and Four-Hand Massage for complete mental reset before or after December celebrations and New Year's Eve.",
+          "Evening slots until 22:00 (and midnight on Fridays and Saturdays) make it effortless to schedule after late shifts or festive nights out.",
+        ],
+      },
+      {
+        h2: "Book Your Canary Wharf or City Massage",
+        p: [
+          "Send your postcode (E14, EC2, E1, or SE1), desired treatment, and preferred time on WhatsApp to confirm same-day or advance availability with complete discretion.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug) {
   return BLOG_POSTS.find((p) => p.slug === slug);
+}
+
+export function getPostsForRegion(region) {
+  return BLOG_POSTS.filter((p) => !p.regions || p.regions.includes(region)).sort(
+    (a, b) => (b.date > a.date ? 1 : -1)
+  );
 }

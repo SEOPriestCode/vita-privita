@@ -4,17 +4,12 @@ import { useRegion } from "@/context/RegionContext";
 import { REGIONS } from "@/data/constants";
 import CtaBanner from "@/components/CtaBanner";
 import ScrollReveal from "@/components/ScrollReveal";
-import { motion } from "framer-motion";
-import Link from "next/link";
-import { usePathname } from "next/navigation";
+import RegionAwareLink from "@/components/RegionAwareLink";
 import Image from "next/image";
 
 export default function CouplesPage() {
   const { region, TREATMENTS } = useRegion();
   const r = REGIONS[region];
-  const pathname = usePathname();
-  const base = pathname?.startsWith("/uk") ? "/uk" : "";
-  const p = (path) => (base ? `${base}${path}` : path);
 
   // Filter for the four main treatments that can be done as couples
   const couplesTreatments = TREATMENTS.filter(t =>
@@ -56,7 +51,7 @@ export default function CouplesPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {couplesTreatments.map((t, idx) => (
             <ScrollReveal key={t.id} direction={idx % 2 === 0 ? "right" : "left"}>
-              <Link href={p(`/treatments/${t.id}`)} className="block group">
+              <RegionAwareLink href={`/treatments/${t.id}`} className="block group">
                 <div className="glass-card-purple rounded-3xl p-6 md:p-8 h-full transition-all duration-300 hover:border-purple/50">
                   <div className="flex items-start justify-between mb-6">
                     <div className="font-serif text-[3rem] text-purple-dim italic">{t.emoji}</div>
@@ -95,7 +90,7 @@ export default function CouplesPage() {
                     </span>
                   </div>
                 </div>
-              </Link>
+              </RegionAwareLink>
             </ScrollReveal>
           ))}
         </div>
@@ -131,12 +126,12 @@ export default function CouplesPage() {
                 and why it is the most booked shared experience.
               </p>
             </div>
-            <Link
-              href={p("/blog/couples-massage-experience")}
+            <RegionAwareLink
+              href="/blog/couples-massage-experience"
               className="shrink-0 font-sans text-[0.7rem] tracking-[0.2em] uppercase bg-purple text-black px-8 py-3.5 no-underline rounded-full hover:bg-purple-light transition-colors"
             >
               Read the Guide →
-            </Link>
+            </RegionAwareLink>
           </div>
         </ScrollReveal>
       </section>

@@ -1,14 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { useRegion } from "@/context/RegionContext";
 
 export default function RegionAwareLink({ href, children, className, ...rest }) {
-  const pathname = usePathname();
-  const isUK = pathname?.startsWith("/uk");
+  const { previewPrefix } = useRegion();
   const resolved =
-    isUK && href.startsWith("/") && !href.startsWith("/uk")
-      ? `/uk${href === "/" ? "" : href}` || "/uk"
+    previewPrefix && href.startsWith("/") && !href.startsWith("/uk")
+      ? `${previewPrefix}${href === "/" ? "" : href}` || "/uk"
       : href;
 
   return (

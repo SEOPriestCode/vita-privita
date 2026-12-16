@@ -1,8 +1,7 @@
 "use client";
 
-import { use, useEffect } from "react";
-import Link from "next/link";
-import { useRouter, usePathname } from "next/navigation";
+import { use } from "react";
+import RegionAwareLink from "@/components/RegionAwareLink";
 import { useRegion } from "@/context/RegionContext";
 import { REGIONS } from "@/data/constants";
 import CtaBanner from "@/components/CtaBanner";
@@ -11,11 +10,9 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 
 export default function TreatmentPage({ params }) {
-  // `params` in Next.js 15 app router might be a Promise for dynamic routes
+  // `params` in Next.js 15+ app router is a Promise for dynamic routes
   const resolvedParams = use(params);
   const treatmentId = resolvedParams.id;
-  const router = useRouter();
-  const pathname = usePathname();
   const { region, TREATMENTS } = useRegion();
   const r = REGIONS[region];
 
@@ -30,7 +27,6 @@ export default function TreatmentPage({ params }) {
     fourhand: "four-hand-massage-london",
   };
   const blogSlug = blogSlugs[t?.id];
-  const blogBase = pathname?.startsWith("/uk") ? "/uk/blog" : "/blog";
 
   // Map treatment IDs to appropriate images (randomly assigned from numbered jpg files)
   const treatmentImages = {
@@ -41,10 +37,6 @@ export default function TreatmentPage({ params }) {
     couples: "/images/hero_2.png",
     fourhand: "/images/06.jpg"
   };
-
-  useEffect(() => {
-    if (!t) router.push("/");
-  }, [t, router]);
 
   if (!t) return null;
 
@@ -137,12 +129,12 @@ export default function TreatmentPage({ params }) {
                   benefits, and how to get the most from your session.
                 </p>
               </div>
-              <Link
-                href={`${blogBase}/${blogSlug}`}
+              <RegionAwareLink
+                href={`/blog/${blogSlug}`}
                 className="shrink-0 font-sans text-[0.7rem] tracking-[0.2em] uppercase bg-purple text-black px-8 py-3.5 no-underline rounded-full hover:bg-purple-light transition-colors"
               >
                 Read the Guide →
-              </Link>
+              </RegionAwareLink>
             </div>
           </ScrollReveal>
         </section>

@@ -3,15 +3,15 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { useRouter, usePathname } from "next/navigation";
+import { useRouter } from "next/navigation";
 import Image from "next/image";
+import { useRegion } from "@/context/RegionContext";
 
 export default function TreatmentCard({ t, r, index }) {
   const [isFlipped, setIsFlipped] = useState(false);
   const router = useRouter();
-  const pathname = usePathname();
-  const base = pathname?.startsWith("/uk") ? "/uk" : "";
-  const treatmentHref = `${base}/treatments/${t.id}`;
+  const { previewPrefix } = useRegion();
+  const treatmentHref = `${previewPrefix}/treatments/${t.id}`;
 
   // Map treatment IDs to appropriate images (randomly assigned from numbered jpg files)
   const treatmentImages = {

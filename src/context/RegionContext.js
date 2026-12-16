@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, useState, useContext, useEffect } from "react";
+import { createContext, useContext } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import * as ngContent from "@/data/ng/content";
 import * as ukContent from "@/data/uk/content";
@@ -17,69 +17,60 @@ const REGION_DOMAINS = {
   UK: "https://vitaprivita.co.uk",
 };
 
-const DOMAIN_HOSTS = {
-  "vitaprivita.com.ng": "NG",
-  "www.vitaprivita.com.ng": "NG",
-  "vitaprivita.co.uk": "UK",
-  "www.vitaprivita.co.uk": "UK",
-};
+const PROD_HOSTS = new Set([
+  "vitaprivita.com.ng",
+  "www.vitaprivita.com.ng",
+  "vitaprivita.co.uk",
+  "www.vitaprivita.co.uk",
+]);
 
-export function RegionProvider({ children }) {
-  const pathname = usePathname();
+export function RegionProvider({
+  children,
+  initialRegion = "NG",
+  initialPreviewPrefix = "",
+}) {
+  const pathname = usePathname() || "/";
   const router = useRouter();
-  const urlRegion = pathname && pathname.startsWith("/uk") ? "UK" : null;
-  const [prefRegion, setPrefRegion] = useState("NG");
 
-  const host = typeof window !== "undefined" ? window.location.hostname : "";
-  const domainRegion = DOMAIN_HOSTS[host] || null;
+  const isLocalUkPath = pathname === "/uk" || pathname.startsWith("/uk/");
+  const region = isLocalUkPath ? "UK" : initialRegion;
+  const previewPrefix = isLocalUkPath ? "/uk" : initialPreviewPrefix;
 
-  useEffect(() => {
-    if (domainRegion) {
-      localStorage.setItem("vp_region", domainRegion);
-      if (domainRegion === "UK" && pathname && !pathname.startsWith("/uk")) {
-        const target = pathname === "/" ? "/uk" : `/uk${pathname}`;
-        router.replace(target);
-        return;
-      }
-      if (domainRegion === "NG" && pathname && pathname.startsWith("/uk")) {
-        const base = pathname.slice(3) || "/";
-        router.replace(base);
-        return;
-      }
-    }
-    if (urlRegion) {
-      localStorage.setItem("vp_region", "UK");
-      return;
-    }
-    const saved = localStorage.getItem("vp_region");
-    if (saved === "UK") {
-      const target = pathname === "/" ? "/uk" : `/uk${pathname}`;
-      router.replace(target);
-    }
-  }, [urlRegion, domainRegion, pathname, router]);
-
-  const region = domainRegion || urlRegion || prefRegion;
+  const basePath = isLocalUkPath
+    ? pathname.slice(3) || "/"
+    : pathname;
 
   const changeRegion = (newRegion) => {
-    localStorage.setItem("vp_region", newRegion);
-    setPrefRegion(newRegion);
-    const path = pathname || "/";
-    const base = path.startsWith("/uk") ? path.slice(3) || "/" : path;
-    const target =
-      newRegion === "UK" ? (base === "/" ? "/uk" : `/uk${base}`) : base;
-    const expectedHost =
-      newRegion === "UK" ? "vitaprivita.co.uk" : "vitaprivita.com.ng";
-    if (host !== expectedHost) {
-      window.location.href = `${REGION_DOMAINS[newRegion]}${target}`;
+    if (newRegion === region) return;
+
+    const host =
+      typeof window !== "undefined" ? window.location.hostname.toLowerCase() : "";
+
+    if (PROD_HOSTS.has(host)) {
+      const targetUrl = `${REGION_DOMAINS[newRegion]}${basePath === "/" ? "" : basePath}`;
+      window.location.href = targetUrl;
       return;
     }
-    if (target !== path) {
-      router.push(target);
-    }
+
+    // Localhost / preview environment: toggle /uk prefix via router
+    const targetPath =
+      newRegion === "UK"
+        ? basePath === "/"
+          ? "/uk"
+          : `/uk${basePath}`
+        : basePath;
+    router.push(targetPath);
   };
 
   return (
-    <RegionContext.Provider value={{ region, changeRegion, ...contentMap[region] }}>
+    <RegionContext.Provider
+      value={{
+        region,
+        previewPrefix,
+        changeRegion,
+        ...contentMap[region],
+      }}
+    >
       {children}
     </RegionContext.Provider>
   );

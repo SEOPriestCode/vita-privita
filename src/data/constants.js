@@ -8,7 +8,7 @@ export const REGIONS = {
     email: "vitaprivitanigeria@gmail.com",
     location: "Lagos, Nigeria",
     timezone: "WAT (GMT+1)",
-    prices: { yoni: "70,000", nuru: "80,000", tantric: "90,000", lingam: "70,000", couples: "200,000", fourhand: "180,000", couplesYoni: "200,000", couplesNuru: "220,000", couplesTantric: "240,000", couplesLingam: "200,000" },
+    prices: { yoni: "100,000", nuru: "110,000", tantric: "120,000", lingam: "100,000", couples: "150,000", fourhand: "210,000", couplesYoni: "200,000", couplesNuru: "220,000", couplesTantric: "240,000", couplesLingam: "200,000" },
   },
   UK: {
     label: "United Kingdom",

@@ -14,6 +14,73 @@ export default function HomePage() {
   const { region, TREATMENTS } = useRegion();
   const r = REGIONS[region];
 
+  const areas =
+    region === "UK"
+      ? [
+          {
+            name: "Mayfair & W1",
+            detail: "Five-star hotel & private residence outcall",
+            href: "/blog/massage-mayfair-london",
+          },
+          {
+            name: "Knightsbridge, Belgravia & Marylebone",
+            detail: "Discreet in-room hotel suites across SW1 & W1",
+            href: "/blog/hotel-massage-london-mayfair-knightsbridge-guide",
+          },
+          {
+            name: "Chelsea & Kensington",
+            detail: "Private West London home & suite visits",
+            href: "/blog/massage-chelsea-kensington",
+          },
+          {
+            name: "Notting Hill & North London",
+            detail: "Same-day evening & weekend sessions",
+            href: "/blog/massage-notting-hill-london",
+          },
+          {
+            name: "Canary Wharf, City & Shoreditch",
+            detail: "Executive E14, EC2 & East London outcall",
+            href: "/blog/massage-canary-wharf-city-shoreditch-london",
+          },
+          {
+            name: "London Festive & NYE Escapes",
+            detail: "Christmas & New Year wellness across London",
+            href: "/blog/detty-december-london-guide",
+          },
+        ]
+      : [
+          {
+            name: "Lekki & Phase 1",
+            detail: "Short-lets, Admiralty Way, Ikate & Chevron",
+            href: "/blog/massage-lekki-vi-ikoyi-ikeja-guide",
+          },
+          {
+            name: "Victoria Island (VI) & Ikoyi",
+            detail: "Eko Hotel, Bourdillon & discreet suite outcall",
+            href: "/blog/hotel-massage-lagos-guide",
+          },
+          {
+            name: "Ajah & Sangotedo",
+            detail: "VGC, Ajah estates & Lekki–Epe corridor",
+            href: "/blog/massage-ajah-maryland-guide",
+          },
+          {
+            name: "Ikeja & GRA",
+            detail: "Ikeja GRA, Allen Avenue, Opebi & Maryland",
+            href: "/blog/massage-ikeja-gra-guide",
+          },
+          {
+            name: "Magodo Phase 1 & 2",
+            detail: "Shangisha, Isheri, Omole & Mainland estates",
+            href: "/blog/massage-magodo-ikeja-mainland-guide",
+          },
+          {
+            name: "Detty December Lagos",
+            detail: "Festive outcall across Island & Mainland",
+            href: "/blog/detty-december-outcall-lekki-vi-ikoyi-ajah-ikeja-magodo",
+          },
+        ];
+
   return (
     <div className="page-fade">
       {/* HERO SLIDER */}
@@ -63,7 +130,7 @@ export default function HomePage() {
             <ScrollReveal direction="left">
               <div className="relative">
                 <div className="w-full aspect-[3/4] overflow-hidden relative rounded-3xl glass-card-purple p-2 group">
-                  <img src="/images/11.jpg" alt="About Vita Privita" className="w-full h-full object-cover rounded-[1.25rem] opacity-100 group-hover:scale-105 transition-transform duration-1000" onContextMenu={(e) => e.preventDefault()} draggable={false} />
+                  <img src="/images/11.jpg" alt={`Luxury outcall massage session in ${r.location}`} className="w-full h-full object-cover rounded-[1.25rem] opacity-100 group-hover:scale-105 transition-transform duration-1000" onContextMenu={(e) => e.preventDefault()} draggable={false} />
                   <div className="absolute inset-0 bg-gradient-to-t from-deep/80 via-transparent to-transparent img-overlay rounded-[1.25rem]" />
                   <div className="absolute inset-5 border border-white/10 rounded-[1rem] pointer-events-none" />
                 </div>
@@ -100,6 +167,50 @@ export default function HomePage() {
             {TREATMENTS.map((t, idx) => (
               <ScrollReveal key={t.id} delay={idx * 0.1}>
                 <TreatmentCard t={t} r={r} index={idx} />
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <div className="divider" />
+
+      {/* AREAS WE SERVE */}
+      <section className="py-16 sm:py-24 px-6 sm:px-12">
+        <div className="max-w-[1200px] mx-auto">
+          <ScrollReveal>
+            <div className="section-label">Outcall Coverage</div>
+            <h2 className="section-title">
+              {region === "UK" ? (
+                <>London Areas We <em>Serve</em></>
+              ) : (
+                <>Lagos Locations &amp; <em>Detty December</em></>
+              )}
+            </h2>
+            <p className="section-body mb-12">
+              {region === "UK"
+                ? "Discreet home, apartment, and five-star hotel outcall massage across Mayfair, Knightsbridge, Belgravia, Marylebone, Chelsea, Kensington, Notting Hill, Canary Wharf, and the City of London."
+                : "Discreet home, short-let, and hotel outcall massage across Ajah, Lekki, Victoria Island (VI), Ikoyi, Ikeja, and Magodo — all through Detty December and year-round."}
+            </p>
+          </ScrollReveal>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {areas.map((area, idx) => (
+              <ScrollReveal key={area.name} delay={idx * 0.06}>
+                <RegionAwareLink
+                  href={area.href}
+                  className="block p-6 rounded-2xl bg-card border border-border-purple no-underline transition-all duration-300 hover:border-purple hover:-translate-y-1 group"
+                >
+                  <h3 className="font-serif text-xl text-white mb-2 group-hover:text-purple transition-colors">
+                    {area.name}
+                  </h3>
+                  <p className="text-[0.8rem] text-muted leading-[1.7] mb-4">
+                    {area.detail}
+                  </p>
+                  <span className="text-[0.65rem] tracking-[0.2em] uppercase text-purple group-hover:text-white transition-colors">
+                    View Area Guide →
+                  </span>
+                </RegionAwareLink>
               </ScrollReveal>
             ))}
           </div>

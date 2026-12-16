@@ -1,0 +1,433 @@
+import { SITE_URLS } from "@/lib/region";
+import { REGIONS } from "@/data/constants";
+import * as ngContent from "@/data/ng/content";
+import * as ukContent from "@/data/uk/content";
+
+const SHARED_SOCIALS = [
+  "https://www.instagram.com/massagelondonnigeria/",
+  "https://x.com/vitaprivitadc",
+];
+
+export const REGION_SEO = {
+  NG: {
+    siteName: "Vita Privita",
+    locale: "en_NG",
+    defaultTitle:
+      "Vita Privita | Outcall Massage in Lekki, VI, Ikoyi, Ajah, Ikeja & Magodo — Detty December",
+    defaultDescription:
+      "Luxury outcall massage in Lekki, Victoria Island (VI), Ikoyi, Ajah, Ikeja & Magodo this Detty December. Discreet home & hotel Yoni, Nuru, Tantric, Lingam, Couples & Four-Hand massages in Lagos.",
+    keywords: [
+      "outcall massage Lagos",
+      "massage in Lagos",
+      "massage Lekki",
+      "massage Victoria Island",
+      "massage VI",
+      "massage Ikoyi",
+      "massage Ajah",
+      "massage Ikeja",
+      "massage Magodo",
+      "massage Magodo Phase 1",
+      "massage Magodo Phase 2",
+      "massage Maryland",
+      "massage Festac",
+      "massage GRA",
+      "massage Lagos Island",
+      "massage Sangotedo",
+      "massage VGC",
+      "massage Banana Island",
+      "massage Yaba",
+      "massage Surulere",
+      "home massage Lagos",
+      "hotel massage Lagos",
+      "Detty December",
+      "Detty December Lagos",
+      "Detty December 2026",
+      "December in Lagos",
+      "Lagos December events",
+      "New Year Lagos",
+      "NYE Lagos",
+      "Christmas in Lagos",
+      "December massage Lagos",
+      "Yoni massage Lagos",
+      "Nuru massage Lagos",
+      "Tantric massage Lagos",
+      "Lingam massage Lagos",
+      "Couples massage Lagos",
+      "Four-Hand massage Lagos",
+      "luxury massage Nigeria",
+      "discreet massage Lagos",
+      "Vita Privita",
+    ],
+    ogImage: "/images/hero_1.png",
+    ogAlt:
+      "Vita Privita - Luxury Detty December Outcall Massage in Lagos (Lekki, VI, Ikoyi, Ajah, Ikeja & Magodo)",
+  },
+  UK: {
+    siteName: "Vita Privita UK",
+    locale: "en_GB",
+    defaultTitle:
+      "Vita Privita UK | Luxury Outcall Massage in Mayfair, Knightsbridge, Chelsea & Canary Wharf, London",
+    defaultDescription:
+      "Discreet 5-star outcall & hotel massage across London — Mayfair, Knightsbridge, Chelsea, Kensington, Marylebone, Notting Hill & Canary Wharf. Yoni, Nuru, Tantric, Lingam, Couples & Four-Hand massages.",
+    keywords: [
+      "outcall massage London",
+      "mobile massage London",
+      "hotel massage London",
+      "in-room massage London",
+      "home massage London",
+      "massage Mayfair",
+      "massage Knightsbridge",
+      "massage Belgravia",
+      "massage Marylebone",
+      "massage Chelsea",
+      "massage Kensington",
+      "massage South Kensington",
+      "massage Notting Hill",
+      "massage Canary Wharf",
+      "massage City of London",
+      "massage Shoreditch",
+      "massage Soho",
+      "massage Fitzrovia",
+      "massage Hampstead",
+      "late night massage London",
+      "discreet massage London",
+      "luxury sensual massage London",
+      "Yoni massage London",
+      "Nuru massage London",
+      "Tantric massage London",
+      "Lingam massage London",
+      "Couples massage London",
+      "Four-Hand massage London",
+      "Christmas massage London",
+      "NYE massage London",
+      "Detty December London",
+      "outcall massage UK",
+      "Vita Privita UK",
+    ],
+    ogImage: "/images/hero_1.png",
+    ogAlt:
+      "Vita Privita UK - Luxury Outcall & Hotel Massage in Mayfair, Knightsbridge, Chelsea & London",
+  },
+};
+
+export function buildPageMetadata({
+  region,
+  path = "/",
+  title,
+  description,
+  keywords,
+  image,
+  type = "website",
+  publishedTime,
+  alternatesRegions = ["NG", "UK"],
+  canonicalRegion,
+}) {
+  const targetRegion = canonicalRegion || region;
+  const baseUrl = SITE_URLS[targetRegion];
+  const normalizedPath = path === "/" ? "" : path;
+  const canonicalUrl = `${baseUrl}${normalizedPath}`;
+  const seo = REGION_SEO[region];
+  const finalTitle = title || seo.defaultTitle;
+  const finalDescription = description || seo.defaultDescription;
+  const ogImagePath = image || seo.ogImage;
+  const ogImageUrl = ogImagePath.startsWith("http")
+    ? ogImagePath
+    : `${SITE_URLS[region]}${ogImagePath}`;
+
+  const languages = {};
+  if (alternatesRegions.includes("NG")) {
+    languages["en-NG"] = `${SITE_URLS.NG}${normalizedPath}`;
+  }
+  if (alternatesRegions.includes("UK")) {
+    languages["en-GB"] = `${SITE_URLS.UK}${normalizedPath}`;
+  }
+  if (alternatesRegions.includes("NG") && alternatesRegions.includes("UK")) {
+    languages["x-default"] = `${SITE_URLS.NG}${normalizedPath}`;
+  }
+
+  const finalKeywords = keywords || seo.keywords;
+
+  return {
+    title: title ? `${finalTitle} | ${seo.siteName}` : seo.defaultTitle,
+    description: finalDescription,
+    ...(finalKeywords ? { keywords: finalKeywords } : {}),
+    alternates: {
+      canonical: canonicalUrl,
+      ...(Object.keys(languages).length > 1 ? { languages } : {}),
+    },
+    openGraph: {
+      title: title ? `${finalTitle} | ${seo.siteName}` : seo.defaultTitle,
+      description: finalDescription,
+      url: canonicalUrl,
+      siteName: seo.siteName,
+      locale: seo.locale,
+      type,
+      ...(publishedTime ? { publishedTime } : {}),
+      images: [
+        {
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: title || seo.ogAlt,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: title ? `${finalTitle} | ${seo.siteName}` : seo.defaultTitle,
+      description: finalDescription,
+      images: [ogImageUrl],
+    },
+  };
+}
+
+export function buildLocalBusinessSchema(region) {
+  const siteUrl = SITE_URLS[region];
+  const r = REGIONS[region];
+
+  if (region === "UK") {
+    return {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "@id": `${siteUrl}/#business`,
+      name: "Vita Privita UK",
+      description:
+        "Premium outcall massage services offering Yoni, Nuru, Tantric, Lingam, Couples, and Four-Hand massages in London and across the UK. Professional, discreet, and confidential.",
+      url: siteUrl,
+      image: `${siteUrl}/images/hero_1.png`,
+      telephone: "+447395759863",
+      email: r.email,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "London",
+        addressCountry: "GB",
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: "51.5074",
+        longitude: "-0.1278",
+      },
+      openingHoursSpecification: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"],
+          opens: "10:00",
+          closes: "22:00",
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Friday", "Saturday"],
+          opens: "10:00",
+          closes: "23:59",
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: "Sunday",
+          opens: "12:00",
+          closes: "20:00",
+        },
+      ],
+      priceRange: "£££",
+      serviceType: [
+        "Yoni Massage",
+        "Nuru Massage",
+        "Tantric Massage",
+        "Lingam Massage",
+        "Couples Massage",
+        "Four-Hand Massage",
+        "Outcall Massage",
+        "Home Massage",
+        "Hotel Massage",
+      ],
+      areaServed: [
+        { "@type": "City", name: "London" },
+        { "@type": "Place", name: "Mayfair" },
+        { "@type": "Place", name: "Knightsbridge" },
+        { "@type": "Place", name: "Belgravia" },
+        { "@type": "Place", name: "Marylebone" },
+        { "@type": "Place", name: "Soho" },
+        { "@type": "Place", name: "Fitzrovia" },
+        { "@type": "Place", name: "Chelsea" },
+        { "@type": "Place", name: "Kensington" },
+        { "@type": "Place", name: "South Kensington" },
+        { "@type": "Place", name: "Notting Hill" },
+        { "@type": "Place", name: "Hampstead" },
+        { "@type": "Place", name: "Canary Wharf" },
+        { "@type": "Place", name: "Shoreditch" },
+        { "@type": "Place", name: "City of London" },
+        { "@type": "Place", name: "Westminster" },
+        { "@type": "Country", name: "United Kingdom" },
+      ],
+      sameAs: SHARED_SOCIALS,
+    };
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": `${siteUrl}/#business`,
+    name: "Vita Privita",
+    description:
+      "Premium outcall massage services offering Yoni, Nuru, Tantric, Lingam, Couples, and Four-Hand massages in Lagos, Ikeja, and across Nigeria. Professional, discreet, and confidential.",
+    url: siteUrl,
+    image: `${siteUrl}/images/hero_1.png`,
+    telephone: "+2348027275937",
+    email: r.email,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Lagos",
+      addressRegion: "Lagos State",
+      addressCountry: "NG",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: "6.5244",
+      longitude: "3.3792",
+    },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        opens: "10:00",
+        closes: "22:00",
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Friday", "Saturday"],
+        opens: "10:00",
+        closes: "23:59",
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: "Sunday",
+        opens: "12:00",
+        closes: "20:00",
+      },
+    ],
+    priceRange: "₦₦₦",
+    serviceType: [
+      "Yoni Massage",
+      "Nuru Massage",
+      "Tantric Massage",
+      "Lingam Massage",
+      "Couples Massage",
+      "Four-Hand Massage",
+      "Outcall Massage",
+      "Home Massage",
+      "Hotel Massage",
+    ],
+    areaServed: [
+      { "@type": "City", name: "Lagos" },
+      { "@type": "City", name: "Ikeja" },
+      { "@type": "City", name: "Magodo" },
+      { "@type": "Place", name: "Magodo Phase 1" },
+      { "@type": "Place", name: "Magodo Phase 2" },
+      { "@type": "City", name: "Victoria Island" },
+      { "@type": "City", name: "Ikoyi" },
+      { "@type": "City", name: "Lekki" },
+      { "@type": "Place", name: "Lekki Phase 1" },
+      { "@type": "City", name: "Ajah" },
+      { "@type": "City", name: "Sangotedo" },
+      { "@type": "City", name: "Victoria Garden City" },
+      { "@type": "City", name: "Banana Island" },
+      { "@type": "City", name: "Maryland" },
+      { "@type": "City", name: "Festac" },
+      { "@type": "City", name: "Yaba" },
+      { "@type": "City", name: "Surulere" },
+      { "@type": "City", name: "Ikorodu" },
+      { "@type": "City", name: "Epe" },
+    ],
+    sameAs: SHARED_SOCIALS,
+  };
+}
+
+export function getRegionTreatments(region) {
+  return region === "UK" ? ukContent.TREATMENTS : ngContent.TREATMENTS;
+}
+
+export function buildServiceSchema(region, treatmentId) {
+  const treatments = getRegionTreatments(region);
+  const t = treatments.find((item) => item.id === treatmentId);
+  if (!t) return null;
+
+  const siteUrl = SITE_URLS[region];
+  const price = parseFloat(String(t.price).replace(/,/g, ""));
+  const currency = region === "UK" ? "GBP" : "NGN";
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: t.name,
+    description: `${t.tagline}. ${t.long.slice(0, 300)}`,
+    serviceType: t.name,
+    url: `${siteUrl}/treatments/${t.id}`,
+    provider: {
+      "@type": "LocalBusiness",
+      "@id": `${siteUrl}/#business`,
+      name: region === "UK" ? "Vita Privita UK" : "Vita Privita",
+      url: siteUrl,
+    },
+    areaServed:
+      region === "UK"
+        ? [
+            { "@type": "City", name: "London" },
+            { "@type": "Place", name: "Mayfair" },
+            { "@type": "Place", name: "Knightsbridge" },
+            { "@type": "Place", name: "Marylebone" },
+            { "@type": "Place", name: "Chelsea" },
+            { "@type": "Place", name: "Kensington" },
+            { "@type": "Place", name: "Canary Wharf" },
+            { "@type": "Country", name: "United Kingdom" },
+          ]
+        : [
+            { "@type": "City", name: "Lagos" },
+            { "@type": "City", name: "Lekki" },
+            { "@type": "City", name: "Victoria Island" },
+            { "@type": "City", name: "Ikoyi" },
+            { "@type": "City", name: "Ajah" },
+            { "@type": "City", name: "Ikeja" },
+            { "@type": "City", name: "Magodo" },
+            { "@type": "Country", name: "Nigeria" },
+          ],
+    offers: {
+      "@type": "Offer",
+      price,
+      priceCurrency: currency,
+      availability: "https://schema.org/InStock",
+      url: `${siteUrl}/treatments/${t.id}`,
+    },
+  };
+}
+
+export function buildBreadcrumbSchema(region, items) {
+  const siteUrl = SITE_URLS[region];
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: item.name,
+      item: `${siteUrl}${item.path === "/" ? "" : item.path}`,
+    })),
+  };
+}
+
+export function buildTreatmentsListSchema(region) {
+  const siteUrl = SITE_URLS[region];
+  const treatments = getRegionTreatments(region);
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name:
+      region === "UK"
+        ? "Vita Privita UK Outcall Massage Treatments"
+        : "Vita Privita Lagos Outcall Massage Treatments",
+    itemListElement: treatments.map((t, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: t.name,
+      url: `${siteUrl}/treatments/${t.id}`,
+    })),
+  };
+}

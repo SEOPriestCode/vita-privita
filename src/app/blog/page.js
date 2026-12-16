@@ -1,18 +1,31 @@
 import Image from "next/image";
 import RegionAwareLink from "@/components/RegionAwareLink";
-import { BLOG_POSTS } from "@/data/blog";
+import { getPostsForRegion } from "@/data/blog";
+import { getServerRegion } from "@/lib/region";
+import { buildBreadcrumbSchema } from "@/lib/seo";
 import ScrollReveal from "@/components/ScrollReveal";
 import CtaBanner from "@/components/CtaBanner";
 
-export default function BlogPage() {
+export default async function BlogPage() {
+  const region = await getServerRegion();
+  const posts = getPostsForRegion(region);
+  const breadcrumbSchema = buildBreadcrumbSchema(region, [
+    { name: "Home", path: "/" },
+    { name: "Blog", path: "/blog" },
+  ]);
+  const locationLabel =
+    region === "UK" ? "London and the UK" : "Lagos and Nigeria";
+
   return (
     <div className="page-fade">
       <section className="h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
-          <img
+          <Image
             src="/images/hero_3.png.jpg"
-            alt="Vita Privita Blog"
-            className="w-full h-full object-cover opacity-45"
+            alt="Vita Privita Wellness Journal"
+            fill
+            priority
+            className="object-cover opacity-45"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent img-overlay" />
         </div>
@@ -23,15 +36,15 @@ export default function BlogPage() {
             The <em>Blog</em>
           </h1>
           <p className="text-muted text-[0.9rem] mt-4 max-w-[500px] relative z-10">
-            Guides on our signature treatments, sensual wellness, and making the
-            most of Detty December in Lagos and London.
+            Guides on our signature treatments, sensual wellness, and luxury
+            outcall experiences in {locationLabel}.
           </p>
         </ScrollReveal>
       </section>
 
       <section className="py-24 px-6 md:px-12 max-w-[1200px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {BLOG_POSTS.map((post, idx) => (
+          {posts.map((post, idx) => (
             <ScrollReveal key={post.slug} delay={idx * 0.08} className="h-full">
               <RegionAwareLink
                 href={`/blog/${post.slug}`}
@@ -72,6 +85,12 @@ export default function BlogPage() {
       </section>
 
       <CtaBanner />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c"),
+        }}
+      />
     </div>
   );
 }

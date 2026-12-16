@@ -1,84 +1,101 @@
-import { TREATMENTS, REGIONS } from "@/data/constants";
+import { notFound } from "next/navigation";
+import { TREATMENTS } from "@/data/constants";
+import { getServerRegion } from "@/lib/region";
+import {
+  buildPageMetadata,
+  buildServiceSchema,
+  buildBreadcrumbSchema,
+  getRegionTreatments,
+} from "@/lib/seo";
 
-const siteUrl = "https://vitaprivita.com.ng";
+const TREATMENT_IMAGES = {
+  yoni: "/images/hero2.jpg",
+  nuru: "/images/03.jpg",
+  tantric: "/images/04.jpg",
+  lingam: "/images/05.jpg",
+  couples: "/images/hero_2.png",
+  fourhand: "/images/06.jpg",
+};
 
-function buildServiceSchema(t) {
-  const r = REGIONS.NG;
-  const price = parseFloat(String(r.prices[t.priceKey]).replace(/,/g, ""));
-  return {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": t.name,
-    "description": `${t.tagline}. ${t.long.slice(0, 300)}`,
-    "serviceType": t.name,
-    "url": `${siteUrl}/treatments/${t.id}`,
-    "provider": {
-      "@type": "LocalBusiness",
-      "name": "Vita Privita",
-      "url": siteUrl,
-    },
-    "areaServed": [
-      { "@type": "City", "name": "Lagos" },
-      { "@type": "City", "name": "Ikeja" },
-      { "@type": "Country", "name": "Nigeria" },
-    ],
-    "offers": {
-      "@type": "Offer",
-      "price": price,
-      "priceCurrency": "NGN",
-      "availability": "https://schema.org/InStock",
-      "url": `${siteUrl}/treatments/${t.id}`,
-    },
-  };
+export function generateStaticParams() {
+  return TREATMENTS.map((t) => ({ id: t.id }));
 }
 
 export async function generateMetadata({ params }) {
   const { id } = await params;
-  const treatment = TREATMENTS.find((t) => t.id === id);
+  const region = await getServerRegion();
+  const treatments = getRegionTreatments(region);
+  const treatment = treatments.find((t) => t.id === id);
 
   if (!treatment) {
     return {
       title: "Treatment Not Found",
       description: "The requested treatment could not be found.",
+      robots: { index: false, follow: false },
     };
   }
 
-  const title = `${treatment.name} | Vita Privita`;
-  const description = `${treatment.tagline}. ${treatment.long.slice(0, 155)}...`;
-  const keywords = [
-    treatment.name.toLowerCase(),
-    treatment.name.toLowerCase().replace(/\s+/g, " "),
-    "sensual massage",
-    "wellness spa",
-    "luxury massage",
-    "relaxation therapy",
-    "private spa",
-    "intimate massage",
-    ...treatment.benefits.slice(0, 3).map((b) => b.toLowerCase()),
-  ].join(", ");
+  const cityLabel = region === "UK" ? "London" : "Lagos";
+  const rawDesc = `${treatment.tagline}. ${treatment.long}`;
+  const description =
+    rawDesc.length > 158 ? `${rawDesc.slice(0, 155).trimEnd()}...` : rawDesc;
 
-  return {
-    title,
+  const locationKeywords =
+    region === "UK"
+      ? [
+          `${treatment.name} London`,
+          `${treatment.name} Mayfair`,
+          `${treatment.name} Knightsbridge`,
+          `${treatment.name} Chelsea`,
+          `${treatment.name} Kensington`,
+          `${treatment.name} Canary Wharf`,
+          `${treatment.name} UK`,
+          "outcall massage London",
+          "mobile massage London",
+          "hotel massage London",
+        ]
+      : [
+          `${treatment.name} Lagos`,
+          `${treatment.name} Lekki`,
+          `${treatment.name} Victoria Island`,
+          `${treatment.name} Ikoyi`,
+          `${treatment.name} Ajah`,
+          `${treatment.name} Ikeja`,
+          `${treatment.name} Magodo`,
+          "Detty December massage Lagos",
+          "outcall massage Lagos",
+        ];
+
+  return buildPageMetadata({
+    region,
+    path: `/treatments/${id}`,
+    title: `${treatment.name} in ${cityLabel}`,
     description,
-    keywords,
-    openGraph: {
-      title,
-      description,
-      type: "website",
-      url: `https://vitaprivita.com.ng/treatments/${id}`,
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-    },
-  };
+    keywords: [
+      treatment.name,
+      ...locationKeywords,
+      ...treatment.benefits.slice(0, 3),
+    ],
+    image: TREATMENT_IMAGES[id] || "/images/hero_1.png",
+  });
 }
 
 export default async function TreatmentLayout({ children, params }) {
   const { id } = await params;
-  const treatment = TREATMENTS.find((t) => t.id === id);
-  const schema = treatment ? buildServiceSchema(treatment) : null;
+  const region = await getServerRegion();
+  const treatments = getRegionTreatments(region);
+  const treatment = treatments.find((t) => t.id === id);
+
+  if (!treatment) {
+    notFound();
+  }
+
+  const schema = buildServiceSchema(region, id);
+  const breadcrumb = buildBreadcrumbSchema(region, [
+    { name: "Home", path: "/" },
+    { name: "Treatments", path: "/treatments" },
+    { name: treatment.name, path: `/treatments/${id}` },
+  ]);
 
   return (
     <>
@@ -86,9 +103,17 @@ export default async function TreatmentLayout({ children, params }) {
       {schema && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
+          }}
         />
       )}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumb).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }

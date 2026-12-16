@@ -2,6 +2,7 @@
 
 import { useRegion } from "@/context/RegionContext";
 import { REGIONS } from "@/data/constants";
+import RegionAwareLink from "@/components/RegionAwareLink";
 import ScrollReveal from "@/components/ScrollReveal";
 import { motion } from "framer-motion";
 
@@ -13,7 +14,7 @@ export default function ContactPage() {
     <div className="page-fade">
       <section className="h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
-           <img src="/images/hero_1.png" alt="Contact" className="w-full h-full object-cover opacity-45" />
+           <img src="/images/hero_1.png" alt={`Book outcall massage in ${r.location}`} className="w-full h-full object-cover opacity-45" />
            <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent img-overlay" />
         </div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_60%,rgba(168,85,247,0.08)_0%,transparent_60%)]" />
@@ -122,7 +123,7 @@ export default function ContactPage() {
                 </div>
 
                 <p className="text-[0.7rem] text-muted leading-[1.6]">
-                  By submitting this form, you agree to our <a href="#" className="text-purple no-underline hover:underline">Privacy Policy</a> and confirm you are over 18 years of age. All information is transmitted securely and handled with strict confidentiality.
+                  By submitting this form, you agree to our <RegionAwareLink href="/privacy" className="text-purple no-underline hover:underline">Privacy Policy</RegionAwareLink> and confirm you are over 18 years of age. All information is transmitted securely and handled with strict confidentiality.
                 </p>
 
                 <div className="pt-4">

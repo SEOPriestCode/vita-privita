@@ -1,28 +1,39 @@
-export const metadata = {
-  title: "Blog | Wellness, Treatments & Detty December Guides | Vita Privita",
-  description:
-    "Expert guides on Yoni, Nuru, Tantric, Lingam, Couples and Four-Hand massage. Detty December wellness tips for Lagos and London. Book your outcall massage today.",
-  keywords: [
-    "massage blog Lagos",
-    "massage blog London",
-    "Detty December massage",
-    "Yoni massage guide",
-    "Nuru massage guide",
-    "Tantric massage benefits",
-    "Couples massage guide",
-    "sensual wellness blog",
-    "outcall massage tips",
-  ],
-  alternates: { canonical: "https://vitaprivita.com.ng/blog" },
-  openGraph: {
-    title: "Vita Privita Blog | Wellness & Treatment Guides",
-    description:
-      "Expert guides on sensual massage treatments and Detty December wellness for Lagos and London.",
-    url: "https://vitaprivita.com.ng/blog",
-    siteName: "Vita Privita",
-    type: "website",
-  },
-};
+import { getServerRegion } from "@/lib/region";
+import { buildPageMetadata } from "@/lib/seo";
+
+export async function generateMetadata() {
+  const region = await getServerRegion();
+  const isUK = region === "UK";
+
+  return buildPageMetadata({
+    region,
+    path: "/blog",
+    title: isUK
+      ? "Blog | London Outcall Massage & Wellness Guides"
+      : "Blog | Lagos Detty December & Area Massage Guides",
+    description: isUK
+      ? "London hotel & outcall massage guides for Mayfair, Knightsbridge, Chelsea, Kensington, Notting Hill & Canary Wharf, plus Yoni, Nuru & Tantric treatment guides."
+      : "Detty December wellness guides and local outcall massage guides for Ajah, Lekki, Victoria Island (VI), Ikoyi, Ikeja & Magodo in Lagos.",
+    keywords: isUK
+      ? [
+          "massage blog London",
+          "hotel massage Mayfair Knightsbridge",
+          "massage Chelsea Kensington guide",
+          "massage Canary Wharf Shoreditch",
+          "Notting Hill massage guide",
+          "Detty December London wellness",
+          "Yoni Nuru Tantric massage UK",
+        ]
+      : [
+          "Detty December Lagos blog",
+          "massage Lekki VI Ikoyi Ikeja guide",
+          "massage Ajah Magodo guide",
+          "hotel massage Lagos guide",
+          "Yoni Nuru Tantric massage guide",
+        ],
+    image: "/images/hero_3.png.jpg",
+  });
+}
 
 export default function BlogLayout({ children }) {
   return children;
