@@ -50,33 +50,33 @@ export default function HomePage() {
         ]
       : [
           {
-            name: "Lekki & Phase 1",
-            detail: "Short-lets, Admiralty Way, Ikate & Chevron",
-            href: "/blog/massage-lekki-vi-ikoyi-ikeja-guide",
+            name: "Banana Island & Old Ikoyi",
+            detail: "Parkview, Bourdillon, Osborne Foreshore & waterfront villas",
+            href: "/blog/luxury-massage-banana-island-ikoyi-oniru-eko-atlantic",
           },
           {
-            name: "Victoria Island (VI) & Ikoyi",
-            detail: "Eko Hotel, Bourdillon & discreet suite outcall",
+            name: "Victoria Island, Oniru & Eko Atlantic",
+            detail: "Eko Hotel, Landmark suites & discreet short-let outcall",
             href: "/blog/hotel-massage-lagos-guide",
           },
           {
+            name: "Lekki Phase 1, Pinnock Beach & VGC",
+            detail: "Admiralty Way, Nicon Town, Osapa London, Chevron & short-lets",
+            href: "/blog/december-shortlet-hotel-massage-lekki-pinnock-vgc-ikeja-gra",
+          },
+          {
             name: "Ajah & Sangotedo",
-            detail: "VGC, Ajah estates & Lekki–Epe corridor",
+            detail: "Ajah Phase 1 & 2, Abraham Adesanya & Lekki–Epe estates",
             href: "/blog/massage-ajah-maryland-guide",
           },
           {
-            name: "Ikeja & GRA",
-            detail: "Ikeja GRA, Allen Avenue, Opebi & Maryland",
-            href: "/blog/massage-ikeja-gra-guide",
-          },
-          {
-            name: "Magodo Phase 1 & 2",
-            detail: "Shangisha, Isheri, Omole & Mainland estates",
+            name: "Ikeja GRA, Magodo & Ogudu GRA",
+            detail: "Magodo Phase 1 & 2, Omole, Allen Avenue & Maryland",
             href: "/blog/massage-magodo-ikeja-mainland-guide",
           },
           {
-            name: "Detty December Lagos",
-            detail: "Festive outcall across Island & Mainland",
+            name: "Detty December, Christmas & NYE",
+            detail: "Same-day & late-night festive bookings across Lagos",
             href: "/blog/detty-december-outcall-lekki-vi-ikoyi-ajah-ikeja-magodo",
           },
         ];
@@ -190,7 +190,7 @@ export default function HomePage() {
             <p className="section-body mb-12">
               {region === "UK"
                 ? "Discreet home, apartment, and five-star hotel outcall massage across Mayfair, Knightsbridge, Belgravia, Marylebone, Chelsea, Kensington, Notting Hill, Canary Wharf, and the City of London."
-                : "Discreet home, short-let, and hotel outcall massage across Ajah, Lekki, Victoria Island (VI), Ikoyi, Ikeja, and Magodo — all through Detty December and year-round."}
+                : "Discreet home, short-let, and 5-star hotel outcall massage across Banana Island, Old Ikoyi, Parkview, Victoria Island (VI), Oniru, Eko Atlantic, Lekki Phase 1, Pinnock Beach, VGC, Ajah, Ikeja GRA & Magodo — same-day and late-night through Christmas & NYE."}
             </p>
           </ScrollReveal>
 
@@ -213,6 +213,24 @@ export default function HomePage() {
                 </RegionAwareLink>
               </ScrollReveal>
             ))}
+          </div>
+
+          <div className="mt-10 flex flex-wrap gap-4">
+            <RegionAwareLink href="/areas" className="btn-outline">
+              {region === "UK" ? "View All London Areas →" : "View All Luxury Lagos Areas →"}
+            </RegionAwareLink>
+            <a
+              href={`https://api.whatsapp.com/send/?phone=${r.whatsapp}&text=${encodeURIComponent(
+                region === "UK"
+                  ? "Hello Vita Privita UK, I would like to book an outcall massage in London."
+                  : "Hello Vita Privita, I would like to book a December outcall massage in Lagos."
+              )}`}
+              target="_blank"
+              rel="noreferrer"
+              className="btn-primary"
+            >
+              {region === "UK" ? "Book London Session" : "Book December Session"}
+            </a>
           </div>
         </div>
       </section>

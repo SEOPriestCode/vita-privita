@@ -3,11 +3,12 @@ import { getServerRegion, SITE_URLS } from "@/lib/region";
 
 export const dynamic = "force-dynamic";
 
-const STATIC_LAST_MODIFIED = new Date("2026-12-16T00:00:00Z");
+const STATIC_LAST_MODIFIED = new Date("2026-12-23T00:00:00Z");
 
 const ROUTES = [
   { path: "", priority: 1, freq: "daily" },
   { path: "/about", priority: 0.8, freq: "monthly" },
+  { path: "/areas", priority: 0.9, freq: "weekly" },
   { path: "/treatments", priority: 0.9, freq: "weekly" },
   { path: "/treatments/couples", priority: 0.8, freq: "weekly" },
   { path: "/treatments/yoni", priority: 0.8, freq: "weekly" },
@@ -25,6 +26,22 @@ const ROUTES = [
 ];
 
 const HIGH_PRIORITY_BLOGS = new Set([
+  "vip-corporate-executive-massage-victoria-island-ikoyi",
+  "discreet-female-therapist-outcall-massage-lagos-guide",
+  "tantric-yoni-massage-women-lagos-healing-guide",
+  "new-year-detox-massage-lagos-lekki-ikeja-magodo",
+  "shortlet-airbnb-massage-etiquette-lagos-lekki-vi",
+  "erotic-bodywork-vs-spa-massage-lagos-differences",
+  "female-therapist-tantric-nuru-massage-london-guide",
+  "after-work-executive-massage-london-mayfair-canary-wharf",
+  "clubs-in-lagos-nightlife-after-party-massage-guide",
+  "home-massage-lagos-surulere-yaba-gbagada-ogudu-guide",
+  "late-night-24-hour-outcall-massage-lagos-vi-lekki-ikeja",
+  "nye-christmas-couples-massage-date-night-lagos",
+  "beach-clubs-lounges-shortlet-massage-lekki-oniru-vgc",
+  "new-year-eve-luxury-massage-london-couples-four-hand",
+  "luxury-massage-banana-island-ikoyi-oniru-eko-atlantic",
+  "december-shortlet-hotel-massage-lekki-pinnock-vgc-ikeja-gra",
   "detty-december-outcall-lekki-vi-ikoyi-ajah-ikeja-magodo",
   "massage-magodo-ikeja-mainland-guide",
   "detty-december-massage-lagos",

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import RegionAwareLink from "@/components/RegionAwareLink";
 import { notFound } from "next/navigation";
-import { BLOG_POSTS, getPostBySlug } from "@/data/blog";
+import { BLOG_POSTS, getPostBySlug, getPostsForRegion } from "@/data/blog";
 import { getServerRegion, SITE_URLS } from "@/lib/region";
 import { buildPageMetadata, buildBreadcrumbSchema } from "@/lib/seo";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -87,6 +87,10 @@ export default async function BlogPostPage({ params }) {
     { name: post.title, path: `/blog/${slug}` },
   ]);
 
+  const relatedPosts = getPostsForRegion(region)
+    .filter((p) => p.slug !== slug)
+    .slice(0, 3);
+
   return (
     <div className="page-fade">
       <article>
@@ -168,17 +172,55 @@ export default async function BlogPostPage({ params }) {
                 <p className="text-[0.8rem] text-muted mb-4">
                   Ready to experience this treatment?
                 </p>
-                <RegionAwareLink
-                  href={`/treatments/${post.treatmentId}`}
-                  className="inline-block font-sans text-[0.7rem] tracking-[0.2em] uppercase bg-purple text-black px-8 py-3.5 no-underline rounded-full hover:bg-purple-light transition-colors"
-                >
-                  Book{" "}
-                  {post.treatmentId.charAt(0).toUpperCase() +
-                    post.treatmentId.slice(1)}{" "}
-                  Massage
-                </RegionAwareLink>
+                <div className="flex flex-wrap justify-center gap-4">
+                  <RegionAwareLink
+                    href={`/treatments/${post.treatmentId}`}
+                    className="inline-block font-sans text-[0.7rem] tracking-[0.2em] uppercase bg-purple text-black px-8 py-3.5 no-underline rounded-full hover:bg-purple-light transition-colors"
+                  >
+                    Book{" "}
+                    {post.treatmentId.charAt(0).toUpperCase() +
+                      post.treatmentId.slice(1)}{" "}
+                    Massage
+                  </RegionAwareLink>
+                  <RegionAwareLink
+                    href="/areas"
+                    className="inline-block font-sans text-[0.7rem] tracking-[0.2em] uppercase border border-border-purple text-white px-8 py-3.5 no-underline rounded-full hover:border-purple hover:text-purple transition-colors"
+                  >
+                    Explore Outcall Areas
+                  </RegionAwareLink>
+                </div>
               </div>
             </ScrollReveal>
+          )}
+
+          {relatedPosts.length > 0 && (
+            <div className="mt-16 pt-12 border-t border-border-purple">
+              <div className="section-label">Continue Reading</div>
+              <h2 className="font-serif text-2xl text-white mb-6">
+                Related <em>Guides</em>
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                {relatedPosts.map((rel) => (
+                  <RegionAwareLink
+                    key={rel.slug}
+                    href={`/blog/${rel.slug}`}
+                    className="p-5 rounded-2xl bg-surface border border-border-purple no-underline hover:border-purple transition-colors flex flex-col justify-between"
+                  >
+                    <div>
+                      <span className="text-[0.6rem] tracking-[0.2em] uppercase text-purple block mb-2">
+                        {rel.category}
+                      </span>
+                      <h3 className="font-serif text-lg text-white leading-snug mb-3">
+                        {rel.title}
+                      </h3>
+                    </div>
+                    <span className="text-[0.65rem] tracking-[0.2em] uppercase text-muted">
+                      Read Guide →
+                    </span>
+                  </RegionAwareLink>
+                ))}
+              </div>
+            </div>
           )}
         </section>
       </article>

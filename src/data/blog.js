@@ -492,13 +492,13 @@ export const BLOG_POSTS = [
     regions: ["NG"],
     title: "Detty December Lagos 2026: Events, Parties & Where to Unwind",
     excerpt:
-      "Detty December is Lagos's biggest season — concerts, parties, festivals, and endless energy. Here is your complete guide to the December events, where to stay, and how to recover between festivities.",
+      "Detty December is Lagos's biggest season — concerts, nightclubs, beach parties, and endless energy. Here is your complete guide to the December events, clubs in Lagos, where to stay, and how to recover between festivities.",
     date: "2026-12-10",
     readTime: "7 min read",
     category: "Wellness",
     image: "/images/10.jpg",
     keywords:
-      "Detty December Lagos 2026, December in Lagos, Lagos December events, Detty December parties, New Year Lagos, NYE Lagos, Christmas in Lagos, December hangouts Lagos, Detty December concerts, Eko Hotel December, Landmark December, holiday parties Lagos, Detty December itinerary, things to do in Lagos December, Lagos December fun",
+      "Detty December Lagos 2026, December in Lagos, Lagos December events, clubs in Lagos, Lagos nightlife, clubs in Victoria Island, clubs in Lekki, Detty December parties, New Year Lagos, NYE Lagos, Christmas in Lagos, December hangouts Lagos, Detty December concerts, Eko Hotel December, Landmark December, holiday parties Lagos",
     content: [
       {
         p: [
@@ -1129,6 +1129,629 @@ export const BLOG_POSTS = [
         h2: "Book Your Canary Wharf or City Massage",
         p: [
           "Send your postcode (E14, EC2, E1, or SE1), desired treatment, and preferred time on WhatsApp to confirm same-day or advance availability with complete discretion.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "luxury-massage-banana-island-ikoyi-oniru-eko-atlantic",
+    regions: ["NG"],
+    title: "VIP Outcall Massage in Banana Island, Old Ikoyi, Oniru & Eko Atlantic",
+    excerpt:
+      "Discreet five-star outcall massage delivered to private villas, waterfront penthouses, and luxury hotels across Banana Island, Old Ikoyi, Parkview, Osborne Foreshore, Oniru, and Eko Atlantic City.",
+    date: "2026-12-23",
+    readTime: "6 min read",
+    category: "Areas",
+    image: "/images/hero_2.png",
+    treatmentId: "fourhand",
+    keywords:
+      "massage Banana Island, VIP outcall massage Ikoyi, massage Old Ikoyi, massage Parkview Estate, massage Osborne Foreshore, massage Oniru Estate, massage Eko Atlantic, private villa massage Lagos, Detty December VIP massage Ikoyi, Christmas NYE massage Lagos",
+    content: [
+      {
+        p: [
+          "In Lagos's most exclusive enclaves — Banana Island, Old Ikoyi, Bourdillon, Parkview Estate, Osborne Foreshore, Oniru, and Eko Atlantic City — privacy is non-negotiable. Whether you are hosting festive guests in a private waterfront villa or staying in an Ikoyi penthouse for Detty December, stepping out to a public spa is rarely ideal.",
+          "Vita Privita delivers bespoke, unmarked outcall bodywork directly to your residence or hotel suite with vetted senior therapists, fresh linens, and warm aromatic oils.",
+        ],
+      },
+      {
+        h2: "Ultra-Luxury Island Enclaves We Serve",
+        list: [
+          "Banana Island — private residences, waterfront mansions, and gated luxury apartments",
+          "Old Ikoyi, Bourdillon & Glover Road — diplomatic residences, Wheatbaker corridor, and boutique suites",
+          "Parkview Estate & Osborne Foreshore (Phase 1 & 2) — quiet residential outcall with seamless gate coordination",
+          "Oniru Estate & Eko Atlantic City — beachfront penthouses, luxury short-lets, and corporate towers",
+        ],
+      },
+      {
+        h2: "Most Requested VIP Treatments for Christmas & NYE",
+        p: [
+          "In Ikoyi, Banana Island, and Eko Atlantic, our Four-Hand Treatment (two synchronised therapists) and Couples Treatment are our top festive requests, alongside Nuru, Tantric, Yoni, and Lingam sessions.",
+          "Extended late-evening appointments through Christmas, Boxing Day, and New Year's Eve allow you to unwind privately right after dinners, yacht cruises, or concerts.",
+        ],
+      },
+      {
+        h2: "Book a Private Banana Island or Ikoyi Session",
+        p: [
+          "Message our concierge on WhatsApp with your estate or hotel name, treatment choice, and preferred time window for rapid, confidential confirmation.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "december-shortlet-hotel-massage-lekki-pinnock-vgc-ikeja-gra",
+    regions: ["NG"],
+    title: "Christmas & NYE Outcall Massage: Lekki Phase 1, Pinnock Beach, VGC & Ikeja GRA",
+    excerpt:
+      "Celebrating Christmas, Boxing Day, or New Year's Eve in a Lagos short-let or estate? Book same-day or late-night massage in Lekki Phase 1, Pinnock Beach Estate, Nicon Town, Osapa London, Chevron, VGC, Ikeja GRA, and Magodo.",
+    date: "2026-12-23",
+    readTime: "6 min read",
+    category: "Detty December",
+    image: "/images/03.jpg",
+    treatmentId: "couples",
+    keywords:
+      "Christmas massage Lagos, Boxing Day massage Lagos, NYE massage Lagos, shortlet massage Lekki Phase 1, massage Pinnock Beach Estate, massage Nicon Town, massage Osapa London, massage Chevron Lekki, massage VGC, massage Ikeja GRA, massage Ogudu GRA, IJGB massage Lagos",
+    content: [
+      {
+        p: [
+          "Christmas week through New Year's Eve is the peak of Detty December in Lagos. Diaspora visitors (IJGBs), couples, and Lagos residents staying in short-lets and gated estates across Lekki Phase 1, Pinnock Beach Estate, Nicon Town, Osapa London, Chevron, VGC, Ikeja GRA, and Magodo need effortless ways to recharge between concerts, beach parties, and family gatherings.",
+          "Instead of losing two hours to festive Island–Mainland traffic, our outcall therapists come straight to your apartment, villa, or hotel room.",
+        ],
+      },
+      {
+        h2: "Luxury Short-Let & Estate Coverage This December",
+        list: [
+          "Lekki Phase 1, Ikate & Admiralty Way — Airbnb short-lets, waterfront apartments, and boutique hotels",
+          "Pinnock Beach Estate, Nicon Town, Osapa London & Chevron — discreet gated-estate home visits",
+          "VGC, Ajah & Sangotedo — private residential outcall along the Lekki–Epe corridor",
+          "Ikeja GRA, Magodo Phase 1 & 2, Omole & Ogudu GRA — fast Mainland dispatch without crossing Third Mainland Bridge",
+        ],
+      },
+      {
+        h2: "Same-Day & Late-Night Festive Bookings",
+        p: [
+          "Whether you are recovering from flights, hosting a Boxing Day staycation, or resetting before New Year's Eve celebrations, we offer morning, afternoon, and late-evening sessions up to midnight on Fridays and Saturdays.",
+          "Choose from Nuru Massage, Tantric Massage, Yoni Massage, Lingam Massage, Couples Treatment, or Four-Hand Treatment — all delivered with zero branding and strict confidentiality.",
+        ],
+      },
+      {
+        h2: "Reserve Your Christmas or NYE Slot Now",
+        p: [
+          "Peak December evening slots sell out quickly. Send your neighbourhood, preferred date, and treatment on WhatsApp to lock in your session immediately.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "clubs-in-lagos-nightlife-after-party-massage-guide",
+    regions: ["NG"],
+    title: "Clubs in Lagos: Victoria Island, Lekki, Ikoyi & Ikeja Nightlife + Post-Club Recovery",
+    excerpt:
+      "Exploring the best clubs in Lagos this Detty December? Discover the top nightlife corridors in Victoria Island (VI), Oniru, Lekki Phase 1, Ikoyi & Ikeja — plus how to book a discreet late-night outcall massage after the club.",
+    date: "2026-12-23",
+    readTime: "6 min read",
+    category: "Detty December",
+    image: "/images/10.jpg",
+    treatmentId: "nuru",
+    keywords:
+      "clubs in Lagos, best clubs in Lagos, nightclubs in Lagos, clubs in Victoria Island, clubs in Lekki, clubs in Ikeja, Lagos nightlife December, beach clubs in Lagos, VIP clubs Lagos, Lagos nightlife 2026, after club massage Lagos, late night massage Victoria Island, post party massage Lekki, Detty December nightlife Lagos",
+    content: [
+      {
+        p: [
+          "When December arrives, searches for clubs in Lagos skyrocket. From high-energy nightclubs in Victoria Island and beachfront lounges in Oniru to rooftop spots in Lekki Phase 1 and vibrant Mainland clubs in Ikeja, Lagos nightlife during Detty December runs non-stop from dusk till dawn.",
+          "Whether you are flying in for the festivities, hosting friends in a Lekki or Ikoyi short-let, or celebrating a big night out in VI, knowing Lagos's nightlife hubs — and having a discreet way to unwind afterwards — makes all the difference.",
+        ],
+      },
+      {
+        h2: "Top Club & Nightlife Corridors in Lagos",
+        list: [
+          "Victoria Island (VI) — Adeola Odeku, Akin Adesola, and the Eko Hotel & Landmark Beach corridor are the heart of Lagos VIP clubbing, bottle-service lounges, and rooftop parties",
+          "Oniru & Lekki Phase 1 — Admiralty Way, Ikate, and Oniru beachfront host upscale lounges, late-night bars, and vibrant beach clubs",
+          "Ikoyi — intimate private members' lounges, luxury hotel bars, and exclusive invitation-only after-parties",
+          "Ikeja GRA & Allen Avenue — Mainland Lagos's premier strip for late-night lounges, live music spots, and executive nightlife",
+        ],
+      },
+      {
+        h2: "Beach Clubs & Detty December After-Parties",
+        p: [
+          "Daytime turns straight into nightlife along the Lekki–Oniru coastline and Tarkwa Bay, where beach clubs and pop-up December festivals keep energy high all week through Christmas, Boxing Day, and New Year's Eve.",
+          "If you are moving between Victoria Island clubs and private short-let after-parties in Lekki, Ikoyi, or Banana Island, pacing your recovery is essential.",
+        ],
+      },
+      {
+        h2: "Post-Club Late-Night Outcall Massage in Lagos",
+        p: [
+          "After hours on your feet in a packed club or lounge, nothing resets your body faster than a private in-room Nuru, Tantric, Couples, or Four-Hand massage delivered directly to your hotel suite, short-let, or residence.",
+          "Vita Privita operates extended evening and late-night festive hours across Victoria Island, Oniru, Ikoyi, Banana Island, Lekki Phase 1, VGC, Ajah, Ikeja GRA, and Magodo — zero traffic, zero front-desk visibility, and complete discretion.",
+        ],
+      },
+      {
+        h2: "Book Your Late-Night or Morning-After Session",
+        p: [
+          "Pre-book your post-club recovery slot before heading out for the night. Message us on WhatsApp with your hotel or estate area, preferred treatment, and timing so a vetted therapist is ready when you get back.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "home-massage-lagos-surulere-yaba-gbagada-ogudu-guide",
+    regions: ["NG"],
+    title: "Home Service Massage in Lagos Mainland: Ogudu GRA, Gbagada, Surulere & Yaba",
+    excerpt:
+      "Searching for a discreet home service massage on the Lagos Mainland? Explore our outcall coverage across Ogudu GRA, Gbagada Phase 1 & 2, Anthony, Surulere, and Yaba — zero traffic, complete privacy.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Areas",
+    image: "/images/05.jpg",
+    treatmentId: "lingam",
+    keywords:
+      "home massage Lagos, home service massage Lagos, massage Ogudu GRA, massage Gbagada, massage Surulere, massage Yaba, outcall massage Mainland Lagos, massage Anthony Village, discreet home massage Lagos, Detty December Mainland massage",
+    content: [
+      {
+        p: [
+          "Crossing Third Mainland Bridge during December traffic just to visit a spa is exhausting. For residents and holiday visitors living in Ogudu GRA, Gbagada Phase 1 & 2, Anthony Village, Surulere, and Yaba, a private home service massage brings five-star relaxation directly into your living space.",
+          "Vita Privita dispatches vetted male and female therapists across the entire Mainland corridor — arriving discreetly with warm oils, fresh linens, and zero visible branding.",
+        ],
+      },
+      {
+        h2: "Mainland Estates & Neighbourhoods We Serve",
+        list: [
+          "Ogudu GRA & Ojota — quiet residential estates with rapid evening outcall",
+          "Gbagada Phase 1, Gbagada Phase 2 & Anthony Village — private homes and serviced apartments",
+          "Surulere (Bode Thomas, Adeniran Ogunsanya & Adelabu) — hotels, short-lets, and residences",
+          "Yaba, Ebute Metta & Akoka — discreet daytime and evening sessions",
+        ],
+      },
+      {
+        h2: "Popular Mainland Home Treatments",
+        p: [
+          "Lingam Massage, Yoni Massage, Nuru Massage, and Tantric Massage are our most requested Mainland home treatments, alongside Couples Massage for partners spending Christmas or Boxing Day in town.",
+          "Every session starts with a quick WhatsApp consultation so your therapist tailors pressure, oils, and pacing to your preferences.",
+        ],
+      },
+      {
+        h2: "Book Your Mainland Home Massage",
+        p: [
+          "Available seven days a week throughout December and into the New Year. Message us on WhatsApp with your Mainland location (Ogudu GRA, Gbagada, Surulere, Yaba, Magodo, or Ikeja) to confirm same-day availability.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "late-night-24-hour-outcall-massage-lagos-vi-lekki-ikeja",
+    regions: ["NG"],
+    title: "Late-Night & Same-Day Outcall Massage in Lagos: VI, Ikoyi, Lekki & Ikeja",
+    excerpt:
+      "Landed late at Lagos airport or need a same-day evening massage in Victoria Island, Ikoyi, Lekki, or Ikeja? Here is how our late-night and executive jet-lag outcall service works.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Guides",
+    image: "/images/06.jpg",
+    treatmentId: "tantric",
+    keywords:
+      "late night massage Lagos, same day massage Lagos, 24 hour massage Lagos, executive massage Victoria Island, jet lag massage Lagos airport Ikeja, night outcall massage Lekki, urgent massage booking Lagos, discreet hotel massage tonight Lagos",
+    content: [
+      {
+        p: [
+          "December flights into Murtala Muhammed International Airport often arrive late at night, and Lagos social calendars rarely wind down before 10 PM. When you want a massage tonight — whether in an Ikeja GRA hotel near the airport, a Victoria Island suite, or a Lekki short-let — waiting until tomorrow isn't necessary.",
+          "Vita Privita offers same-day bookings and extended late-evening hours (until 22:00 Sunday–Thursday and midnight on Fridays and Saturdays) across Lagos's premier districts.",
+        ],
+      },
+      {
+        h2: "Fast Dispatch for Airport Arrivals & Late Evenings",
+        list: [
+          "Ikeja GRA, Allen & Airport Corridor — ideal immediately after international arrivals",
+          "Victoria Island, Oniru & Eko Atlantic — rapid dispatch to major business and luxury hotels",
+          "Old Ikoyi, Parkview & Banana Island — quiet, unmarked late-night residential visits",
+          "Lekki Phase 1, Chevron, VGC & Ajah — same-day evening slots for short-lets and estates",
+        ],
+      },
+      {
+        h2: "Best Treatments for Jet Lag & Late-Night Unwinding",
+        p: [
+          "Our Tantric Massage combines slow full-body warm-oil bodywork with conscious breathwork to reset travel fatigue and overstimulation. For deeper sensory immersion, choose our Nuru Massage or Four-Hand Treatment.",
+        ],
+      },
+      {
+        h2: "Check Tonight's Availability on WhatsApp",
+        p: [
+          "Send your neighbourhood or hotel name, preferred treatment, and target time via WhatsApp. Our concierge confirms therapist dispatch availability within minutes.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "nye-christmas-couples-massage-date-night-lagos",
+    regions: ["NG"],
+    title: "Christmas & NYE Couples Massage in Lagos: Ultimate Date Night & Gift Guide",
+    excerpt:
+      "Planning a romantic Christmas, Boxing Day, or New Year's Eve staycation in Lagos? Discover how a synchronised Couples Massage or gift experience in VI, Ikoyi, Lekki, or Ikeja GRA elevates the season.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Detty December",
+    image: "/images/hero_5.png.jpg",
+    treatmentId: "couples",
+    keywords:
+      "Christmas gift massage Lagos, NYE date night Lagos, couples massage Victoria Island, couples massage Lekki Phase 1, massage gift voucher Lagos, romantic staycation massage Ikoyi, Boxing Day couples massage Lagos, couples treatment Ikeja GRA",
+    content: [
+      {
+        p: [
+          "Between packed Detty December parties and family schedules, finding private, uninterrupted time with your partner can be tough. A synchronised Couples Treatment delivered straight to your hotel suite, short-let, or home turns Christmas, Boxing Day, or New Year's Eve into an unforgettable private retreat.",
+          "Two professional therapists work side by side in complete harmony — guiding both partners through Yoni, Nuru, Tantric, or Lingam bodywork simultaneously.",
+        ],
+      },
+      {
+        h2: "Top Lagos Staycation Settings for Couples",
+        list: [
+          "Victoria Island & Oniru hotel suites — romantic beachfront or skyline evenings",
+          "Old Ikoyi & Banana Island private residences — total seclusion and luxury",
+          "Lekki Phase 1, Pinnock Beach & VGC short-lets — private poolside or villa sessions",
+          "Ikeja GRA & Magodo Phase 2 — quiet Mainland staycations without Island traffic",
+        ],
+      },
+      {
+        h2: "Gift a Private Experience This Holiday",
+        p: [
+          "Looking for a thoughtful Christmas or New Year gift in Lagos? You can pre-arrange a bespoke Couples Treatment or solo Nuru/Yoni/Lingam session directly through our concierge for your partner.",
+        ],
+      },
+      {
+        h2: "Reserve Your Holiday Couples Slot",
+        p: [
+          "Couples sessions require two coordinated therapists, so Christmas week and NYE dates fill fast. Message us on WhatsApp 24–72 hours ahead to secure your preferred time.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "beach-clubs-lounges-shortlet-massage-lekki-oniru-vgc",
+    regions: ["NG"],
+    title: "Oniru Beach Clubs, Lekki Lounges & Short-Let Massage Recovery Guide",
+    excerpt:
+      "Spending December afternoons at Oniru beach clubs or Lekki lounges and staying in a Phase 1, Ikate, Osapa London, or VGC short-let? Book discreet in-apartment recovery massage on demand.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Detty December",
+    image: "/images/nuru-massage.jpg",
+    treatmentId: "nuru",
+    keywords:
+      "beach clubs in Lagos, Oniru beach clubs, Lekki Phase 1 lounges, shortlet massage Lekki, Airbnb massage Oniru Ikate, massage Osapa London, massage Chevron Lekki, VGC shortlet massage, Detty December beach party recovery",
+    content: [
+      {
+        p: [
+          "The Oniru–Lekki–VGC coastal strip is the daytime and sunset playground of Detty December. From afternoon beach clubs in Oniru and Elegushi to cocktail lounges along Admiralty Way in Lekki Phase 1, visitors spend hours in the sun, music, and crowds before heading back to their short-let apartments.",
+          "Instead of ending the evening drained, book an in-apartment Nuru, Tantric, or Four-Hand massage delivered directly to your short-let in Oniru, Lekki Phase 1, Ikate, Osapa London, Chevron, or VGC.",
+        ],
+      },
+      {
+        h2: "Coastal Short-Let Zones We Cover Rapidly",
+        list: [
+          "Oniru Estate & Landmark Beach corridor — 5-minute dispatch to coastal apartments",
+          "Lekki Phase 1 & Ikate Elegushi — Admiralty Way, Freedom Way, and waterfront Airbnbs",
+          "Pinnock Beach, Nicon Town, Osapa London & Agungi — gated short-lets and private villas",
+          "Chevron Drive, Orchid Road, VGC & Ajah — seamless estate-gate coordination",
+        ],
+      },
+      {
+        h2: "Why Short-Let Guests Book Nuru & Four-Hand Massage",
+        p: [
+          "Sun, heat, and dancing leave muscles tight and energy scattered. Our warm Japanese Nuru gel session glides effortlessly over tired shoulders and backs, while Four-Hand bodywork creates complete sensory surrender.",
+        ],
+      },
+      {
+        h2: "Book Straight to Your Short-Let",
+        p: [
+          "Share your estate or apartment location along the Oniru–Lekki–Ajah corridor on WhatsApp and our team will handle discreet arrival from gate to door.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "new-year-eve-luxury-massage-london-couples-four-hand",
+    regions: ["UK"],
+    title: "Christmas & New Year's Eve Outcall Massage in London: Couples & VIP Guide",
+    excerpt:
+      "Celebrating Christmas or New Year's Eve in Mayfair, Knightsbridge, Chelsea, Kensington, or Canary Wharf? Book an intimate in-room Couples or Four-Hand outcall massage in London.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Wellness",
+    image: "/images/hero_3.png.jpg",
+    treatmentId: "couples",
+    keywords:
+      "New Year Eve massage London, Christmas massage Mayfair, couples outcall massage London, romantic hotel massage Knightsbridge Chelsea, London NYE wellness, four-hand massage London December, luxury hotel massage Canary Wharf Kensington",
+    content: [
+      {
+        p: [
+          "Between festive West End nights, winter cold, and New Year's Eve celebrations along the Thames, London in late December calls for unhurried warmth and restorative intimacy. A private in-room Couples or Four-Hand outcall massage transforms your Mayfair, Knightsbridge, Chelsea, Kensington, or Canary Wharf stay into a secluded sanctuary.",
+        ],
+      },
+      {
+        h2: "Festive London Outcall Locations",
+        list: [
+          "Mayfair, Marylebone & St James's (W1) — five-star suites and discreet townhouse apartments",
+          "Knightsbridge & Belgravia (SW1) — private mews residences and luxury hotel rooms",
+          "Chelsea, Kensington & Notting Hill (SW3 / W8 / W11) — West London homes and boutique stays",
+          "Canary Wharf & City of London (E14 / EC2) — riverside penthouses and skyline hotels",
+        ],
+      },
+      {
+        h2: "Most Booked London Festive Treatments",
+        p: [
+          "Couples Treatment (two therapists working in synchrony), Four-Hand Treatment, Tantric Massage, and Nuru Massage lead our Christmas and New Year bookings — available through evening and weekend hours up to midnight on Fridays and Saturdays.",
+        ],
+      },
+      {
+        h2: "Reserve Your London Festive Session",
+        p: [
+          "Message Vita Privita UK on WhatsApp with your postcode, hotel or residence details, and preferred treatment to confirm festive availability.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "vip-corporate-executive-massage-victoria-island-ikoyi",
+    regions: ["NG"],
+    title: "Executive & Corporate Wellness Massage in Victoria Island & Ikoyi",
+    excerpt:
+      "Senior executives, visiting founders, and diplomats in Victoria Island and Old Ikoyi rely on discreet in-suite outcall massage to decompress between boardrooms and December galas.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Guides",
+    image: "/images/hero_1.png",
+    treatmentId: "tantric",
+    keywords:
+      "executive massage Lagos, corporate wellness Victoria Island, business hotel massage VI Ikoyi, discreet VIP massage Lagos, Eko Hotel Wheatbaker massage, stress relief massage Ikoyi",
+    content: [
+      {
+        p: [
+          "Victoria Island and Old Ikoyi sit at the centre of West African finance, energy, and diplomacy. Long-haul flights, back-to-back strategy meetings along Adeola Odeku and Bourdillon, and evening networking dinners leave executives carrying deep shoulder, neck, and lower-back tension.",
+          "An outcall bodywork session delivered directly to your hotel suite or private Ikoyi residence removes commute friction and restores peak mental clarity in 90 minutes.",
+        ],
+      },
+      {
+        h2: "Where Corporate Clients Book in VI & Ikoyi",
+        list: [
+          "Victoria Island hotels — Eko Hotel & Suites, Lagos Continental, Federal Palace, and boutique suites",
+          "Old Ikoyi & Bourdillon — Wheatbaker corridor, Glover Road, and private diplomatic residences",
+          "Banana Island, Parkview & Eko Atlantic — high-security gated penthouses and villas",
+        ],
+      },
+      {
+        h2: "Recommended Executive Treatments",
+        p: [
+          "Tantric Massage is ideal for down-regulating an overactive nervous system, while Four-Hand Treatment delivers full sensory reset after intense travel or year-end deadlines.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "discreet-female-therapist-outcall-massage-lagos-guide",
+    regions: ["NG"],
+    title: "Female Therapist Outcall Massage in Lagos: Safety, Privacy & What to Expect",
+    excerpt:
+      "Booking a female massage therapist in Lekki, Victoria Island, Ikoyi, Ajah, Ikeja, or Magodo? Learn how Vita Privita vets practitioners, protects privacy, and ensures safe outcall sessions.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Guides",
+    image: "/images/therapists.png",
+    treatmentId: "nuru",
+    keywords:
+      "female massage therapist Lagos, female masseuse Lekki VI, discreet female massage Lagos, safe home massage Lagos, vetted outcall therapist Nigeria, private massage Ikoyi Ikeja",
+    content: [
+      {
+        p: [
+          "When inviting a therapist into your private residence, short-let, or hotel room, professionalism and trust come first. Clients across Lekki, Victoria Island, Ikoyi, Ajah, Ikeja, and Magodo choose Vita Privita because every practitioner is carefully vetted, trained in etiquette, and dedicated to strict confidentiality.",
+        ],
+      },
+      {
+        h2: "Our Privacy & Safety Standards",
+        list: [
+          "Unmarked arrival — zero branded uniforms, bags, or public lobby check-ins",
+          "Clear pre-session boundaries and consultation via WhatsApp before dispatch",
+          "Fresh linens, sanitised equipment, and premium skin-safe oils or Nuru gel",
+          "Zero sharing or retention of sensitive client address details after session completion",
+        ],
+      },
+      {
+        h2: "Book With Confidence Across Lagos",
+        p: [
+          "Whether you prefer a female or male senior therapist for Yoni, Nuru, Tantric, Lingam, Couples, or Four-Hand bodywork, our concierge matches you cleanly based on your treatment and location.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "tantric-yoni-massage-women-lagos-healing-guide",
+    regions: ["NG"],
+    title: "Women's Wellness & Yoni Massage in Lagos: Self-Care for Detty December & Beyond",
+    excerpt:
+      "Designed for women seeking deep emotional release, sensual confidence, and stress relief in Lekki, Ikoyi, VI, Ikeja, and Magodo. Discover how Yoni and Tantric bodywork create a safe sanctuary.",
+    date: "2026-12-23",
+    readTime: "6 min read",
+    category: "Treatments",
+    image: "/images/hero_2.png",
+    treatmentId: "yoni",
+    keywords:
+      "massage for women Lagos, Yoni massage Lekki Ikoyi, women wellness Lagos, sensual self care Lagos, female healing massage Victoria Island, Yoni massage Ikeja Magodo",
+    content: [
+      {
+        p: [
+          "Modern life in Lagos demands constant output — careers, travel, social hosting, and family commitments. Too often, women pour energy into everyone else while neglecting deep physical and emotional restoration.",
+          "At Vita Privita, our Yoni Massage and Tantric Massage sessions give women across Lekki, Ikoyi, Victoria Island, Ajah, Ikeja, and Magodo a completely private, respectful, unhurried sanctuary in their own home or hotel.",
+        ],
+      },
+      {
+        h2: "How a Sacred Feminine Session Supports Wellness",
+        list: [
+          "Releases chronic pelvic, hip, and lower-back tension held from stress",
+          "Encourages mindful breathwork and nervous-system calm",
+          "Builds body confidence in a safe, respectful, non-judgmental space",
+          "Delivered in your private space so you transition straight into restful sleep",
+        ],
+      },
+      {
+        h2: "Schedule a Private Women's Session",
+        p: [
+          "Available daily across Lagos Island and Mainland. Message our concierge on WhatsApp to arrange a morning, afternoon, or evening Yoni or Tantric session tailored to your comfort.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "new-year-detox-massage-lagos-lekki-ikeja-magodo",
+    regions: ["NG"],
+    title: "New Year 2027 Reset: Deep Bodywork & Detox Massage Across Lagos",
+    excerpt:
+      "Start 2027 rested and recharged. Book a New Year recovery and detox outcall massage in Banana Island, Ikoyi, VI, Lekki, Ajah, Ikeja GRA, or Magodo.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Wellness",
+    image: "/images/about.png",
+    treatmentId: "fourhand",
+    keywords:
+      "New Year massage Lagos, January detox massage Lekki, massage Ikeja Magodo New Year, 2027 wellness reset Lagos, NYE recovery massage Victoria Island Ikoyi",
+    content: [
+      {
+        p: [
+          "As Detty December transitions into New Year's Day and early January, your body needs intentional decompression after weeks of travel, concerts, late nights, and traffic.",
+          "Starting 2027 with a full-body Tantric, Nuru, or Four-Hand treatment resets cortisol levels, eases stiff muscles, and restores deep sleep quality before work resumes.",
+        ],
+      },
+      {
+        h2: "Best New Year Reset Options",
+        list: [
+          "Four-Hand Treatment — two therapists in synchrony for complete mental and physical switch-off",
+          "Tantric Massage — breathwork plus slow warm-oil release for total clarity",
+          "Couples Treatment — begin the year reconnected with your partner at home or in a suite",
+        ],
+      },
+      {
+        h2: "Available Across Island & Mainland",
+        p: [
+          "Reserve your New Year's Eve or first-week-of-January slot across Ikoyi, Banana Island, VI, Lekki Phase 1, Ajah, Ikeja GRA, Magodo, and Ogudu GRA.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "shortlet-airbnb-massage-etiquette-lagos-lekki-vi",
+    regions: ["NG"],
+    title: "Booking an Airbnb or Short-Let Massage in Lagos: Complete Host & Guest Guide",
+    excerpt:
+      "Staying in an Airbnb or serviced short-let in Lekki Phase 1, Oniru, Victoria Island, Ikoyi, or Ikeja? Here is how to prepare your apartment for a seamless outcall massage session.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Guides",
+    image: "/images/07.jpg",
+    treatmentId: "nuru",
+    keywords:
+      "shortlet massage Lagos, Airbnb massage Lekki Phase 1, vacation rental massage Victoria Island, group staycation massage Lagos, outcall massage Oniru shortlet, serviced apartment massage Ikoyi",
+    content: [
+      {
+        p: [
+          "Serviced apartments and Airbnbs in Lekki Phase 1, Oniru, Victoria Island, Ikoyi, and Ikeja GRA have become the top accommodation choice for Detty December visitors and weekend staycations.",
+          "Because short-lets offer spacious bedrooms, private showers, and residential security, they are ideal for an unhurried outcall massage — provided estate access is coordinated smoothly.",
+        ],
+      },
+      {
+        h2: "3 Quick Tips for Short-Let Outcall Sessions",
+        list: [
+          "Share your estate gate code or visitor pass ahead of your therapist's arrival time",
+          "Ensure access to warm water and fresh towels (we bring our own linens, oils, and Nuru gel)",
+          "Set your AC to a comfortable warm temperature so muscles relax immediately",
+        ],
+      },
+      {
+        h2: "Seamless Short-Let Dispatch",
+        p: [
+          "Message our WhatsApp concierge with your apartment estate name and preferred time to schedule solo, Couples, or back-to-back sessions.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "erotic-bodywork-vs-spa-massage-lagos-differences",
+    regions: ["NG"],
+    title: "Outcall Sensual Bodywork vs Traditional Spa Massage in Lagos: What's the Difference?",
+    excerpt:
+      "Wondering how private outcall sensual bodywork differs from a walk-in Lagos day spa? Compare privacy, customisation, and therapeutic depth across Lekki, VI, Ikoyi, and Ikeja.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Guides",
+    image: "/images/04.jpg",
+    treatmentId: "tantric",
+    keywords:
+      "sensual massage vs spa Lagos, private bodywork Lekki VI, why outcall massage Lagos, luxury private massage Ikoyi, walk-in spa vs home massage Nigeria",
+    content: [
+      {
+        p: [
+          "Traditional walk-in spas in Lagos follow rigid 45-minute timers, shared waiting rooms, bright hallways, and generic routines — plus the stress of driving home through Lagos traffic right after you relax.",
+          "Private outcall sensual bodywork flips that model completely: one-on-one attention, mindful pacing, and absolute discretion inside your own bedroom or five-star hotel suite.",
+        ],
+      },
+      {
+        h2: "Key Differences That Matter",
+        list: [
+          "Total confidentiality — no receptionists, shared lounges, or parking-lot visibility",
+          "Unhurried 60–120 minute sessions tailored around your energy and boundaries",
+          "Specialised modalities — Yoni, Nuru, Tantric, Lingam, Couples, and Four-Hand treatments",
+          "Zero post-massage commute — stay relaxed right where you are",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "female-therapist-tantric-nuru-massage-london-guide",
+    regions: ["UK"],
+    title: "Bespoke Outcall Tantric & Nuru Massage in London: Discretion & Etiquette",
+    excerpt:
+      "Booking a discreet Tantric or Nuru outcall massage in Mayfair, Knightsbridge, Chelsea, Kensington, or Marylebone? Learn how Vita Privita UK curates private five-star suite sessions.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Guides",
+    image: "/images/03.jpg",
+    treatmentId: "nuru",
+    keywords:
+      "Tantric massage Mayfair, Nuru massage Knightsbridge, discreet outcall therapist London, private suite massage W1, luxury sensual bodywork Chelsea Kensington",
+    content: [
+      {
+        p: [
+          "Discerning clients across Mayfair, Knightsbridge, Belgravia, Marylebone, Chelsea, and Kensington choose Vita Privita UK for unhurried, deeply intuitive outcall bodywork without ever visiting a public clinic.",
+          "Every practitioner arrives quietly in smart, understated attire with warm oils, fresh linens, and authentic Japanese Nuru gel where requested.",
+        ],
+      },
+      {
+        h2: "Etiquette & Booking Process",
+        list: [
+          "Share your London postcode or hotel name and preferred treatment via WhatsApp",
+          "Receive prompt confirmation and clear rate transparency in GBP (£)",
+          "Enjoy a tailored 60–120 minute session in complete privacy",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "after-work-executive-massage-london-mayfair-canary-wharf",
+    regions: ["UK"],
+    title: "Executive Decompression Massage in Mayfair, City of London & Canary Wharf",
+    excerpt:
+      "Unwind after high-pressure days in Canary Wharf (E14), the City of London (EC2), or Mayfair (W1) with a late-evening mobile outcall massage to your apartment or hotel.",
+    date: "2026-12-23",
+    readTime: "5 min read",
+    category: "Areas",
+    image: "/images/06.jpg",
+    treatmentId: "fourhand",
+    keywords:
+      "executive massage London, after work mobile massage Canary Wharf, late night massage City of London, corporate hotel massage Mayfair, E14 outcall massage",
+    content: [
+      {
+        p: [
+          "Long desk hours, transatlantic calls, and winter commuting across London build persistent muscular and nervous-system fatigue. Whether you are based in a Canary Wharf waterfront residence, a City of London hotel, or a Mayfair townhouse, an evening outcall massage restores deep calm without leaving your address.",
+        ],
+      },
+      {
+        h2: "Evening & Weekend Availability",
+        p: [
+          "Available until 22:00 Monday–Thursday, midnight on Friday–Saturday, and 20:00 on Sundays across W1, SW1, SW3, W8, E14, and EC2.",
         ],
       },
     ],

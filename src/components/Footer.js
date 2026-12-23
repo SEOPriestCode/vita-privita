@@ -73,6 +73,7 @@ export default function Footer() {
             <li><Link href={p("/about")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Our Story</Link></li>
             <li><Link href={p("/treatments")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Treatments</Link></li>
             <li><Link href={p("/treatments/couples")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Couples</Link></li>
+            <li><Link href={p("/areas")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Areas We Serve</Link></li>
             <li><Link href={p("/therapists")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Therapists</Link></li>
             <li><Link href={p("/gallery")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Gallery</Link></li>
             <li><Link href={p("/events")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Events</Link></li>

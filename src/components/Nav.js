@@ -90,6 +90,12 @@ export default function Nav() {
             </div>
           </li>
           <li>
+            <Link href={p("/areas")} className={`font-sans text-[0.7rem] font-normal tracking-[0.2em] uppercase no-underline cursor-pointer transition-colors duration-300 relative pb-0.5 ${cur("/areas") ? "text-purple" : "text-muted hover:text-purple"}`}>
+              Areas
+              {cur("/areas") && <span className="absolute bottom-[-2px] left-0 right-0 h-px bg-purple" />}
+            </Link>
+          </li>
+          <li>
             <Link href={p("/therapists")} className={`font-sans text-[0.7rem] font-normal tracking-[0.2em] uppercase no-underline cursor-pointer transition-colors duration-300 relative pb-0.5 ${cur("/therapists") ? "text-purple" : "text-muted hover:text-purple"}`}>
               Therapists
               {cur("/therapists") && <span className="absolute bottom-[-2px] left-0 right-0 h-px bg-purple" />}
@@ -166,6 +172,7 @@ export default function Nav() {
           <Link href={p("/treatments/couples")} onClick={() => setMobileOpen(false)} className="pl-4 text-[0.95rem] font-serif text-white/80 no-underline py-2 border-b border-border-purple">
             — Couples Experiences
           </Link>
+          <Link href={p("/areas")} onClick={() => setMobileOpen(false)} className="text-xl font-serif text-white no-underline py-3 border-b border-border-purple">Areas</Link>
           <Link href={p("/therapists")} onClick={() => setMobileOpen(false)} className="text-xl font-serif text-white no-underline py-3 border-b border-border-purple">Therapists</Link>
           <Link href={p("/gallery")} onClick={() => setMobileOpen(false)} className="text-xl font-serif text-white no-underline py-3 border-b border-border-purple">Gallery</Link>
           <Link href={p("/events")} onClick={() => setMobileOpen(false)} className="text-xl font-serif text-white no-underline py-3 border-b border-border-purple">Events</Link>
