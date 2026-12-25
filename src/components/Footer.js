@@ -13,7 +13,7 @@ export default function Footer() {
 
   return (
     <footer className="bg-black pt-16 px-6 md:px-12 pb-8 border-t border-border-purple">
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12 max-w-[1200px] mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10 mb-12 max-w-[1200px] mx-auto">
         <div className="lg:col-span-2">
           <Link href={p("/")} className="group flex items-center gap-3.5 mb-6 no-underline cursor-pointer">
             <div className="relative flex items-center justify-center w-11 h-11 rounded-full bg-white/5 border border-purple-light/20 shadow-[0_0_15px_rgba(168,85,247,0.1)] transition-all duration-500 group-hover:scale-105 group-hover:border-purple group-hover:shadow-[0_0_20px_rgba(168,85,247,0.25)]">
@@ -74,6 +74,12 @@ export default function Footer() {
             <li><Link href={p("/treatments")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Treatments</Link></li>
             <li><Link href={p("/treatments/couples")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Couples</Link></li>
             <li><Link href={p("/areas")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Areas We Serve</Link></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 className="text-[0.65rem] tracking-[0.2em] uppercase text-purple mb-6">Discover</h3>
+          <ul className="list-none flex flex-col gap-3 p-0 m-0">
             <li><Link href={p("/therapists")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Therapists</Link></li>
             <li><Link href={p("/gallery")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Gallery</Link></li>
             <li><Link href={p("/events")} className="text-[0.8rem] text-muted no-underline transition-colors hover:text-purple">Events</Link></li>

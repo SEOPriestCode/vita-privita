@@ -42,7 +42,7 @@ export default function TreatmentPage({ params }) {
 
   return (
     <div className="page-fade">
-      <section className="h-[40vh] sm:h-[50vh] min-h-[350px] sm:min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-8 sm:pb-12 relative overflow-hidden border-b border-border-purple">
+      <section className="page-banner h-[40vh] sm:h-[50vh] min-h-[350px] sm:min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-8 sm:pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
           <Image src={treatmentImages[t.id] || "/images/hero_1.png"} alt={t.name} fill className="object-cover opacity-45" onContextMenu={(e) => e.preventDefault()} draggable={false} />
           <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent img-overlay" />

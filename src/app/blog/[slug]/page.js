@@ -94,7 +94,7 @@ export default async function BlogPostPage({ params }) {
   return (
     <div className="page-fade">
       <article>
-        <section className="h-[55vh] min-h-[450px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
+        <section className="page-banner h-[55vh] min-h-[450px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
           <div className="absolute inset-0 z-0">
             <Image
               src={post.image}

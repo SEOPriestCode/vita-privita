@@ -125,7 +125,7 @@ export default async function BlogPage({ searchParams }) {
       {prevUrl && <link rel="prev" href={prevUrl} />}
       {nextUrl && <link rel="next" href={nextUrl} />}
 
-      <section className="h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
+      <section className="page-banner h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/hero_3.png.jpg"

@@ -9,7 +9,7 @@ export default function CtaBanner() {
   const r = REGIONS[region];
 
   return (
-    <section className="py-24 px-12 text-center bg-deep relative overflow-hidden border-y border-border-purple">
+    <section className="cta-banner py-24 px-12 text-center bg-deep relative overflow-hidden border-y border-border-purple">
       <div className="absolute inset-0 z-0">
         <Image
           src="/images/08.jpg"

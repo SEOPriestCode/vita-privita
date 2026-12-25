@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
 import RegionAwareLink from "@/components/RegionAwareLink";
 import { useRegion } from "@/context/RegionContext";
 import { REGIONS } from "@/data/constants";
@@ -9,22 +10,22 @@ import { REGIONS } from "@/data/constants";
 const slides = [
   {
     image: "/images/hero_3.png.jpg",
-    title: "The Art of Sensual Pleasure",
+    title: "The Art of Sensual Massage",
     subtitle: "Professional · Discreet · Confidential",
   },
   {
     image: "/images/hero_4.png.jpg",
-    title: "Divine Touch & Healing",
+    title: "Divine Massage & Healing",
     subtitle: "Tailored to your deepest desires",
   },
   {
     image: "/images/hero_5.png.jpg",
-    title: "Sacred Bodywork",
+    title: "Sacred Bodywork Massage",
     subtitle: "Awaken your senses completely",
   },
   {
     image: "/images/hero2.jpg",
-    title: "Ultimate Relaxation",
+    title: "Ultimate Outcall Massage",
     subtitle: "Experience pure bliss",
   }
 ];
@@ -42,7 +43,7 @@ export default function HeroSlider() {
   }, []);
 
   return (
-    <section className="relative h-[70vh] md:h-[90vh] flex items-center justify-center overflow-hidden">
+    <section className="hero-banner relative h-[70vh] md:h-[90vh] flex items-center justify-center overflow-hidden">
       <AnimatePresence mode="wait">
         <motion.div
           key={current}
@@ -53,10 +54,12 @@ export default function HeroSlider() {
           className="absolute inset-0 z-0"
         >
           <div className="absolute inset-0 hero-dim z-10" />
-          <img
+          <Image
             src={slides[current].image}
             alt={`${slides[current].title} — Luxury Outcall Massage in ${r.location}`}
-            className="w-full h-full object-cover"
+            fill
+            priority
+            className="object-cover"
             onContextMenu={(e) => e.preventDefault()}
             draggable={false}
           />
@@ -83,7 +86,7 @@ export default function HeroSlider() {
           className="font-serif text-[clamp(2.5rem,8vw,6rem)] font-light leading-[1.05] text-white mb-6 tracking-[-0.01em]"
         >
           {slides[current].title.split(" ").map((word, i) => (
-            word === "Sensual" || word === "Healing" ? <em key={i} className="italic text-purple not-italic block md:inline">{word} </em> : word + " "
+            ["Sensual", "Healing", "Bodywork", "Outcall"].includes(word) ? <em key={i} className="italic text-purple not-italic block md:inline">{word} </em> : word + " "
           ))}
         </motion.h1>
         

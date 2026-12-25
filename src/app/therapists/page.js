@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useRegion } from "@/context/RegionContext";
 import { REGIONS } from "@/data/constants";
 import CtaBanner from "@/components/CtaBanner";
@@ -12,9 +13,9 @@ export default function TherapistsPage() {
 
   return (
     <div className="page-fade">
-      <section className="h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
+      <section className="page-banner h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
-          <img src="/images/therapists.png" alt="Our Therapists" className="w-full h-full object-cover opacity-50" />
+          <Image src="/images/therapists.png" alt={`Vita Privita massage therapists in ${r.location}`} fill priority className="object-cover opacity-50" />
           <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/60 to-transparent img-overlay" />
         </div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_60%,rgba(168,85,247,0.08)_0%,transparent_60%)]" />
@@ -45,7 +46,7 @@ export default function TherapistsPage() {
               className="bg-surface overflow-hidden transition-all duration-300 hover:bg-card group rounded-none"
             >
               <div className="w-full aspect-[3/4] flex items-center justify-center font-serif text-[5rem] text-purple-dim italic relative overflow-hidden glass-card-purple m-2 rounded-xl">
-                <img src="/images/therapists.png" alt={t.name} className="absolute inset-0 w-full h-full object-cover opacity-50 grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" />
+                <Image src="/images/therapists.png" alt={`${t.name} — ${t.role} at Vita Privita ${r.location}`} fill sizes="(max-width: 640px) 100vw, 25vw" className="object-cover opacity-50 grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" />
                 <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_70%,rgba(168,85,247,0.1)_0%,transparent_60%)]" />
                 <span className="relative z-10 transition-transform duration-500 group-hover:scale-110">{t.initial}</span>
               </div>

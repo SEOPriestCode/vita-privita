@@ -43,7 +43,7 @@ export default function PrivacyPage() {
   return (
     <div className="page-fade">
       {/* HERO HEADER */}
-      <section className="h-[45vh] min-h-[350px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
+      <section className="page-banner h-[45vh] min-h-[350px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
           <img src="/images/hero_2.png" alt="Privacy Policy" className="w-full h-full object-cover opacity-35" />
           <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent img-overlay" />

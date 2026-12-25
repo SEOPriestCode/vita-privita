@@ -17,6 +17,13 @@ export const REGION_SEO = {
     defaultDescription:
       "Book same-day & late-night Detty December outcall massage across Banana Island, Old Ikoyi, Parkview, Victoria Island (VI), Oniru, Eko Atlantic, Lekki Phase 1, VGC, Ajah, Ikeja GRA & Magodo. Discreet home, short-let & 5-star hotel Yoni, Nuru, Tantric, Lingam, Couples & Four-Hand massages.",
     keywords: [
+      "massage",
+      "massage near me",
+      "massage in Lagos",
+      "full body massage Lagos",
+      "body massage Lagos",
+      "mobile massage Lagos",
+      "massage parlour Lagos",
       "Detty December massage Lagos",
       "Detty December 2026 Lagos",
       "clubs in Lagos",
@@ -96,6 +103,10 @@ export const REGION_SEO = {
     defaultDescription:
       "Discreet 5-star outcall & hotel massage across London — Mayfair, Knightsbridge, Chelsea, Kensington, Marylebone, Notting Hill & Canary Wharf. Yoni, Nuru, Tantric, Lingam, Couples & Four-Hand massages.",
     keywords: [
+      "massage",
+      "massage near me London",
+      "full body massage London",
+      "body massage London",
       "outcall massage London",
       "mobile massage London",
       "hotel massage London",
@@ -491,3 +502,57 @@ export function buildFaqSchema(faqs) {
     })),
   };
 }
+
+export function buildWebSiteSchema(region) {
+  const siteUrl = SITE_URLS[region];
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${siteUrl}/#website`,
+    url: siteUrl,
+    name: region === "UK" ? "Vita Privita UK" : "Vita Privita",
+    alternateName:
+      region === "UK"
+        ? ["Vita Privita London Massage", "Vita Privita Outcall Massage UK"]
+        : ["Vita Privita Massage", "Vita Privita Lagos Outcall Massage"],
+    publisher: {
+      "@id": `${siteUrl}/#business`,
+    },
+    inLanguage: region === "UK" ? "en-GB" : "en-NG",
+  };
+}
+
+export const HOME_FAQS = {
+  NG: [
+    {
+      q: "Where in Lagos can I book a massage with Vita Privita this December?",
+      a: "We provide discreet home, short-let, and hotel outcall massage across Banana Island, Old Ikoyi, Parkview Estate, Victoria Island (VI), Oniru, Eko Atlantic, Lekki Phase 1, Pinnock Beach Estate, VGC, Ajah, Ikeja GRA, Magodo Phase 1 & 2, Ogudu GRA, Maryland, Surulere, and Yaba.",
+    },
+    {
+      q: "What types of massage do you offer?",
+      a: "We offer six signature full-body and sensual massage experiences: Yoni Massage, Nuru Massage, Tantric Massage, Lingam Massage, Couples Treatment, and Four-Hand Treatment — each tailored to your comfort, boundaries, and schedule.",
+    },
+    {
+      q: "Do you offer same-day, late-night, or hotel massage in Lagos?",
+      a: "Yes. Same-day and late-evening outcall massage bookings are available seven days a week (until 22:00 Mon–Thu, 00:00 Fri–Sat, and 20:00 Sunday) straight to your private residence, Airbnb short-let, or hotel room.",
+    },
+    {
+      q: "How do I book a Detty December massage session?",
+      a: "Message us directly on WhatsApp or call +234 802 727 5937 with your Lagos location, preferred treatment, and time window for instant, confidential confirmation.",
+    },
+  ],
+  UK: [
+    {
+      q: "Which London areas do you cover for outcall massage?",
+      a: "We offer discreet mobile outcall massage to private homes and five-star hotels across Mayfair, Knightsbridge, Belgravia, Marylebone, Soho, Chelsea, Kensington, Notting Hill, Hampstead, Canary Wharf, the City of London, and Shoreditch.",
+    },
+    {
+      q: "What massage treatments can I book in London?",
+      a: "You can book Yoni Massage, Nuru Massage, Tantric Massage, Lingam Massage, Couples Treatment, and Four-Hand Treatment, delivered in-room with warm aromatic oils and fresh linens.",
+    },
+    {
+      q: "Are late-evening and weekend outcall appointments available?",
+      a: "Yes. We operate until 22:00 Monday–Thursday, midnight on Friday and Saturday, and 20:00 on Sundays across Central, West, North, and East London.",
+    },
+  ],
+};

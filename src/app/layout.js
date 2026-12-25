@@ -13,6 +13,7 @@ import {
   REGION_SEO,
   buildPageMetadata,
   buildLocalBusinessSchema,
+  buildWebSiteSchema,
 } from "@/lib/seo";
 import "./globals.css";
 
@@ -44,6 +45,9 @@ export async function generateMetadata() {
       },
     },
     category: "Health & Beauty",
+    ...(process.env.GOOGLE_SITE_VERIFICATION
+      ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
+      : {}),
   };
 }
 
@@ -51,6 +55,7 @@ export default async function RootLayout({ children }) {
   const region = await getServerRegion();
   const previewPrefix = await getServerPreviewPrefix();
   const jsonLd = buildLocalBusinessSchema(region);
+  const websiteLd = buildWebSiteSchema(region);
   const defaultTheme = region === "UK" ? "light" : "dark";
 
   return (
@@ -92,6 +97,12 @@ export default async function RootLayout({ children }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteLd).replace(/</g, "\\u003c"),
           }}
         />
         <ThemeProvider>

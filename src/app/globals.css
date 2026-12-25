@@ -176,14 +176,117 @@
 .img-overlay-b {
   background: linear-gradient(to bottom, var(--ov-bot) 0%, var(--ov-bot-mid) 50%, var(--ov-bot) 100%);
 }
-.img-overlay-hover {
-  background: linear-gradient(to top, var(--ov-top) 0%, transparent 70%);
+.img-overlay-hover,
+:root.light .img-overlay-hover {
+  background: linear-gradient(to top, rgba(10, 5, 20, 0.92) 0%, rgba(10, 5, 20, 0.35) 60%, transparent 100%);
 }
 
-.hero-dim { background: rgba(0, 0, 0, 0.5); }
-.hero-fade { background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, transparent 45%, rgba(0,0,0,0.85) 100%); }
-:root.light .hero-dim { background: rgba(255, 255, 255, 0.15); }
-:root.light .hero-fade { background: linear-gradient(to bottom, rgba(255,255,255,0.25) 0%, rgba(255,255,255,0.03) 45%, rgba(255,255,255,0.4) 100%); }
+.hero-dim {
+  background: rgba(10, 5, 20, 0.58);
+}
+.hero-fade {
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 5, 20, 0.55) 0%,
+    rgba(10, 5, 20, 0.3) 45%,
+    rgba(10, 5, 20, 0.92) 100%
+  );
+}
+:root.light .hero-dim {
+  background: rgba(10, 5, 20, 0.54);
+}
+:root.light .hero-fade {
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 5, 20, 0.5) 0%,
+    rgba(10, 5, 20, 0.28) 45%,
+    rgba(10, 5, 20, 0.9) 100%
+  );
+}
+
+.page-banner,
+.cta-banner {
+  background-color: #150a24;
+}
+
+.page-banner .img-overlay,
+:root.light .page-banner .img-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(10, 5, 20, 0.95) 0%,
+    rgba(10, 5, 20, 0.72) 55%,
+    rgba(10, 5, 20, 0.36) 100%
+  );
+}
+
+.cta-banner .img-overlay-b,
+:root.light .cta-banner .img-overlay-b {
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 5, 20, 0.84) 0%,
+    rgba(10, 5, 20, 0.7) 50%,
+    rgba(10, 5, 20, 0.86) 100%
+  );
+}
+
+/* Keep crisp high-contrast typography on all photo banners in both dark and light themes */
+.hero-banner,
+.page-banner,
+.cta-banner,
+.img-overlay-hover {
+  --color-white: #ffffff;
+  --color-muted: rgba(255, 255, 255, 0.9);
+  --color-purple-light: #e9d5ff;
+}
+
+.hero-banner h1,
+.hero-banner p,
+.hero-banner span,
+.page-banner h1,
+.page-banner p,
+.page-banner a,
+.page-banner span,
+.page-banner .section-label,
+.cta-banner h2,
+.cta-banner p {
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75), 0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.hero-banner h1 em,
+.hero-banner .text-purple,
+.page-banner .section-label,
+.page-banner h1 em,
+.page-banner .text-purple,
+.cta-banner h2 em {
+  color: #e9d5ff;
+}
+
+.hero-banner .btn-primary,
+.cta-banner .btn-primary {
+  background-color: #9333ea;
+  color: #ffffff;
+  text-shadow: none;
+}
+.hero-banner .btn-primary:hover,
+.cta-banner .btn-primary:hover {
+  background-color: #d8b4fe;
+  color: #110820;
+}
+
+.hero-banner .btn-outline,
+.page-banner .btn-outline,
+.cta-banner .btn-outline {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.65);
+  background-color: rgba(10, 5, 20, 0.45);
+  text-shadow: none;
+}
+.hero-banner .btn-outline:hover,
+.page-banner .btn-outline:hover,
+.cta-banner .btn-outline:hover {
+  border-color: #ffffff;
+  background-color: rgba(168, 85, 247, 0.35);
+}
 
 :root.light .opacity-35,
 :root.light .opacity-45,

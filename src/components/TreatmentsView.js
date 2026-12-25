@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useRegion } from "@/context/RegionContext";
 import { REGIONS } from "@/data/constants";
 import CtaBanner from "@/components/CtaBanner";
@@ -12,12 +13,14 @@ export default function TreatmentsView() {
 
   return (
     <div className="page-fade">
-      <section className="h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
+      <section className="page-banner h-[50vh] min-h-[400px] bg-deep flex items-end px-6 md:px-12 pb-12 relative overflow-hidden border-b border-border-purple">
         <div className="absolute inset-0 z-0">
-          <img
+          <Image
             src="/images/hero_1.png"
             alt={`Signature outcall massage treatments in ${r.location}`}
-            className="w-full h-full object-cover opacity-45"
+            fill
+            priority
+            className="object-cover opacity-45"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/40 to-transparent img-overlay" />
         </div>
